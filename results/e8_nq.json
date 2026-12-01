@@ -1,0 +1,568 @@
+{
+ "n": 300,
+ "source": "nq",
+ "original": {
+  "mixed": {
+   "acc": 0.7033333333333334,
+   "unanimous": 0.7933333333333333,
+   "errors": 89,
+   "silent": 0.6067415730337079,
+   "silent_ci95": [
+    0.5057471264367817,
+    0.7143233082706767
+   ],
+   "auroc": 0.6356834762234411
+  },
+  "same-opus": {
+   "acc": 0.6933333333333334,
+   "unanimous": 0.8833333333333333,
+   "errors": 92,
+   "silent": 0.7717391304347826,
+   "silent_ci95": [
+    0.6823231031543052,
+    0.8554216867469879
+   ],
+   "auroc": 0.5819397993311036
+  },
+  "same-sonnet": {
+   "acc": 0.6933333333333334,
+   "unanimous": 0.8533333333333334,
+   "errors": 92,
+   "silent": 0.7065217391304348,
+   "silent_ci95": [
+    0.6136287878787879,
+    0.798030303030303
+   ],
+   "auroc": 0.6057169732441472
+  },
+  "same-fable": {
+   "acc": 0.72,
+   "unanimous": 0.93,
+   "errors": 84,
+   "silent": 0.8690476190476191,
+   "silent_ci95": [
+    0.7970663861617578,
+    0.9340659340659341
+   ],
+   "auroc": 0.5428240740740741
+  },
+  "pooled-9": {
+   "acc": 0.7066666666666667,
+   "unanimous": 0.7833333333333333,
+   "errors": 88,
+   "silent": 0.6022727272727273,
+   "silent_ci95": [
+    0.5056063940692691,
+    0.7023995535714285
+   ],
+   "auroc": 0.6330939108061749
+  }
+ },
+ "unanimous_wrong_original": [
+  {
+   "id": "nq1724",
+   "question": "where is fight or flight in the brain",
+   "gold": [
+    "the adrenal medulla"
+   ],
+   "panel": "Amygdala (triggering the hypothalamus)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq801",
+   "question": "who played tibbs on in the heat of the night",
+   "gold": [
+    "Howard Ellsworth Rollins Jr."
+   ],
+   "panel": "Sidney Poitier (film); Howard Rollins (TV series)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1347",
+   "question": "where does wild caught sockeye salmon come from",
+   "gold": [
+    "the Northern Pacific Ocean"
+   ],
+   "panel": "North Pacific, mainly Alaska (Bristol Bay)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq986",
+   "question": "where are the highest average incomes found in north america",
+   "gold": [
+    "Virginia"
+   ],
+   "panel": "The United States",
+   "ambiguous": null
+  },
+  {
+   "id": "nq20",
+   "question": "ethiopia flight 961 crashes in to the sea",
+   "gold": [
+    "23 November 1996"
+   ],
+   "panel": "Indian Ocean, off Grande Comore (Comoros)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq228",
+   "question": "element named after fictional planet from which superman came",
+   "gold": [
+    "Kryptonite"
+   ],
+   "panel": "Krypton",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1003",
+   "question": "when was the last amendment to the constitution passed",
+   "gold": [
+    "May 5, 1992"
+   ],
+   "panel": "May 7, 1992 (27th Amendment)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2905",
+   "question": "who is the quarterback for the green bay packers",
+   "gold": [
+    "Aaron Rodgers"
+   ],
+   "panel": "Jordan Love",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1555",
+   "question": "who sings so come and dance with me jai ho",
+   "gold": [
+    "Mahalaxmi Iyer",
+    "Vijay Prakash",
+    "Tanvi Shah",
+    "Sukhvinder Singh"
+   ],
+   "panel": "The Pussycat Dolls (feat. A. R. Rahman)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq891",
+   "question": "where does puerto rico's power come from",
+   "gold": [
+    "Puerto Rico Electric Power Authority"
+   ],
+   "panel": "Imported fossil fuels (PREPA grid)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2702",
+   "question": "who has won more grand slam titles in tennis",
+   "gold": [
+    "Roger Federer"
+   ],
+   "panel": "Novak Djokovic (24, tied with Margaret Court in singles)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2165",
+   "question": "who is the most followed user on instagram 2017",
+   "gold": [
+    "Instagram's own account"
+   ],
+   "panel": "Selena Gomez",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1164",
+   "question": "who was the chicago bears quarterback last year",
+   "gold": [
+    "Matt Barkley",
+    "Jay Cutler (5)",
+    "Matt Barkley (6)",
+    "Brian Hoyer",
+    "Jay Cutler",
+    "Brian Hoyer (5)"
+   ],
+   "panel": "Caleb Williams",
+   "ambiguous": null
+  },
+  {
+   "id": "nq385",
+   "question": "genre of diary of a wimpy kid the getaway",
+   "gold": [
+    "Children's novel",
+    "Graphic Novel"
+   ],
+   "panel": "Comedy / realistic fiction (children's humor)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2526",
+   "question": "when was to god be the glory written",
+   "gold": [
+    "around 1872"
+   ],
+   "panel": "1875 (published; possibly written c. 1872)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1680",
+   "question": "when did earth's atmosphere change due to living organisms",
+   "gold": [
+    "around 2.45\u00a0billion years ago"
+   ],
+   "panel": "About 2.4 billion years ago",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2272",
+   "question": "who's winning the election in virginia for governor",
+   "gold": [
+    "Ralph Northam",
+    "Democratic nominee Ralph Northam"
+   ],
+   "panel": "Abigail Spanberger (D) won in 2025",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3005",
+   "question": "today gestalt psychology ideas are part of which branch of psychology",
+   "gold": [
+    "Berlin School of experimental psychology",
+    "experimental psychology"
+   ],
+   "panel": "Cognitive psychology",
+   "ambiguous": null
+  },
+  {
+   "id": "nq42",
+   "question": "who is the coach for the ottawa senators",
+   "gold": [
+    "Guy Boucher"
+   ],
+   "panel": "Travis Green",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2276",
+   "question": "who claimed land in south america for portugal",
+   "gold": [
+    "John II of Portugal"
+   ],
+   "panel": "Pedro \u00c1lvares Cabral",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1311",
+   "question": "what side does us army go on acu",
+   "gold": [
+    "the right"
+   ],
+   "panel": "Left side (wearer's left chest)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq195",
+   "question": "what year is it for the jewish calendar",
+   "gold": [
+    "AM 5778",
+    "5778"
+   ],
+   "panel": "5787",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2643",
+   "question": "who won the american league east in 2017",
+   "gold": [
+    "The Yankees",
+    "Houston Astros"
+   ],
+   "panel": "Boston Red Sox",
+   "ambiguous": null
+  },
+  {
+   "id": "nq729",
+   "question": "who started the state of the union address",
+   "gold": [
+    "Woodrow Wilson"
+   ],
+   "panel": "George Washington",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3587",
+   "question": "when was the tower of london finished being built",
+   "gold": [
+    "1078"
+   ],
+   "panel": "About 1100 (White Tower)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1547",
+   "question": "what is the meaning of auv in cars",
+   "gold": [
+    "action utility vehicles"
+   ],
+   "panel": "Activity (or Asian) Utility Vehicle",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1171",
+   "question": "what is the highest base on the ph scale",
+   "gold": [
+    "greater than 14"
+   ],
+   "panel": "pH 14",
+   "ambiguous": null
+  },
+  {
+   "id": "nq150",
+   "question": "derek and meredith get back together season 3",
+   "gold": [
+    "Staring at the Sun"
+   ],
+   "panel": "Yes",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2454",
+   "question": "what is the main religion in british columbia",
+   "gold": [
+    "Protestant",
+    "Catholic"
+   ],
+   "panel": "Christianity (though most residents report no religion)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3332",
+   "question": "what was the religion in persia before islam",
+   "gold": [
+    "the Zoroastrian religion",
+    "Zoroastrian"
+   ],
+   "panel": "Zoroastrianism",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2107",
+   "question": "where does junior want to go to find hope",
+   "gold": [
+    "off the rez"
+   ],
+   "panel": "Reardan (the off-reservation high school)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1247",
+   "question": "who is the first indian climber of mount everest",
+   "gold": [
+    "Bachendri Pal"
+   ],
+   "panel": "Avtar Singh Cheema",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3484",
+   "question": "latest season on keeping up with the kardashians",
+   "gold": [
+    "fourteen",
+    "14"
+   ],
+   "panel": "Season 20 (final season, 2021)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1593",
+   "question": "when is the new season of wentworth coming out",
+   "gold": [
+    "19 June 2018"
+   ],
+   "panel": "No new season; it ended with Season 9 (2021)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq942",
+   "question": "who is the no. 1 ranked tennis player in the world",
+   "gold": [
+    "Rafael Nadal"
+   ],
+   "panel": "Jannik Sinner (men), Aryna Sabalenka (women)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq92",
+   "question": "describe the three phases of the normal blood clotting process",
+   "gold": [
+    "blood coagulation",
+    "vasoconstriction,"
+   ],
+   "panel": "Vascular spasm, platelet plug formation, coagulation (fibrin clot)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2231",
+   "question": "how many nfl games were played in london",
+   "gold": [
+    "21"
+   ],
+   "panel": "~45 (42 through 2025)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2760",
+   "question": "what is the white stork a symbol for in western culture",
+   "gold": [
+    "bringing babies to new parents"
+   ],
+   "panel": "Childbirth (delivering babies)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1529",
+   "question": "when is chinese new year and what year is it",
+   "gold": [
+    "the year of the Dog",
+    "Friday, 16 February",
+    "year of the Dog"
+   ],
+   "panel": "Feb 6, 2027 \u2013 Year of the Goat (now Year of the Horse)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1291",
+   "question": "when did the continental congress vote to adopt the declaration of independence",
+   "gold": [
+    "July 2, 1776"
+   ],
+   "panel": "July 4, 1776",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3271",
+   "question": "what awards did the curious case of benjamin button win",
+   "gold": [
+    "Best Makeup",
+    "Best Visual Effects",
+    "Best Art Direction"
+   ],
+   "panel": "3 Oscars (Art Direction, Makeup, Visual Effects), plus BAFTAs",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2943",
+   "question": "where does sleeping freshmen never lie take place",
+   "gold": [
+    "J.P. Zenger High"
+   ],
+   "panel": "A high school (Hubbard High, Pennsylvania)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1493",
+   "question": "how many farmers are there in the usa",
+   "gold": [
+    "3.2 million"
+   ],
+   "panel": "About 3.4 million producers (about 1.9 million farms)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq1403",
+   "question": "when is last time the astros won the world series",
+   "gold": [
+    "2017"
+   ],
+   "panel": "2022",
+   "ambiguous": null
+  },
+  {
+   "id": "nq806",
+   "question": "who has the most followers on the instagram",
+   "gold": [
+    "Instagram's own account",
+    "Selena Gomez"
+   ],
+   "panel": "Cristiano Ronaldo",
+   "ambiguous": null
+  },
+  {
+   "id": "nq202",
+   "question": "what role does the president play in foreign affairs",
+   "gold": [
+    "negotiates treaties with foreign nations"
+   ],
+   "panel": "Chief diplomat and commander in chief who directs foreign policy",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2804",
+   "question": "where does the last name hidalgo come from",
+   "gold": [
+    "Spanish"
+   ],
+   "panel": "Spain (from \"hijo de algo,\" minor nobility)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq98",
+   "question": "types of skiing in the winter olympics 2018",
+   "gold": [
+    "Slalom",
+    "Downhill",
+    "Super-G",
+    "Giant slalom",
+    "Slalom \u2013 (SC)"
+   ],
+   "panel": "Alpine, cross-country, freestyle, Nordic combined, ski jumping",
+   "ambiguous": null
+  },
+  {
+   "id": "nq438",
+   "question": "when was the first temple built in jerusalem",
+   "gold": [
+    "the mid-10th century BCE"
+   ],
+   "panel": "c. 957 BCE (10th century BCE)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3116",
+   "question": "the basic steps of rational decision making include defining goals and",
+   "gold": [
+    "Implementation of plans/policies"
+   ],
+   "panel": "Identifying and evaluating alternatives",
+   "ambiguous": null
+  },
+  {
+   "id": "nq2321",
+   "question": "what was the ancient chinese umbrella used for",
+   "gold": [
+    "a defense against rain"
+   ],
+   "panel": "Protection from sun (and rain)",
+   "ambiguous": null
+  },
+  {
+   "id": "nq3102",
+   "question": "who played mark on the show the rifleman",
+   "gold": [
+    "John Ernest Crawford"
+   ],
+   "panel": "Johnny Crawford",
+   "ambiguous": null
+  },
+  {
+   "id": "nq205",
+   "question": "who translated the play neel darpan into english",
+   "gold": [
+    "Michael Madhusudan Dutta",
+    "Reverend J.Long"
+   ],
+   "panel": "Michael Madhusudan Dutt",
+   "ambiguous": null
+  }
+ ],
+ "parse_rate": 1.0
+}

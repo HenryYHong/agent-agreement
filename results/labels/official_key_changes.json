@@ -1,0 +1,128 @@
+[
+  {
+    "id": "id1204",
+    "helm_key": 8,
+    "official_key": 5,
+    "top10_consensus": 5,
+    "votes_for_consensus": 7,
+    "consensus_matches_official": true,
+    "acc": 0.6231884057971014
+  },
+  {
+    "id": "id6247",
+    "helm_key": 2,
+    "official_key": 4,
+    "top10_consensus": 2,
+    "votes_for_consensus": 8,
+    "consensus_matches_official": false,
+    "acc": 0.855072463768116
+  },
+  {
+    "id": "id6434",
+    "helm_key": 6,
+    "official_key": 1,
+    "top10_consensus": 6,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.782608695652174
+  },
+  {
+    "id": "id1666",
+    "helm_key": 0,
+    "official_key": 8,
+    "top10_consensus": 0,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.6666666666666666
+  },
+  {
+    "id": "id6442",
+    "helm_key": 8,
+    "official_key": 5,
+    "top10_consensus": 8,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.6666666666666666
+  },
+  {
+    "id": "id1678",
+    "helm_key": 9,
+    "official_key": 2,
+    "top10_consensus": 9,
+    "votes_for_consensus": 9,
+    "consensus_matches_official": false,
+    "acc": 0.6521739130434783
+  },
+  {
+    "id": "id6804",
+    "helm_key": 5,
+    "official_key": 1,
+    "top10_consensus": 5,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.8985507246376812
+  },
+  {
+    "id": "id6797",
+    "helm_key": 6,
+    "official_key": 4,
+    "top10_consensus": 6,
+    "votes_for_consensus": 8,
+    "consensus_matches_official": false,
+    "acc": 0.8115942028985508
+  },
+  {
+    "id": "id6389",
+    "helm_key": 0,
+    "official_key": 9,
+    "top10_consensus": 0,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.7101449275362319
+  },
+  {
+    "id": "id1660",
+    "helm_key": 7,
+    "official_key": 6,
+    "top10_consensus": 7,
+    "votes_for_consensus": 7,
+    "consensus_matches_official": false,
+    "acc": 0.15942028985507245
+  },
+  {
+    "id": "id6241",
+    "helm_key": 0,
+    "official_key": 2,
+    "top10_consensus": 0,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.927536231884058
+  },
+  {
+    "id": "id1326",
+    "helm_key": 6,
+    "official_key": 9,
+    "top10_consensus": 6,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.927536231884058
+  },
+  {
+    "id": "id6447",
+    "helm_key": 7,
+    "official_key": 4,
+    "top10_consensus": 7,
+    "votes_for_consensus": 10,
+    "consensus_matches_official": false,
+    "acc": 0.8115942028985508
+  },
+  {
+    "id": "id1773",
+    "helm_key": 9,
+    "official_key": 8,
+    "top10_consensus": 1,
+    "votes_for_consensus": 7,
+    "consensus_matches_official": false,
+    "acc": 0.028985507246376812
+  }
+]

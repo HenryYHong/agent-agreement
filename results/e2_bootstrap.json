@@ -1,0 +1,154 @@
+{
+ "reps": 2000,
+ "seed": 0,
+ "judges_271": {
+  "n": 271,
+  "silent_share": {
+   "mixed_pre": 0.23333333333333334,
+   "mixed_post": 0.4482758620689655,
+   "pool9": 0.13793103448275862,
+   "opus_pre": 0.7241379310344828
+  },
+  "errors": {
+   "mixed_pre": 30,
+   "mixed_post": 29,
+   "pool9": 29,
+   "opus_pre": 29
+  },
+  "silent_errors": {
+   "mixed_pre": 7,
+   "mixed_post": 13,
+   "pool9": 4,
+   "opus_pre": 21
+  },
+  "debate": {
+   "value": 0.2149425287356322,
+   "ci95": [
+    0.06356506962864723,
+    0.37996135752688154
+   ],
+   "share_of_resamples_le_0": 0.0025
+  },
+  "vs_pool9": {
+   "value": 0.3103448275862069,
+   "ci95": [
+    0.14367355092507225,
+    0.49245199843260173
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "opus_mixed": {
+   "value": 0.4908045977011494,
+   "ci95": [
+    0.2777618135376756,
+    0.6990959079283887
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "mixed_fixed": 8,
+  "mixed_broke": 7,
+  "split_to_unanimous": 49,
+  "split_to_unanimous_wrong": 5,
+  "binom_p_two_sided": 1.0
+ },
+ "original_271": {
+  "n": 271,
+  "silent_share": {
+   "mixed_pre": 0.40384615384615385,
+   "mixed_post": 0.6326530612244898,
+   "pool9": 0.36,
+   "opus_pre": 0.7727272727272727
+  },
+  "errors": {
+   "mixed_pre": 52,
+   "mixed_post": 49,
+   "pool9": 50,
+   "opus_pre": 44
+  },
+  "silent_errors": {
+   "mixed_pre": 21,
+   "mixed_post": 31,
+   "pool9": 18,
+   "opus_pre": 34
+  },
+  "debate": {
+   "value": 0.22880690737833598,
+   "ci95": [
+    0.11171816865815043,
+    0.35702639751552795
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "vs_pool9": {
+   "value": 0.27265306122448985,
+   "ci95": [
+    0.14490530303030302,
+    0.4178596306943831
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "opus_mixed": {
+   "value": 0.36888111888111885,
+   "ci95": [
+    0.2237527198460391,
+    0.5222672204100757
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "mixed_fixed": 9,
+  "mixed_broke": 6,
+  "split_to_unanimous": 49,
+  "split_to_unanimous_wrong": 9,
+  "binom_p_two_sided": 0.6072387695312499
+ },
+ "original_295": {
+  "n": 295,
+  "silent_share": {
+   "mixed_pre": 0.4057971014492754,
+   "mixed_post": 0.6065573770491803,
+   "pool9": 0.3384615384615385,
+   "opus_pre": 0.7454545454545455
+  },
+  "errors": {
+   "mixed_pre": 69,
+   "mixed_post": 61,
+   "pool9": 65,
+   "opus_pre": 55
+  },
+  "silent_errors": {
+   "mixed_pre": 28,
+   "mixed_post": 37,
+   "pool9": 22,
+   "opus_pre": 41
+  },
+  "debate": {
+   "value": 0.20076027559990495,
+   "ci95": [
+    0.0802871456500489,
+    0.3220869135146307
+   ],
+   "share_of_resamples_le_0": 0.0005
+  },
+  "vs_pool9": {
+   "value": 0.26809583858764185,
+   "ci95": [
+    0.15343177526318919,
+    0.3838361199072566
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "opus_mixed": {
+   "value": 0.3396574440052701,
+   "ci95": [
+    0.19575460398539113,
+    0.4806551456817413
+   ],
+   "share_of_resamples_le_0": 0.0
+  },
+  "mixed_fixed": 15,
+  "mixed_broke": 7,
+  "split_to_unanimous": 56,
+  "split_to_unanimous_wrong": 10,
+  "binom_p_two_sided": 0.13380050659179688
+ }
+}

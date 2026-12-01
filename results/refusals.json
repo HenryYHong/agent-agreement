@@ -1,0 +1,17 @@
+{
+ "by_model": {
+  "sonnet": {
+   "refused": 3,
+   "total": 1485
+  },
+  "fable": {
+   "refused": 3,
+   "total": 1344
+  },
+  "opus": {
+   "refused": 3,
+   "total": 1594
+  }
+ },
+ "refused_items": []
+}

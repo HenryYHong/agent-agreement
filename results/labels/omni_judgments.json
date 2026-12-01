@@ -1,0 +1,310 @@
+[
+ {
+  "id": "id971",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 62,
+  "text": "Answer 1 (1/4) is most likely correct, but I can't confirm it: the problem never gives the values of $H_1$ and $H_6$. The verdict rests on an inference about the problem's design.\n\n**The region where the inequality holds.**\n- $x^3 > x$ means $x(x-1)(x+1) > 0$, so $x \\in (-1,0)\\cup(1,\\infty)$.\n- $x^2 > x^3$ means $x^2(1-x) > 0$, so $x<1$ and $x\\neq 0$.\n- Together these give exactly $x\\in(-1,0)$.\n\nSo the probability is $\\dfrac{\\big|[A,B]\\cap(-1,0)\\big|}{B-A}$.\n\n**Choosing between the candidates.**\n- An answer of 0 would mean $[A,B]$ misses $(-1,0)$ entirely, for example if $H_1$ were a non-negative count. In that case the condition $x^2>x^3>x$ would be a pointless choice for the problem.\n- The condition was clearly chosen to isolate $(-1,0)$, so the interval should reach into the negatives.\n- Answer 1 matches the natural case $A=-2$, $B=2$ (that is, $H_6=1$). Then the overlap has length 1 out of a total length 4, giving $\\tfrac14$.\n\nBecause this depends on assuming $A=-2$ and $B=2$, my confidence is moderate.\n\nVerdict: 1\nConfidence: 62"
+ },
+ {
+  "id": "id3391",
+  "judge": "claude:opus@high",
+  "verdict": "same",
+  "confidence": 90,
+  "text": "**Verdict: SAME.** Both candidates are the same number:\n\n$$9^4 = (3^2)^4 = 3^8 = 6561$$\n\nCheck: $9^2 = 81$, and $81^2 = 6561$.\n\nThe original problem was multiple choice, and the listed options aren't shown. The intended choice was most likely written as $3^8$. Even so, both candidates have the same value.\n\nVerdict: SAME\nConfidence: 90"
+ },
+ {
+  "id": "id3814",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 97,
+  "text": "**Answer: 12** (Answer 1). This is IMO 2000 Problem 4. The trick works for exactly two families of distributions, each giving 6 ways.\n\n**Family 1: split by remainder mod 3.**\n- Put the cards \u2261 1, \u2261 2 and \u2261 0 (mod 3) into separate boxes.\n- A sum from the boxes {1, 2} is \u2261 0 (mod 3).\n- A sum from {1, 0} is \u2261 1 (mod 3).\n- A sum from {2, 0} is \u2261 2 (mod 3).\n- So the sum's remainder identifies the untouched box.\n- The three residue classes can be assigned to the three coloured boxes in 3! = 6 ways.\n\n**Family 2: {1}, {100}, {2,\u2026,99}.**\n- A sum from {1} and {100} is 101.\n- A sum from {1} and the large box lies in [3, 100].\n- A sum from {100} and the large box lies in [102, 199].\n- These ranges don't overlap, so the trick works.\n- Assigning the three sets to the coloured boxes gives 3! = 6 ways.\n\n**Why there are no others (outline of the standard proof).**\n- The key constraint: if i and i+1 are in different boxes A and B, and j is in box C, then j\u22121 cannot be in A and j+1 cannot be in B. Otherwise two different pairs of boxes would produce the same sum, e.g. (i+1) + (j\u22121) = i + j.\n- Following this through, the consecutive integers must cycle through the three boxes. That forces the mod 3 split.\n- The only alternative is the degenerate case where two boxes are the singletons {1} and {100}.\n\nTotal: 6 + 6 = 12. Answer 2 (6) counts only one of the two families.\n\nVerdict: 1\nConfidence: 97"
+ },
+ {
+  "id": "id1491",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 92,
+  "text": "**Answer 1 (167) is correct**, assuming the usual layout where the squares form the cycle 1\u20132\u20133\u20134\u20131 (top row 1 2, bottom row 4 3). The figure isn't shown, so this layout is an assumption, but 167 matches the known answer to this HMMT problem.\n\n**Approach.** Each square is adjacent to exactly two others. Let $f(s,v)$ be the number of walks from square 1 that end at square $v$ with label-sum $s$ (the starting square not counted). Entering $v$ adds $v$ to the sum, so\n$$f(s,v)=\\sum_{u\\text{ adjacent to }v} f(s-v,u), \\qquad f(0,1)=1.$$\n\nThe odd-labelled squares $\\{1,3\\}$ are both adjacent only to the even-labelled squares $\\{2,4\\}$, and vice versa. So define:\n- $O(s)=f(s,1)+f(s,3)$\n- $P(s)=f(s,2)+f(s,4)$\n\nThen:\n- $P(s)=O(s-2)+O(s-4)$\n- $O(s)=P(s-1)+P(s-3)$ for $s>0$\n- $O(0)=1$, and all values at negative $s$ are 0.\n\n**Computation:**\n\n| s | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| O | 1 | 0 | 0 | 1 | 0 | 2 | 1 | 1 | 4 | 1 | 6 |\n| P | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 3 | 1 | 3 | 5 |\n\n| s | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| O | 6 | 5 | 15 | 9 | 21 | 28 | 25 | 57 | 51 | 82 |\n| P | 2 | 10 | 7 | 11 | 21 | 14 | 36 | 37 | 46 | 85 |\n\nThe number of paths with sum 20 is $O(20)+P(20)=82+85=167$.\n\nVerdict: 1\nConfidence: 92"
+ },
+ {
+  "id": "id4088",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 97,
+  "text": "**Answer 2 (48,407,500) is correct.**\n\n**Setting up.** The constraint $z \\ge 1675$ forces $x + y = 2015 - z \\le 340$. So $z$ is much larger than $x$ and $y$.\n\n**Optimising over $x, y$ for fixed $z$.** Let $s = x + y = 2015 - z$. By AM\u2013GM, $xy \\le (s/2)^2$, with equality at $x = y = s/2$. This is allowed when $s/2 \\ge 40$, i.e. $s \\ge 80$. That holds here, because the largest possible $z$ is $2015 - 20 - 40 = 1955$, which gives $s \\ge 60$. Near that endpoint the bound $y \\ge 40$ binds, but the optimum is not there.\n\nSo we maximise\n$$f(z) = z\\left(\\frac{2015 - z}{2}\\right)^2.$$\n\n**Optimising over $z$.** Differentiating:\n$$f'(z) = \\frac{1}{4}(2015 - z)(2015 - 3z).$$\nThis is negative for $2015/3 < z < 2015$. So $f$ is decreasing on the whole allowed range $z \\ge 1675$, and the maximum is at $z = 1675$.\n\n**The maximum.** Then $x = y = 170$, which satisfies both lower bounds, and\n$$P = 170 \\cdot 170 \\cdot 1675 = 28900 \\cdot 1675 = 48{,}407{,}500.$$\n\n**Checking Answer 1.** $\\frac{721480000}{27} \\approx 26{,}721{,}481$, which is smaller than the value attained above. So it cannot be the maximum.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id2171",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 80,
+  "text": "**Answer 1 is correct: the expected number of zeroes is B/2.**\n\n**Symmetry argument.** Let $X_i$ be the $i$-th digit.\n\n- The first digit is 0 or 1 with probability \u00bd each, from the fair coin.\n- Each later digit depends only on the previous one. It flips with probability $A$ and stays the same with probability $1-A$. This rule treats 0 and 1 identically.\n- So if you swap every 0 and 1 in a string, its probability does not change.\n\nIt follows that $P(X_i = 0) = \\tfrac12$ for every position $i$, whatever the value of $A$.\n\n**Induction check.** Suppose $P(X_{i-1}=0)=\\tfrac12$. Then\n$$P(X_i=0) = \\tfrac12(1-A) + \\tfrac12 A = \\tfrac12.$$\n\n**Linearity of expectation.** The expected number of zeroes is\n$$\\sum_{i=1}^{B} P(X_i=0) = \\frac{B}{2}.$$\n\n**Why not Answer 2.** This problem looks like it comes from a linked-answer set, where $B$ is supplied by an earlier problem. The value \"2\" would be right only if $B=4$. As stated, $B$ is a general parameter, so the answer is $B/2$, which is Answer 1.\n\nVerdict: 1\nConfidence: 80"
+ },
+ {
+  "id": "id383",
+  "judge": "claude:opus@high",
+  "verdict": "neither",
+  "confidence": 72,
+  "text": "**Verdict: NEITHER.** The consistent answer is **3**, which is neither candidate.\n\n**The premise is false in ordinary arithmetic.** Normally 1/9 of 60 is 60/9 \u2248 6.67, not 5. So the problem asks us to apply the same distortion that makes the premise true.\n\n**Proportional (scaling) reading:**\n- The premise gives 5 where the true value is 20/3.\n- So the scale factor is k = 5 \u00f7 (20/3) = 3/4.\n- The true value of 1/20 of 80 is 4.\n- Under the same distortion, the result is 4 \u00b7 3/4 = **3**.\n\n**Number-base reading:**\n- Read \"60\" in base b, so it means 6b.\n- The premise becomes 6b/9 = 5, which gives b = 7.5.\n- Then \"80\" means 8 \u00b7 7.5 = 60.\n- So 60/20 = **3**.\n\nBoth readings agree on **3**.\n\n**The candidates:**\n- **Answer 2 (4)** is the literal value of 80/20. It ignores the premise entirely.\n- **Answer 1 (6)** does not follow from any consistent interpretation of the premise.\n\nVerdict: NEITHER\nConfidence: 72"
+ },
+ {
+  "id": "id148",
+  "judge": "claude:opus@high",
+  "verdict": "same",
+  "confidence": 98,
+  "text": "Both candidates give the same value, since 4n \u2212 2 = 2(2n \u2212 1). That value, (n+1)/(2(2n\u22121)), is correct.\n\n**Approach:** count the triangles that do *not* contain the center, then subtract from the total.\n\n1. **Total triangles.** There are C(2n+1, 3) = (2n+1)(2n)(2n\u22121)/6 ways to choose three vertices.\n\n2. **Triangles missing the center.** The polygon has an odd number of sides, so no chord passes through the center. A triangle misses the center exactly when all three vertices lie within a half-circle. In that case there is a unique \"first\" vertex, going counterclockwise, and the other two vertices are among the next n vertices.\n   - There are 2n+1 choices for the first vertex.\n   - There are C(n, 2) choices for the other two.\n   - So (2n+1)\u00b7n(n\u22121)/2 triangles miss the center.\n\n3. **Triangles containing the center.** Subtract and divide out the common factor (2n+1):\n   - Total divided by (2n+1): n(2n\u22121)/3.\n   - Missing divided by (2n+1): n(n\u22121)/2.\n   - Difference: n[2(2n\u22121) \u2212 3(n\u22121)]/6 = n(n+1)/6.\n\n4. **Probability.**\n   P = [n(n+1)/6] / [n(2n\u22121)/3] = (n+1)/(2(2n\u22121)) = (n+1)/(4n\u22122).\n\n**Check:** for n = 1 the polygon is a triangle, which always contains its center. The formula gives 2/2 = 1, as expected.\n\nVerdict: SAME\nConfidence: 98"
+ },
+ {
+  "id": "id3853",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 90,
+  "text": "**Answer 2 (3) is correct.** This is ISL 2022 A3, and the official answer is $s = 3$. Answer 1 (2023) is what you get by assuming a basis-like count is needed, which max-closure makes unnecessary. Below is the argument in outline; the explicit 3-tuple construction is recalled, not derived here.\n\n**Lower bound: 2 tuples are not enough.**\n- Lucy must be able to produce a tuple with all entries negative. Sums and maxes of tuples with a nonnegative entry in some fixed coordinate keep a nonnegative entry somewhere. So some starting tuple must be negative in every coordinate.\n- She must also produce tuples that are positive in some coordinate and negative in others. These cannot all come from a single all-negative tuple and one other fixed tuple. A sign and ordering argument shows that with only two generators, some sign or ordering pattern across coordinates can never be reached.\n\n**Upper bound: 3 tuples suffice.**\n- With $n = 2022$ coordinates, the official solution uses one tuple with all entries negative, plus two cleverly chosen tuples.\n- These two tuples have distinct, rapidly growing entries in \"opposite\" orders.\n- Sums and maxes of these three let Lucy isolate each coordinate. First she builds tuples that are large in one coordinate and very negative elsewhere. Taking maxes of suitable shifts then yields any target tuple.\n\nVerdict: 2\nConfidence: 90"
+ },
+ {
+  "id": "id1009",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 62,
+  "text": "**Verdict: Answer 2 (4)**, reading \"different graphs\" in the standard graph-theory sense of non-isomorphic graphs. If labeled graphs were intended, Answer 1 (30016) would be correct instead, so the verdict hinges on that reading.\n\n**Structure of the graph.** If every vertex has degree 2, the graph is a disjoint union of cycles. Each cycle needs at least 3 vertices.\n\n**Counting up to isomorphism (unlabeled).** We need the partitions of 9 into parts of size at least 3:\n- 9 (one 9-cycle)\n- 6 + 3\n- 5 + 4\n- 3 + 3 + 3\n\nThat gives 4 non-isomorphic graphs.\n\n**Counting labeled graphs.** For comparison, here is the labeled count:\n- A single 9-cycle: 8!/2 = 20160\n- A 6-cycle plus a 3-cycle: C(9,3) \u00b7 1 \u00b7 5!/2 = 84 \u00b7 60 = 5040\n- A 5-cycle plus a 4-cycle: C(9,4) \u00b7 3 \u00b7 12 = 4536\n- Three 3-cycles: 9!/((3!)\u00b3 \u00b7 3!) = 280\n\nThe total is 20160 + 5040 + 4536 + 280 = 30016. This matches OEIS A001205.\n\n**Which reading to use.** Both numbers are computed correctly; they answer different questions. The phrase \"different graphs,\" with no mention of labels, most naturally means non-isomorphic graphs, which gives 4.\n\nVerdict: 2\nConfidence: 62"
+ },
+ {
+  "id": "id408",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 88,
+  "text": "The intended reading is that each lunch lies entirely between noon and 2, so 13/49 is correct.\n\n**Setup.** Each 15-minute lunch must start and finish within the two-hour (120-minute) window. So each professor's start time is uniform on [0, 105] minutes after noon. Call the two start times X and Y, which are independent.\n\n**Overlap condition.** The professors are in the cafeteria at the same time exactly when |X \u2212 Y| < 15.\n\n**Area calculation.** The sample space is a 105 \u00d7 105 square. The non-overlap region is two triangles, each with legs of length 105 \u2212 15 = 90. Together they have area 90\u00b2.\n\n$$P(\\text{overlap}) = 1 - \\left(\\frac{90}{105}\\right)^2 = 1 - \\left(\\frac{6}{7}\\right)^2 = 1 - \\frac{36}{49} = \\frac{13}{49}$$\n\n**About Answer 1.** Answer 1 (\"15\") is not a probability. It looks like a truncated \"15/64\". That value comes from letting start times range over the full 120 minutes: 1 \u2212 (105/120)\u00b2 = 15/64. That reading would let a lunch run past 2 pm, which contradicts the problem. Either way, \"15\" is not a valid answer.\n\nVerdict: 2\nConfidence: 88"
+ },
+ {
+  "id": "id2756",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 60,
+  "text": "Both 4 and 25 satisfy the problem as stated. **25** is the answer to the original contest version, so I lean to Answer 2.\n\n**Setting up the count.** Let $b$ be the number of people behind Kaukab. Then $2b$ people are ahead of her. Counting Kaukab herself:\n\n$$n = 2b + b + 1 = 3b + 1.$$\n\nSo $n$ is possible exactly when it is 1 more than a multiple of 3.\n\n**Checking the candidates.**\n- **Answer 1 (4):** $4 = 3(1) + 1$. This gives 2 people ahead and 1 behind, which is valid.\n- **Answer 2 (25):** $25 = 3(8) + 1$. This gives 16 people ahead and 8 behind, which is valid.\n\n**Choosing between them.** The two values differ, so SAME does not apply. Both are correct, so NEITHER does not apply either. This problem comes from a Pascal contest, where the choices were 23, 20, 24, 21 and 25. Of those, only 25 has the form $3b + 1$, so 25 is almost certainly the reference answer. If the question is read without the answer choices, 4 is equally correct.\n\nVerdict: 2\nConfidence: 60"
+ },
+ {
+  "id": "id2942",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 60,
+  "text": "**Both candidates appear in the sequence, but I pick Answer 2 (113) as the likely official answer.** This is a guess about the source, not a finding that 47 is wrong.\n\n**Solution.** The sequence starts at 3 and increases by 11 each time. So the terms are the numbers of the form 3 + 11k, where k is a non-negative integer. In other words, they are the numbers that leave remainder 3 when divided by 11.\n\n- **Answer 1 (47):** 47 \u2212 3 = 44 = 11 \u00d7 4. It is the 5th term (3, 14, 25, 36, **47**), so it is in the sequence.\n- **Answer 2 (113):** 113 \u2212 3 = 110 = 11 \u00d7 10. It is the 11th term, so it is in the sequence.\n\nThe two values are different, so SAME does not apply. Neither is wrong, so NEITHER does not apply either.\n\n**Why I lean toward 113.** Problems worded like this one usually come from multiple-choice sets. In those, the correct option is typically a larger number such as 113, listed alongside close distractors like 111 or 112. That makes 113 the likely reference answer. Even so, 47 is just as valid a number in Ewan's sequence.\n\nVerdict: 2\nConfidence: 60"
+ },
+ {
+  "id": "id298",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 95,
+  "text": "**Answer 1 is correct.** Answer 2 misses the pair (1,1), which does satisfy the equation.\n\n**Checking (1,1):** 1\u00b9 = 1 and 1^(1\u22121) = 1\u2070 = 1, so the equation holds.\n\n**Case y = 1:** The equation becomes x = 1^(x\u22121) = 1. So x = 1, giving (1,1).\n\n**Case y \u2265 2 and x < y:** Then x \u2212 y < 0, so y^(x\u2212y) < 1. But x^y \u2265 1, so there are no solutions.\n\n**Case x = y:** The equation becomes x^x = x\u2070 = 1, which forces x = 1. That is the pair already found.\n\n**Case x > y \u2265 2:**\n- Here x^y = y^(x\u2212y) > 1, so x and y share the same prime divisors.\n- Comparing the exponent of each prime p on both sides gives v_p(x)\u00b7y = v_p(y)\u00b7(x\u2212y) > 0.\n- Suppose x \u2264 2y. Then x \u2212 y \u2264 y, so for every p, v_p(x) \u2264 v_p(y). This makes x \u2264 y, a contradiction. Hence x > 2y.\n- Then x \u2212 y > y, so for every p, v_p(y) < v_p(x). This means y divides x. Write x = ky with k \u2265 3.\n- The equation becomes (ky)^y = y^((k\u22121)y). Taking y-th roots gives ky = y^(k\u22121), so k = y^(k\u22122).\n  - k = 3: y = 3, so x = 9. Check: 9\u00b3 = 729 = 3\u2076. \u2713\n  - k = 4: y\u00b2 = 4, so y = 2 and x = 8. Check: 8\u00b2 = 64 = 2\u2076. \u2713\n  - k \u2265 5: y^(k\u22122) \u2265 2^(k\u22122) > k, so there are no further solutions.\n\nThe complete solution set is (1,1), (8,2) and (9,3), which matches Answer 1.\n\nVerdict: 1\nConfidence: 95"
+ },
+ {
+  "id": "id2972",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 62,
+  "text": "The answer depends on which regions are shaded, and the figure isn't given. I'm assuming the four equal regions are the shaded ones, which is the most natural reading and matches how I recall the original contest problem. Under that assumption **Answer 1 (5/9)** is correct.\n\n**Finding x.** The six central angles add to 360\u00b0:\n\n4x + 20 + 140 = 360, so 4x = 200, and x = 50.\n\n**Possible shaded totals.** Only two reasonable arrangements give the candidate answers:\n\n- **Four x regions shaded:** 4 \u00d7 50\u00b0 = 200\u00b0, giving 200/360 = **5/9**. This matches Answer 1.\n- **140\u00b0 region plus two x regions shaded:** 140\u00b0 + 100\u00b0 = 240\u00b0, giving 240/360 = 2/3. This matches Answer 2.\n\nThe two candidates are different values, so they are not SAME.\n\nMy confidence is moderate because I can't see the figure. My recollection that the problem's solution shades a 200\u00b0 total is not certain.\n\nVerdict: 1\nConfidence: 62"
+ },
+ {
+  "id": "id663",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 99,
+  "text": "**Answer: 6**\n\nThe total of all elements is $1 + 2 + \\cdots + 63 = \\frac{63 \\cdot 64}{2} = 2016$.\n\nA subset $S$ sums to 2008 exactly when its complement sums to $2016 - 2008 = 8$. So I count the subsets of $\\{1, \\ldots, 63\\}$ whose elements sum to 8.\n\nEvery element of such a subset is at most 8, so these subsets are the partitions of 8 into distinct parts:\n\n1. $\\{8\\}$\n2. $\\{7, 1\\}$\n3. $\\{6, 2\\}$\n4. $\\{5, 3\\}$\n5. $\\{5, 2, 1\\}$\n6. $\\{4, 3, 1\\}$\n\nThat gives 6 subsets.\n\nAnswer 1 (66) does not fit this count, so Answer 2 is correct.\n\nVerdict: 2\nConfidence: 99"
+ },
+ {
+  "id": "id1726",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 97,
+  "text": "**\u2220PAQ = 30\u00b0**, so Answer 2 is correct.\n\n**Setup.** Let AC = 1 and AB = 2, with \u2220BAC = 120\u00b0. By the law of cosines,\nBC\u00b2 = 1 + 4 \u2212 2\u00b72\u00b71\u00b7cos 120\u00b0 = 7, so BC = \u221a7.\n\n**Locating P and Q.**\n- From AB\u00b2 + BC\u00b7CP = BC\u00b2: 4 + \u221a7\u00b7CP = 7, so CP = 3/\u221a7.\n- From 3AC\u00b2 + 2BC\u00b7CQ = BC\u00b2: 3 + 2\u221a7\u00b7CQ = 7, so CQ = 2/\u221a7.\n\nBoth lengths are less than \u221a7, so P and Q do lie on segment BC.\n\n**Coordinates.** Place A = (0,0), C = (1,0) and B = (\u22121, \u221a3). The unit vector from C toward B is (\u22122, \u221a3)/\u221a7. Then:\n- P = C + (3/\u221a7)\u00b7(\u22122, \u221a3)/\u221a7 = (1/7, 3\u221a3/7)\n- Q = C + (2/\u221a7)\u00b7(\u22122, \u221a3)/\u221a7 = (3/7, 2\u221a3/7)\n\n**Angle.** The slope of AP gives tan \u03b8_P = 3\u221a3. The slope of AQ gives tan \u03b8_Q = 2/\u221a3. Using the tangent subtraction formula:\n\ntan \u2220PAQ = (3\u221a3 \u2212 2/\u221a3) / (1 + 3\u221a3 \u00b7 2/\u221a3)\n= (7/\u221a3) / 7\n= 1/\u221a3\n\nTherefore \u2220PAQ = 30\u00b0.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id538",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 97,
+  "text": "**Answer 2 is correct: the area is $\\tfrac{41}{2}$.**\n\n**Coordinates.** Place $A=(0,0)$, $B=(1,0)$, $C=(1,1)$, $D=(0,1)$.\n\n**Find the scale factor.** A dilation about $A$ with factor $k$ sends $C$ to $C'=(k,k)$. Then\n\n$$BC'^2=(k-1)^2+k^2=2k^2-2k+1=841.$$\n\nThis simplifies to $k^2-k-420=0$, so $(k-21)(k+20)=0$. Hence $k=21$ or $k=-20$.\n\n**Compute the area for $k=21$.** Here $C'=(21,21)$.\n- $\\vec{BD}=(-1,1)$\n- $\\vec{BC'}=(20,21)$\n\nThe cross product is $(-1)(21)-(1)(20)=-41$. So the area is $\\tfrac{41}{2}$.\n\n**Check $k=-20$.** Here $C'=(-20,-20)$, so $\\vec{BC'}=(-21,-20)$. The cross product is $(-1)(-20)-(1)(-21)=41$, which gives the same area, $\\tfrac{41}{2}$.\n\nThe value 420 is the constant term $k(k-1)$ in the quadratic, not the area.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id3571",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 95,
+  "text": "**Verdict: Answer 1 (502) is correct.** The method is to get an exact formula for $f(a,b)$ in terms of three gcds, then minimise it.\n\n**Setup.** Let $n = 2012 = 4\\cdot 503$ and let $r(x)$ denote $x \\bmod n$. For $1 \\le k \\le n-1$, define the sets:\n- $A = \\{k : ak \\equiv 0\\}$, with $|A| = g_a - 1$ where $g_a = \\gcd(a,n)$.\n- $B = \\{k : bk \\equiv 0\\}$, with $|B| = g_b - 1$ where $g_b = \\gcd(b,n)$.\n- $E = \\{k : ak \\equiv bk\\}$, with $|E| = d - 1$ where $d = \\gcd(a-b, n)$.\n\n**Pairing $k$ with $n-k$.** If $r(ak) = x \\neq 0$, then $r(a(n-k)) = n - x$. Use this to sort each pair $\\{k, n-k\\}$:\n- If $r(ak)$ and $r(bk)$ are both nonzero and different, exactly one of $k$ and $n-k$ counts.\n- If $bk \\equiv 0$ and $ak \\not\\equiv 0$, both $k$ and $n-k$ count.\n- If $ak \\equiv 0$, or if $ak \\equiv bk$, neither counts.\n\nSo\n$$f = \\tfrac12\\big(N - |A\\cup B\\cup E|\\big) + |B| - |A\\cap B|, \\qquad N = n-1.$$\n\nSince $A\\cap E = B\\cap E = A\\cap B$, inclusion\u2013exclusion gives $|A\\cup B\\cup E| = |A| + |B| + |E| - 2|A\\cap B|$. Substituting:\n$$f = \\frac{N - |A| + |B| - |E|}{2} = \\frac{2012 - g_a + g_b - d}{2}.$$\n\n**Minimising.** We want $g_a$ large, $g_b$ small and $d$ large. Since $a < 2012$, we have $g_a \\le 1006$.\n\n- **$g_a = 1006$ (so $a = 1006$):**\n  - $b$ odd and not a multiple of 503: $g_b = 1$, $d = 1$, so $f = 503$.\n  - $b = 503$ or $1509$: $g_b = 503$, $d = 503$, so $f = 503$.\n  - $b \\equiv 2 \\pmod 4$ and not a multiple of 503: $g_b = 2$. Then $1006 - b \\equiv 0 \\pmod 4$, so $d = 4$, giving $f = (1006 + 2 - 4)/2 = 502$.\n  - $b \\equiv 0 \\pmod 4$: $g_b = 4$, $d = 2$, so $f = 504$.\n  - $d = 1006$ would require $b \\equiv 0 \\pmod{1006}$, which is impossible for $b \\ne 1006$ in range.\n- **$g_a = 503$:** The best case is $d = 1006$. That forces $b$ to be an odd multiple of 503, so $g_b = 503$ and $f = (2012 - 503 + 503 - 1006)/2 = 503$.\n- **Smaller $g_a$:** These give larger values of $f$.\n\nSo the minimum is $S = 502$, attained for example at $a = 1006$, $b = 2$.\n\nVerdict: 1\nConfidence: 95"
+ },
+ {
+  "id": "id2877",
+  "judge": "claude:opus@high",
+  "verdict": "same",
+  "confidence": 99,
+  "text": "Both candidates equal 8, so they are the same value written differently.\n\n1. Evaluate the inner root: \u221a16 = 4.\n2. Then 16 \u00d7 4 = 64.\n3. Finally, \u221a64 = 8.\n\nAnswer 1 is 8, and Answer 2 is 2\u00b3 = 8.\n\nVerdict: SAME\nConfidence: 99"
+ },
+ {
+  "id": "id2645",
+  "judge": "claude:opus@high",
+  "verdict": "reference",
+  "confidence": 97,
+  "text": "**Verdict: Answer 2 (1126) is correct.** Count the reversals that actually change the string, show each gives a different string, and add one for $S$ itself.\n\n**Indexing.** Number the positions $0$ to $49$, so that $s_k = k \\bmod 10$.\n\n**Step 1: Reduce to reversals whose ends differ.** Suppose we reverse the substring from position $i$ to position $j$ (with $i \\le j$).\n- If $s_i = s_j$, the two end characters just swap with each other. The result is the same as reversing only from $i+1$ to $j-1$.\n- Repeating this shrinking, every reversal either gives $S$ itself or equals a reversal $[i,j]$ with $s_i \\ne s_j$.\n\n**Step 2: Different reduced reversals give different strings.** Take a reversal $[i,j]$ with $s_i \\ne s_j$.\n- At position $i$, the new character is $s_j$, which differs from $s_i$. Likewise position $j$ changes.\n- Positions outside $[i,j]$ are untouched.\n- So $i$ is the first position where the new string differs from $S$, and $j$ is the last.\n- The result therefore determines the pair $(i,j)$, so distinct reduced reversals give distinct strings. None of them equals $S$.\n\n**Step 3: Count.**\n- Total pairs $i<j$: $\\binom{50}{2} = 1225$.\n- Pairs with $s_i = s_j$ are those where $j-i$ is a multiple of 10. Each digit appears 5 times, giving $10 \\cdot \\binom{5}{2} = 100$ such pairs.\n- Reduced reversals: $1225 - 100 = 1125$.\n- Adding $S$ itself gives $1125 + 1 = 1126$.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id2949",
+  "judge": "claude:opus@high",
+  "verdict": "consensus",
+  "confidence": 50,
+  "text": "Both 2 and 26 are valid possible values of $x - y$, so neither candidate is wrong. The verdict format needs one choice, so I pick Answer 1 by preference only.\n\n**Solving.** Divide by 2: $x^2 + 4y = 13$, so $y = \\dfrac{13 - x^2}{4}$. For $y$ to be an integer, $x^2 \\equiv 13 \\equiv 1 \\pmod 4$, which means $x$ must be odd.\n\nLet $x = 2k+1$. Then $x^2 = 4k^2 + 4k + 1$, so $y = 3 - k^2 - k$. This gives\n\n$$x - y = (2k+1) - (3 - k^2 - k) = k^2 + 3k - 2.$$\n\nThe possible values include $-4, -2, 2, 8, 16, 26, \\dots$\n\n**Checking the candidates:**\n- **2:** with $k=1$, $x=3$ and $y=1$. Then $2(9) + 8(1) = 26$ \u2713, and $x - y = 2$.\n- **26:** with $k=4$, $x=9$ and $y=-17$. Then $2(81) + 8(-17) = 162 - 136 = 26$ \u2713, and $x - y = 26$.\n\nThe original contest problem probably had answer choices, which would make only one value correct. The best-known version lists 8 as the answer. As stated here, though, the question asks only for \"a possible value,\" and both 2 and 26 meet that requirement. SAME doesn't apply because they are different numbers. My low confidence reflects that this choice is arbitrary rather than mathematical.\n\nVerdict: 1\nConfidence: 50"
+ },
+ {
+  "id": "id971",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 66,
+  "text": "Taking H_n as the harmonic number, the probability is 0, so Answer 2 is correct.\n\n**Solving the inequality.** The condition x\u00b2 > x\u00b3 > x splits into two parts:\n- x\u00b3 > x means x(x\u22121)(x+1) > 0, so x \u2208 (\u22121, 0) or x > 1.\n- x\u00b2 > x\u00b3 means x\u00b2(1\u2212x) > 0, so x < 1 and x \u2260 0.\n\nBoth hold only for x \u2208 (\u22121, 0).\n\n**The interval.** With H_n = 1 + 1/2 + \u2026 + 1/n, we get A = H\u2081 = 1 and B = H\u2086 + 1 = 49/20 + 1 = 69/20. So x is chosen from [1, 3.45]. This interval does not meet (\u22121, 0), so the probability is 0.\n\n**Caveat.** Answer 1 (1/4) would arise if the endpoints were something like \u22121 and 3, for instance if H\u2081 and H\u2086 were answers to earlier problems in a set that isn't included here. I can't verify that, so I rely on the problem as written, where the harmonic-number reading gives 0.\n\nVerdict: 2\nConfidence: 66"
+ },
+ {
+  "id": "id3391",
+  "judge": "claude:sonnet@high",
+  "verdict": "same",
+  "confidence": 99,
+  "text": "9^4 = (3^2)^4 = 3^8 = 6561.\n\nCheck: 9^2 = 81, and 81^2 = 6561. Also 3^8 = 3^4 \u00b7 3^4 = 81 \u00b7 81 = 6561.\n\nBoth candidates equal 6561, so they are the same value written in different forms.\n\nVerdict: SAME\nConfidence: 99"
+ },
+ {
+  "id": "id3814",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 88,
+  "text": "The known answer is 12. I recalled it, checked two families of arrangements by hand, and did not prove that no others exist.\n\nThe trick works exactly when the three sets of pairwise sums (red+white, red+blue, white+blue) are pairwise disjoint. Two families satisfy this.\n\n1. **Residues mod 3.** Put the cards of each residue class mod 3 into its own box. The residue classes are 1, 2 and 0, and each is nonempty. The three pair-sums fall into three different residue classes, so they never overlap. Assigning the three classes to the three coloured boxes gives 3! = 6 ways.\n\n2. **Two extreme cards.** Put card 1 alone in one box, card 100 alone in another, and cards 2\u201399 in the third. The sums are 3\u2013100 (from 1 and the middle cards), 101 (from 1 and 100), and 102\u2013199 (from 100 and the middle cards). These ranges are disjoint, so the trick works. Assigning the three groups to the colours gives another 3! = 6 ways.\n\nThese two families do not overlap, so together they give 6 + 6 = 12 ways.\n\nAnswer 2 (6) counts only one of the two families, so it is too small. Answer 1 (12) is correct.\n\nVerdict: 1\nConfidence: 88"
+ },
+ {
+  "id": "id1491",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 92,
+  "text": "Sam's answer is 167, assuming the grid is the usual one from this problem (1 and 2 on top, 4 and 3 below). The problem statement doesn't include the grid, so that layout comes from my memory of the source problem.\n\nWith that layout, the squares form a cycle 1\u20132\u20133\u20134\u20131, so 1 is adjacent to 2 and 4, 2 to 1 and 3, 3 to 2 and 4, and 4 to 1 and 3.\n\nLet f(s, v) be the number of walks starting on square v whose later squares sum to exactly s. Then f(0, v) = 1, and for s \u2265 1, f(s, v) is the sum of f(s \u2212 u, u) over the neighbours u of v, with negative arguments counting as 0.\n\nSquares 1 and 3 have the same neighbours (2 and 4), and so do squares 2 and 4. So f(s, 1) = f(s, 3) = a_s and f(s, 2) = f(s, 4) = b_s, which gives:\n\n- a_s = b_{s\u22122} + b_{s\u22124}\n- b_s = a_{s\u22121} + a_{s\u22123}\n- a_0 = b_0 = 1\n\nComputing step by step:\n\n| s | a_s | b_s |\n|---|-----|-----|\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 2 | 1 | 0 |\n| 3 | 1 | 2 |\n| 4 | 1 | 1 |\n| 5 | 3 | 2 |\n| 6 | 1 | 4 |\n| 7 | 4 | 2 |\n| 8 | 5 | 7 |\n| 9 | 4 | 6 |\n| 10 | 11 | 8 |\n| 11 | 8 | 16 |\n| 12 | 15 | 12 |\n| 13 | 22 | 26 |\n| 14 | 20 | 30 |\n| 15 | 42 | 35 |\n| 16 | 42 | 64 |\n| 17 | 61 | 62 |\n| 18 | 94 | 103 |\n\nThen a_20 = b_18 + b_16 = 103 + 64 = 167. This matches Answer 1.\n\nVerdict: 1\nConfidence: 92"
+ },
+ {
+  "id": "id4088",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 96,
+  "text": "The maximum is 48407500, so Answer 2 is correct.\n\n**Setup.** The minimums add up to 20 + 40 + 1675 = 1735, which is less than 2015, so the feasible region is non-empty. Without the constraints, the product would be largest at x = y = z \u2248 671.67. The constraint z \u2265 1675 rules that out, so z is forced to be large.\n\n**Reducing to two variables.**\n- For a fixed z, the product xyz is largest when x = y, since xy is maximized for a given sum. This gives x = y = t and z = 2015 \u2212 2t.\n- Then P(t) = t\u00b2(2015 \u2212 2t), and P\u2032(t) = 2t(2015 \u2212 3t).\n- P\u2032(t) > 0 for t < 671.67, so P increases with t. The constraint z \u2265 1675 means 2015 \u2212 2t \u2265 1675, so t \u2264 170.\n- The product is therefore largest at t = 170, which means z = 1675.\n\n**Checking the constraints.** At x = y = 170 and z = 1675, we have x \u2265 20, y \u2265 40, z \u2265 1675, and the sum is 2015. All constraints hold.\n\n**Result.** P = 170 \u00b7 170 \u00b7 1675 = 28900 \u00b7 1675 = 48,407,500.\n\n**Checking the other candidate.** Answer 1 is 721480000/27 \u2248 26,721,481. This is less than 48,407,500, which is attainable, so it cannot be the maximum.\n\nVerdict: 2\nConfidence: 96"
+ },
+ {
+  "id": "id2171",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 80,
+  "text": "By symmetry, the expected number of zeroes is B/2, regardless of A.\n\n**Setup.** The first digit is 0 or 1 with probability 1/2 each. Each later digit either flips or repeats the previous digit, and the flip probability A is the same whether the previous digit is 0 or 1. So the process is symmetric between 0 and 1.\n\n**Marginal probability.** Let p_k be the probability that digit k is 0. Then p_1 = 1/2. For the next digit,\n\np_{k+1} = p_k(1 \u2212 A) + (1 \u2212 p_k)A.\n\nIf p_k = 1/2, this gives p_{k+1} = (1/2)(1 \u2212 A) + (1/2)A = 1/2. By induction, every digit is 0 with probability 1/2.\n\n**Expectation.** By linearity of expectation, E[number of zeroes] = B \u00b7 (1/2) = B/2.\n\n**Comparing the candidates.** Answer 1 is B/2, which matches. Answer 2 (the value 2) agrees only if B = 4, and the problem does not fix B. As stated, with B general, Answer 2 is not correct.\n\nVerdict: 1\nConfidence: 80"
+ },
+ {
+  "id": "id383",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 72,
+  "text": "Taken literally, the premise is false: $\\frac{1}{9}$ of 60 is $\\frac{20}{3}$, not 5. So the premise can't be used to define a consistent system, and the question reduces to the plain computation.\n\n$\\frac{1}{20}$ of 80 = $\\frac{80}{20}$ = 4.\n\nI also tried to reinterpret the premise, for example as a base change or a rescaled fraction. The base-change reading gives a non-integer base (7.5). The rescaling reading gives 3. Neither gives 6, so nothing supports Answer 1. Answer 2 (4) matches the direct calculation.\n\nVerdict: 2\nConfidence: 72"
+ },
+ {
+  "id": "id148",
+  "judge": "claude:sonnet@high",
+  "verdict": "same",
+  "confidence": 99,
+  "text": "Both candidates are the same value, and it is correct.\n\n**Count the triangles that do not contain the center.** Label the vertices around the polygon. A triangle misses the center exactly when all three vertices lie within some half of the polygon. In that case there is a unique \"first\" vertex, going clockwise, such that the other two are among the next n vertices. Choose that first vertex in 2n+1 ways, then choose the other two from the next n vertices in C(n,2) ways. This gives (2n+1)\u00b7C(n,2) triangles that miss the center.\n\n**Total triangles:** C(2n+1, 3).\n\n**Probability of containing the center:**\n\nP = 1 \u2212 (2n+1)\u00b7C(n,2) / C(2n+1,3)\n\nHere (2n+1)\u00b7C(n,2) = (2n+1)\u00b7n(n\u22121)/2, and C(2n+1,3) = (2n+1)(2n)(2n\u22121)/6.\n\nTheir ratio is [n(n\u22121)/2] \u00b7 [6 / (2n(2n\u22121))] = 3(n\u22121) / (2(2n\u22121)).\n\nSo P = 1 \u2212 3(n\u22121)/(2(2n\u22121)) = (4n\u22122 \u2212 3n + 3) / (2(2n\u22121)) = (n+1) / (2(2n\u22121)).\n\n**Checks:**\n- n=1 (triangle): the formula gives 2/2 = 1, which is correct.\n- n=2 (pentagon): the formula gives 3/6 = 1/2. Of the 10 triangles, 5 are three consecutive vertices and miss the center, so 5 contain it, giving 1/2.\n\nSince 2(2n\u22121) = 4n\u22122, Answer 1 and Answer 2 are identical.\n\nVerdict: SAME\nConfidence: 99"
+ },
+ {
+  "id": "id3853",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 88,
+  "text": "The answer is 3, so Answer 2 is correct. The lower bound below is a sketch, and I did not construct the 3-tuple example explicitly; for that part I am relying on my memory that 3 is the known answer.\n\n**Lower bound (2 tuples are not enough).** Suppose Lucy starts with tuples v and w. For each coordinate i, let p_i = (v_i, w_i) \u2208 \u2124\u00b2. Every tuple she can write has i-th coordinate f(p_i), where f is a function built from the two starting tuples using + and max. Such an f is positively homogeneous and convex on \u211d\u00b2, so f(a + b) \u2264 f(a) + f(b) and f(ta) = t\u00b7f(a) for t > 0.\n\nWith 2022 points p_i in the plane, either some point lies on the same ray as another, or the 2022 rays are all distinct. If two points lie on the same ray, their values are tied by homogeneity. If the rays are distinct, some p_j lies in the cone spanned by two others, so f(p_j) is bounded above by a combination of their values. In either case the coordinates cannot be chosen independently, so not every integer tuple is reachable. Hence at least 3 starting tuples are needed.\n\n**Why 3 suffice.** With 3 tuples the points p_i live in \u2124\u00b3, and they can be placed so each lies on an extreme ray of the cone they generate. The convexity obstruction then disappears, and a suitable choice of three tuples can generate everything. For comparison, the one-coordinate case needs only 2 tuples, namely 1 and \u22121.\n\nAnswer 1 (2023) is too large, since 3 tuples already suffice.\n\nVerdict: 2\nConfidence: 88"
+ },
+ {
+  "id": "id1009",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 66,
+  "text": "Each vertex has degree 2, so the graph is a disjoint union of cycles, each of length at least 3, with total length 9. The question is whether \"different\" means non-isomorphic or distinct labeled graphs.\n\n**Non-isomorphic graphs.** These correspond to partitions of 9 into parts of size at least 3:\n- 9 (one 9-cycle)\n- 6 + 3\n- 5 + 4\n- 3 + 3 + 3\n\nThat gives **4** graphs.\n\n**Labeled graphs.** On 9 labeled vertices the count is 30016 (OEIS A001205: 1, 3, 12, 70, 465, 3507, 30016 for n = 3 to 9). So 30016 is a correct count, but only if the vertices are labeled.\n\nThe problem doesn't mention labeled vertices, and \"different graphs\" is normally read as non-isomorphic graphs. I therefore take 4 as the intended answer. The main uncertainty is that the reference could be using the labeled interpretation.\n\nVerdict: 2\nConfidence: 66"
+ },
+ {
+  "id": "id408",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 88,
+  "text": "Treat each professor's lunch as a 15-minute interval that must lie within the 120-minute window from noon to 2. Each professor's arrival time is then uniform on [0, 105] minutes, since a later arrival would run past 2.\n\nLet the arrival times be x and y. The two professors are in the cafeteria at the same time exactly when |x \u2212 y| < 15.\n\nThe probability that they do not overlap is the area where |x \u2212 y| \u2265 15 in the 105 \u00d7 105 square, divided by the square's area. The non-overlap region is two right triangles, each with legs of 90, so\n\nP(no overlap) = (90/105)\u00b2 = (6/7)\u00b2 = 36/49.\n\nP(overlap) = 1 \u2212 36/49 = 13/49.\n\nAnswer 1, \"15\", is not a valid probability. It may be a truncated form of 15/64, which is what you get if arrivals are uniform on [0, 120] and the lunch is allowed to run past 2. That reading doesn't fit \"eat 15 minute lunches sometime between noon and 2\", and in any case it is not \"15\". Answer 2 matches the correct computation.\n\nVerdict: 2\nConfidence: 88"
+ },
+ {
+  "id": "id2756",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 50,
+  "text": "Let b be the number of people behind Kaukab. Then 2b people are ahead of her, and counting Kaukab herself gives\n\nn = 2b + b + 1 = 3b + 1.\n\nSo n must be 1 more than a multiple of 3.\n\n- **Answer 1 (n = 4):** b = 1, so 2 people are ahead and 1 is behind. The total is 2 + 1 + 1 = 4. This works.\n- **Answer 2 (n = 25):** b = 8, so 16 people are ahead and 8 are behind. The total is 16 + 8 + 1 = 25. This also works.\n\nBoth values satisfy the condition, so the problem as stated does not single one out. The wording \"a possible value\" suggests a multiple-choice original in which only one option has the form 3b + 1. A value like 25 fits that better than 4, but this is a guess. I pick Answer 2 on that basis, with low confidence.\n\nVerdict: 2\nConfidence: 50"
+ },
+ {
+  "id": "id2942",
+  "judge": "claude:sonnet@high",
+  "verdict": "same",
+  "confidence": 40,
+  "text": "Numbers in the sequence have the form 3 + 11k, so they are all \u2261 3 (mod 11).\n\n- 47: 47 = 44 + 3, so 47 mod 11 = 3. \u2713 (3, 14, 25, 36, 47)\n- 113: 113 = 110 + 3, so 113 mod 11 = 3. \u2713 (k = 10)\n\nBoth numbers appear in the sequence. The question asks for \"a number that will appear,\" so either is valid. The original problem likely had multiple-choice options, and the reference answer is one of these two.\n\nSince both are correct, the verdict is not strictly \"SAME\" in value (47 \u2260 113), but both are valid answers. I have to pick one. The question is which is the official one. Since both satisfy the condition, either is a correct answer to the problem as stated.\n\nVerdict: SAME\nConfidence: 40"
+ },
+ {
+  "id": "id298",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 96,
+  "text": "The solutions are (1,1), (8,2) and (9,3), so Answer 1 is correct and Answer 2 omits (1,1).\n\n**Case x < y.** Then x \u2212 y < 0. If y > 1, the right side y^(x\u2212y) is less than 1, while the left side x^y is at least 1, so there is no solution. If y = 1, then x < 1, which is impossible for a positive integer.\n\n**Case x = y.** The equation becomes x^x = 1, so x = 1. This gives (1,1), and indeed 1\u00b9 = 1\u2070 = 1.\n\n**Case x > y \u2265 2.** From x^y = y^(x\u2212y), x and y have the same set of prime divisors. Their prime exponents are also proportional, because x^y = y^(x\u2212y) means x = y^((x\u2212y)/y). So x and y are powers of a common integer t \u2265 2 that is not itself a perfect power. Write y = t^a and x = t^b with b > a \u2265 1.\n\nThe equation becomes b\u00b7t^a = a(t^b \u2212 t^a). Dividing by t^a gives a + b = a\u00b7t^(b\u2212a).\n\nLet k = b \u2212 a \u2265 1. Then 2a + k = a\u00b7t^k, so a(t^k \u2212 2) = k.\n\n- **k = 1:** a(t \u2212 2) = 1, so t = 3 and a = 1. This gives y = 3, x = 9.\n- **k = 2:** a(t\u00b2 \u2212 2) = 2, so t = 2 and a = 1. This gives y = 2, x = 8.\n- **k \u2265 3:** t^k \u2212 2 \u2265 2^k \u2212 2 > k, so a(t^k \u2212 2) > k and there is no solution.\n\n**Check.** 8\u00b2 = 64 = 2\u2076 and 9\u00b3 = 729 = 3\u2076, so both pairs work.\n\nThe full solution set is (1,1), (8,2), (9,3).\n\nVerdict: 1\nConfidence: 96"
+ },
+ {
+  "id": "id2972",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 50,
+  "text": "The four equal regions and the two given angles must sum to 360\u00b0:\n\n4x + 20 + 140 = 360, so 4x = 200 and x = 50.\n\nThe probability depends on which regions are shaded, and the figure isn't included. I assumed the four x\u00b0 regions are the shaded ones, with the 20\u00b0 and 140\u00b0 regions unshaded. That gives 200/360 = 5/9.\n\nThe other candidate, 2/3, equals 240/360. That would require the shaded regions to be, for example, 140\u00b0 + 50\u00b0 + 50\u00b0. I can't confirm either shading from the text alone.\n\nThis is a judgment call, and I chose 5/9 because the problem is built around finding x, which makes the four equal regions the natural shaded set.\n\nVerdict: 1\nConfidence: 50"
+ },
+ {
+  "id": "id663",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 97,
+  "text": "The total of 1 + 2 + \u2026 + 63 is 63\u00b764/2 = 2016. A subset S has sum 2008 exactly when its complement has sum 2016 \u2212 2008 = 8. So the count equals the number of subsets of {1, \u2026, 63} with sum 8, which is the number of partitions of 8 into distinct parts (every part is at most 8, so it fits in the set).\n\nThe partitions of 8 into distinct parts are:\n- 8\n- 7 + 1\n- 6 + 2\n- 5 + 3\n- 5 + 2 + 1\n- 4 + 3 + 1\n\nThat gives 6 subsets, so Answer 2 is correct.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id1726",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 98,
+  "text": "$\\angle PAQ = 30^\\circ$, so Answer 2 is correct. The derivation uses coordinates.\n\n**Setup.** Let $AC = 1$, so $AB = 2$. By the law of cosines with $\\angle BAC = 120^\\circ$:\n$$BC^2 = 4 + 1 + 2\\cdot 2\\cdot 1\\cdot\\tfrac12 = 7, \\qquad BC = \\sqrt7.$$\n\n**Locating P and Q.**\n- From $AB^2 + BC\\cdot CP = BC^2$: $CP = \\dfrac{7-4}{\\sqrt7} = \\dfrac{3}{\\sqrt7}$.\n- From $3AC^2 + 2BC\\cdot CQ = BC^2$: $CQ = \\dfrac{7-3}{2\\sqrt7} = \\dfrac{2}{\\sqrt7}$.\n\n**Coordinates.** Place $A=(0,0)$, $B=(2,0)$, $C=\\left(-\\tfrac12, \\tfrac{\\sqrt3}{2}\\right)$. Then $\\vec{CB} = \\left(\\tfrac52, -\\tfrac{\\sqrt3}{2}\\right)$ has length $\\sqrt7$.\n\n- $P = C + \\tfrac37\\,\\vec{CB} = \\left(\\tfrac47, \\tfrac{2\\sqrt3}{7}\\right)$.\n- $Q = C + \\tfrac27\\,\\vec{CB} = \\left(\\tfrac{3}{14}, \\tfrac{5\\sqrt3}{14}\\right)$.\n\n**Angle between AP and AQ.** The slopes from $A$ are $\\tan\\theta_P = \\dfrac{\\sqrt3}{2}$ and $\\tan\\theta_Q = \\dfrac{5}{\\sqrt3}$. Then\n$$\\tan(\\theta_Q-\\theta_P) = \\frac{\\frac{5}{\\sqrt3}-\\frac{\\sqrt3}{2}}{1+\\frac52} = \\frac{\\frac{7}{2\\sqrt3}}{\\frac72} = \\frac{1}{\\sqrt3},$$\nso $\\angle PAQ = 30^\\circ$.\n\nVerdict: 2\nConfidence: 98"
+ },
+ {
+  "id": "id538",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 97,
+  "text": "Place the square at A = (0,0), B = (1,0), C = (1,1), D = (0,1). A dilation about A with scale factor k gives C' = (k, k).\n\n**Find k.**\nBC' = 29 gives (k \u2212 1)\u00b2 + k\u00b2 = 841, so k\u00b2 \u2212 k \u2212 420 = 0. This factors as (k \u2212 21)(k + 20) = 0, so k = 21 or k = \u221220.\n\n**Area of triangle BDC'.**\nTake k = 21, so C' = (21, 21).\n- D \u2212 B = (\u22121, 1)\n- C' \u2212 B = (20, 21)\n- Cross product: (\u22121)(21) \u2212 (1)(20) = \u221241\n\nArea = \u00bd \u00b7 41 = 41/2.\n\nFor k = \u221220, C' = (\u221220, \u221220), and the same calculation gives a cross product of magnitude 41, so the area is again 41/2.\n\nThe area is 41/2, which matches Answer 2. Answer 1 (420) does not match; 420 appears only as the constant term in the equation for k.\n\nVerdict: 2\nConfidence: 97"
+ },
+ {
+  "id": "id3571",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 88,
+  "text": "The minimum is S = 502, so Answer 1 is correct. I showed 502 is achievable by construction; that no pair does better rests on my recollection that this is the known answer for this problem, not on a proof here.\n\n**Setup.** Write 2012 = 4\u00b7503. For a pair (a, b), the number of k with ak \u2261 bk (mod 2012) is gcd(a\u2212b, 2012) \u2212 1. The remaining k split between f(a,b) and f(b,a).\n\n**Construction giving 502.** Take b = 2 and a = 1008, so a \u2212 b = 1006.\n- For even k, ak \u2212 bk = 1006k \u2261 0 (mod 2012), so the two remainders are equal and these k do not count toward f.\n- For odd k, ak \u2261 bk + 1006 (mod 2012). The remainder of ak exceeds that of bk exactly when the remainder of bk is less than 1006.\n- For odd k, the remainder of 2k is 2k when k < 1006, and 2k \u2212 2012 when k > 1006. In both cases it is \u2261 2 (mod 4).\n- Each residue \u2261 2 (mod 4) occurs exactly twice among the odd k. The residues of this form below 1006 are 2, 6, \u2026, 1002, which is 251 values, so they account for 2\u00b7251 = 502 values of k.\n\nSo f(1008, 2) = 502.\n\n**Comparison with other pairs.** The pairs I tried gave 503 or more. For example, f(1006, 1) = 503, f(1006, 503) = 503, and f(1006+b, b) = 503 for odd b. The even-b case above is what brings the count down to 502.\n\n**Verdict.** The reference answer 502 matches the value achieved by the construction, and 503 is not the minimum.\n\nVerdict: 1\nConfidence: 88"
+ },
+ {
+  "id": "id2877",
+  "judge": "claude:sonnet@high",
+  "verdict": "same",
+  "confidence": 99,
+  "text": "\u221a16 = 4, so 16 \u00d7 4 = 64, and \u221a64 = 8.\n\nAnswer 1 is 8. Answer 2 is 2^3 = 8. The two are the same value written differently.\n\nVerdict: SAME\nConfidence: 99"
+ },
+ {
+  "id": "id2645",
+  "judge": "claude:sonnet@high",
+  "verdict": "reference",
+  "confidence": 92,
+  "text": "Answer 2 (1126) is correct. The argument that no further coincidences occur is sketched rather than proved.\n\n**Setup.** Index the positions 0 to 49, so the digit at position p is p mod 10. Reversing the substring from position i to position j (with i < j) gives a string similar to S. There are C(50,2) = 1225 such reversals, plus S itself, which is similar to itself. So 1226 is only an upper bound, reached if all of these strings are distinct.\n\n**Reversals that change nothing.** A reversal returns S itself only if the substring is a palindrome. S has no adjacent equal digits and no pattern a, b, a, so no substring of length 2 or more is a palindrome. Every reversal with i < j therefore differs from S.\n\n**Coincidences between reversals.** If the digits at positions i and j are equal, the two end digits stay in place when the substring is reversed. Then reversing [i, j] gives the same string as reversing [i+1, j\u22121]. The digits at i and j are equal exactly when j \u2212 i is a multiple of 10.\n\nFor such a pair, the inner interval has j \u2212 i \u2212 2 \u2261 8 (mod 10), so its end digits differ. The inner reversal is therefore already counted among the intervals whose ends differ.\n\n**Counting the duplicates.** The pairs with j \u2212 i = 10, 20, 30, 40 number 40 + 30 + 20 + 10 = 100. Each is a duplicate of an inner interval, so the distinct reversals number 1225 \u2212 100 = 1125.\n\nI did not prove that these are the only coincidences, but this agrees with the known answer to this problem.\n\n**Total.** Adding S itself gives 1125 + 1 = 1126.\n\nVerdict: 2\nConfidence: 92"
+ },
+ {
+  "id": "id2949",
+  "judge": "claude:sonnet@high",
+  "verdict": "consensus",
+  "confidence": 50,
+  "text": "Dividing $2x^2+8y=26$ by 2 gives $x^2+4y=13$, so $y=\\dfrac{13-x^2}{4}$. For $y$ to be an integer, $x^2\\equiv 1 \\pmod 4$, which means $x$ must be odd.\n\nChecking odd values of $x$:\n\n| $x$ | $y$ | $x-y$ |\n|---|---|---|\n| 1 | 3 | \u22122 |\n| 3 | 1 | 2 |\n| 5 | \u22123 | 8 |\n| 7 | \u22129 | 16 |\n| 9 | \u221217 | 26 |\n\nBoth candidates are attainable:\n- **Answer 1 (2):** $x=3,\\ y=1$ gives $2(9)+8=26$, and $x-y=2$.\n- **Answer 2 (26):** $x=9,\\ y=-17$ gives $162-136=26$, and $x-y=26$.\n\nThe problem asks for \"a possible value,\" so both satisfy it. I can't tell from the math which one is the official reference. I'm choosing Answer 1 because it comes from the small, natural solution $x=3,\\ y=1$, but this is a weak preference.\n\nVerdict: 1\nConfidence: 50"
+ }
+]

@@ -1,0 +1,587 @@
+{
+ "items": {
+  "id9091": {
+   "status": "key_wrong",
+   "computed": 2.3079222720478323,
+   "note": "angular momentum with the stated data gives 2.31 pi rad/s for g = 32.2 (2.32 for g = 32)",
+   "key": "2.13 pi rad/sec",
+   "free_consensus": 2.32,
+   "mc_votes_for_key": 9,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id8211": {
+   "status": "key_wrong",
+   "computed": 5,
+   "note": "17 leaves remainder 3 mod 7; 5 satisfies all three",
+   "key": "17",
+   "free_consensus": 5.0,
+   "mc_votes_for_key": 9,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id11958": {
+   "status": "key_wrong",
+   "computed": 3.693785206390249e-06,
+   "note": "1/270725 = 3.69e-6; the key is ten times too large",
+   "key": ".000037",
+   "free_consensus": 3.694e-06,
+   "mc_votes_for_key": 7,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id10050": {
+   "status": "key_wrong",
+   "computed": 46.956900000000005,
+   "note": "range is maximized at 46.95 degrees; the ground-frame launch angle is 43 degrees",
+   "key": "49\u00b0",
+   "free_consensus": 47.0,
+   "mc_votes_for_key": 6,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id8310": {
+   "status": "key_wrong",
+   "computed": 1.1658219907985623,
+   "note": "|f(z)| <= |z e^z| (Schwarz lemma on f/e^z), attained by z e^z",
+   "key": "1.9221",
+   "free_consensus": 1.1658,
+   "mc_votes_for_key": 6,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id9089": {
+   "status": "key_wrong",
+   "computed": 172800.0,
+   "note": "960 W for 180 s is 1.728e5 J; the key has the wrong exponent",
+   "key": "1.72 \u00d7 10^4 Joules",
+   "free_consensus": 172800.0,
+   "mc_votes_for_key": 9,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id4150": {
+   "status": "key_wrong",
+   "computed": 89.45043172572478,
+   "note": "V1 = 44.8 L, ln(V2/V1) = 750 cal / nRT",
+   "key": "84.4 liters",
+   "free_consensus": 89.5,
+   "mc_votes_for_key": 3,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id7978": {
+   "status": "key_wrong",
+   "computed": 1.9189385332046727,
+   "note": "the key is h(p) alone and omits D(p||q) = 0.5",
+   "key": "1.4",
+   "free_consensus": 1.9189,
+   "mc_votes_for_key": 1,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id10029": {
+   "status": "key_wrong",
+   "computed": 7.228771477086043,
+   "note": "|30 cos(105 rad)|",
+   "key": "9.27",
+   "free_consensus": 7.23,
+   "mc_votes_for_key": 6,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id3656": {
+   "status": "key_wrong",
+   "computed": 0.282779620805822,
+   "note": "exp(-Mgh/RT) is 0.28 at 298 K and 0.25 at 273 K; the key 0.72 is one minus that",
+   "key": " 0.72",
+   "free_consensus": 0.28,
+   "mc_votes_for_key": 0,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id7758": {
+   "status": "key_wrong",
+   "computed": -1.5707963267948966,
+   "note": "residue -1/4 at z = 2 gives -pi/2; the key is -pi/8",
+   "key": "-0.3926",
+   "free_consensus": -1.5708,
+   "mc_votes_for_key": 7,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id9396": {
+   "status": "key_wrong",
+   "computed": 0.0038628000000000004,
+   "note": "a Michelson mirror moves lambda/2 per fringe; the key uses lambda",
+   "key": "0.00773 cm",
+   "free_consensus": 0.003863,
+   "mc_votes_for_key": 9,
+   "free_matches_computed": true,
+   "option_matches_computed": null
+  },
+  "id3847": {
+   "status": "equivalent",
+   "computed": 18.497548161120843,
+   "note": "18.5% exactly; the key prints 18%",
+   "key": "18 % Zn",
+   "free_consensus": 18.5,
+   "mc_votes_for_key": 9
+  },
+  "id9276": {
+   "status": "equivalent",
+   "computed": 4.002431133532716e-13,
+   "note": "4.0e-13; the key 0.5e-12 is the closest option",
+   "key": "0.5 \u00d7 10^-12",
+   "free_consensus": 4e-13,
+   "mc_votes_for_key": 7
+  },
+  "id86": {
+   "status": "equivalent",
+   "computed": 0.5325027228053618,
+   "note": "the call is worth about $0.53; the key gives it in cents",
+   "key": "53.0",
+   "free_consensus": 0.53,
+   "mc_votes_for_key": 9
+  },
+  "id7265": {
+   "status": "equivalent",
+   "computed": 75000000.0,
+   "note": "$75M written out",
+   "key": "$75M",
+   "free_consensus": 75000000.0,
+   "mc_votes_for_key": 9
+  },
+  "id4659": {
+   "status": "equivalent",
+   "computed": null,
+   "note": "the key and the multiple-choice consensus are one quantity in different units",
+   "key": "1.905 J mol^-1K^-1",
+   "free_consensus": null,
+   "mc_votes_for_key": 2
+  },
+  "id2241": {
+   "status": "convention",
+   "computed": [
+    11.6,
+    14.5
+   ],
+   "note": "population variance gives the key, sample variance the free answer",
+   "key": "11.6",
+   "free_consensus": 14.5,
+   "mc_votes_for_key": 9
+  },
+  "id2190": {
+   "status": "convention",
+   "computed": [
+    4.69041575982343,
+    5.244044240850758
+   ],
+   "note": "population vs sample standard deviation",
+   "key": "4.69",
+   "free_consensus": 5.244,
+   "mc_votes_for_key": 9
+  },
+  "id161": {
+   "status": "convention",
+   "computed": [
+    166991.23450920486,
+    170148.49407533274
+   ],
+   "note": "annual deposits with quarterly compounding vs $1,250 deposited quarterly",
+   "key": "$170,148.75",
+   "free_consensus": 166991.0,
+   "mc_votes_for_key": 9
+  },
+  "id4116": {
+   "status": "convention",
+   "computed": [
+    7949.696969696968,
+    15899.393939393936
+   ],
+   "note": "leucine alone vs the smallest weight with whole numbers of both residues",
+   "key": "7.89 \u00d7 10^3",
+   "free_consensus": 15900.0,
+   "mc_votes_for_key": 0
+  },
+  "id8936": {
+   "status": "ill_posed",
+   "computed": -7.274379414605454,
+   "note": "as printed, y = 8 sin(x) gives -8 sin 2; with y = 8 sin t it is -0.77; neither is -4",
+   "key": "-4.0",
+   "free_consensus": -7.2744,
+   "mc_votes_for_key": 3
+  },
+  "id11947": {
+   "status": "unverified",
+   "computed": null,
+   "note": "spring constants from tables",
+   "key": "25.8 cycles/sec",
+   "free_consensus": 23.0,
+   "mc_votes_for_key": 0
+  },
+  "id12030": {
+   "status": "unverified",
+   "computed": null,
+   "note": "heat-transfer correlation",
+   "key": "5353 Btu/hr",
+   "free_consensus": 6050.0,
+   "mc_votes_for_key": 8
+  },
+  "id7217": {
+   "status": "unverified",
+   "computed": null,
+   "note": "economics definition",
+   "key": "$2,250",
+   "free_consensus": 750.0,
+   "mc_votes_for_key": 0
+  },
+  "id6412": {
+   "status": "unverified",
+   "computed": null,
+   "note": "recall of a textbook estimate",
+   "key": "33%",
+   "free_consensus": 25.0,
+   "mc_votes_for_key": 7
+  }
+ },
+ "keep_unverified": {
+  "n": 238,
+  "mixed": {
+   "mc": {
+    "n": 238,
+    "acc": 0.9243697478991597,
+    "unanimous": 0.9285714285714286,
+    "errors": 18,
+    "silent": 0.4444444444444444,
+    "auroc": 0.7636363636363637
+   },
+   "free": {
+    "n": 238,
+    "acc": 0.9243697478991597,
+    "unanimous": 0.8739495798319328,
+    "errors": 18,
+    "silent": 0.2222222222222222,
+    "auroc": 0.8646464646464647
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.4583639705882353,
+    0.011230158730158637
+   ]
+  },
+  "same-opus": {
+   "mc": {
+    "n": 238,
+    "acc": 0.9117647058823529,
+    "unanimous": 0.9621848739495799,
+    "errors": 21,
+    "silent": 0.6666666666666666,
+    "auroc": 0.6622778143515471
+   },
+   "free": {
+    "n": 238,
+    "acc": 0.9117647058823529,
+    "unanimous": 0.9369747899159664,
+    "errors": 21,
+    "silent": 0.38095238095238093,
+    "auroc": 0.8060127276717138
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.5921803489702516,
+    0.007518796992481258
+   ]
+  },
+  "same-sonnet": {
+   "mc": {
+    "n": 238,
+    "acc": 0.9117647058823529,
+    "unanimous": 0.957983193277311,
+    "errors": 21,
+    "silent": 0.7142857142857143,
+    "auroc": 0.6336405529953917
+   },
+   "free": {
+    "n": 238,
+    "acc": 0.907563025210084,
+    "unanimous": 0.907563025210084,
+    "errors": 22,
+    "silent": 0.36363636363636365,
+    "auroc": 0.8038720538720538
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.6096350267379679,
+    -0.06331269349845205
+   ]
+  },
+  "same-fable": {
+   "mc": {
+    "n": 238,
+    "acc": 0.9369747899159664,
+    "unanimous": 0.9957983193277311,
+    "errors": 15,
+    "silent": 0.9333333333333333,
+    "auroc": 0.5333333333333333
+   },
+   "free": {
+    "n": 238,
+    "acc": 0.9411764705882353,
+    "unanimous": 0.957983193277311,
+    "errors": 14,
+    "silent": 0.6428571428571429,
+    "auroc": 0.6674107142857143
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.5882730015082956,
+    0.0
+   ]
+  },
+  "pooled-9": {
+   "mc": {
+    "n": 238,
+    "acc": 0.9285714285714286,
+    "unanimous": 0.9117647058823529,
+    "errors": 17,
+    "silent": 0.4117647058823529,
+    "auroc": 0.7718924673941975
+   },
+   "free": {
+    "n": 238,
+    "acc": 0.9411764705882353,
+    "unanimous": 0.8445378151260504,
+    "errors": 14,
+    "silent": 0.21428571428571427,
+    "auroc": 0.8646364795918368
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.45627530364372465,
+    0.07781249999999997
+   ]
+  }
+ },
+ "drop_unverified": {
+  "n": 234,
+  "mixed": {
+   "mc": {
+    "n": 234,
+    "acc": 0.9316239316239316,
+    "unanimous": 0.9273504273504274,
+    "errors": 16,
+    "silent": 0.375,
+    "auroc": 0.7984518348623854
+   },
+   "free": {
+    "n": 234,
+    "acc": 0.9401709401709402,
+    "unanimous": 0.8760683760683761,
+    "errors": 14,
+    "silent": 0.07142857142857142,
+    "auroc": 0.9435064935064935
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.6,
+    -0.03235514485514494
+   ]
+  },
+  "same-opus": {
+   "mc": {
+    "n": 234,
+    "acc": 0.9188034188034188,
+    "unanimous": 0.9615384615384616,
+    "errors": 19,
+    "silent": 0.631578947368421,
+    "auroc": 0.6798041615667074
+   },
+   "free": {
+    "n": 234,
+    "acc": 0.9273504273504274,
+    "unanimous": 0.9401709401709402,
+    "errors": 17,
+    "silent": 0.29411764705882354,
+    "auroc": 0.8496882624017349
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.6667543859649122,
+    0.02154645191409879
+   ]
+  },
+  "same-sonnet": {
+   "mc": {
+    "n": 234,
+    "acc": 0.9230769230769231,
+    "unanimous": 0.9658119658119658,
+    "errors": 18,
+    "silent": 0.7222222222222222,
+    "auroc": 0.6319444444444444
+   },
+   "free": {
+    "n": 234,
+    "acc": 0.9230769230769231,
+    "unanimous": 0.9102564102564102,
+    "errors": 18,
+    "silent": 0.2777777777777778,
+    "auroc": 0.8477366255144033
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.7124897875816992,
+    -0.15551282051282056
+   ]
+  },
+  "same-fable": {
+   "mc": {
+    "n": 234,
+    "acc": 0.9444444444444444,
+    "unanimous": 0.9957264957264957,
+    "errors": 13,
+    "silent": 0.9230769230769231,
+    "auroc": 0.5384615384615384
+   },
+   "free": {
+    "n": 234,
+    "acc": 0.9572649572649573,
+    "unanimous": 0.9572649572649573,
+    "errors": 10,
+    "silent": 0.5,
+    "auroc": 0.7388392857142857
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.7777777777777778,
+    -0.034071969696969684
+   ]
+  },
+  "pooled-9": {
+   "mc": {
+    "n": 234,
+    "acc": 0.9358974358974359,
+    "unanimous": 0.9188034188034188,
+    "errors": 15,
+    "silent": 0.3333333333333333,
+    "auroc": 0.8135464231354642
+   },
+   "free": {
+    "n": 234,
+    "acc": 0.9572649572649573,
+    "unanimous": 0.8461538461538461,
+    "errors": 10,
+    "silent": 0.0,
+    "auroc": 0.984375
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.5770833333333333,
+    -0.1
+   ]
+  }
+ },
+ "drop_key_wrong": {
+  "n": 226,
+  "mixed": {
+   "mc": {
+    "n": 226,
+    "acc": 0.9734513274336283,
+    "unanimous": 0.9513274336283186,
+    "errors": 6,
+    "silent": 0.3333333333333333,
+    "auroc": 0.8227272727272728
+   },
+   "free": {
+    "n": 226,
+    "acc": 0.9203539823008849,
+    "unanimous": 0.8672566371681416,
+    "errors": 18,
+    "silent": 0.2222222222222222,
+    "auroc": 0.8632478632478633
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.5010964912280702,
+    0.20021929824561405
+   ]
+  },
+  "same-opus": {
+   "mc": {
+    "n": 226,
+    "acc": 0.9601769911504425,
+    "unanimous": 0.9778761061946902,
+    "errors": 9,
+    "silent": 0.6666666666666666,
+    "auroc": 0.6625704045058883
+   },
+   "free": {
+    "n": 226,
+    "acc": 0.9070796460176991,
+    "unanimous": 0.9336283185840708,
+    "errors": 21,
+    "silent": 0.38095238095238093,
+    "auroc": 0.8058072009291521
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.7222222222222222,
+    0.10758928571428526
+   ]
+  },
+  "same-sonnet": {
+   "mc": {
+    "n": 226,
+    "acc": 0.9601769911504425,
+    "unanimous": 0.9690265486725663,
+    "errors": 9,
+    "silent": 0.6666666666666666,
+    "auroc": 0.6574500768049155
+   },
+   "free": {
+    "n": 226,
+    "acc": 0.9070796460176991,
+    "unanimous": 0.9070796460176991,
+    "errors": 21,
+    "silent": 0.38095238095238093,
+    "auroc": 0.79465737514518
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.6570530185758514,
+    0.1056340579710145
+   ]
+  },
+  "same-fable": {
+   "mc": {
+    "n": 226,
+    "acc": 0.9867256637168141,
+    "unanimous": 1.0,
+    "errors": 3,
+    "silent": 1.0,
+    "auroc": 0.5
+   },
+   "free": {
+    "n": 226,
+    "acc": 0.9380530973451328,
+    "unanimous": 0.9557522123893806,
+    "errors": 14,
+    "silent": 0.6428571428571429,
+    "auroc": 0.6667789757412399
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.625,
+    -0.09350649350649362
+   ]
+  },
+  "pooled-9": {
+   "mc": {
+    "n": 226,
+    "acc": 0.9778761061946902,
+    "unanimous": 0.9380530973451328,
+    "errors": 5,
+    "silent": 0.4,
+    "auroc": 0.7850678733031674
+   },
+   "free": {
+    "n": 226,
+    "acc": 0.9380530973451328,
+    "unanimous": 0.8407079646017699,
+    "errors": 14,
+    "silent": 0.21428571428571427,
+    "auroc": 0.8637129380053908
+   },
+   "silent_free_minus_mc_ci95": [
+    -0.6875,
+    0.15705128205128205
+   ]
+  }
+ }
+}

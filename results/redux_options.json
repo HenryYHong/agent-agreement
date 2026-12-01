@@ -1,0 +1,40 @@
+{
+ "mmlu_derived_matched": 546,
+ "contested_matched": 43,
+ "contested_cons_is_original": 18,
+ "agrees_with_csv_on_contested": 42,
+ "contested_redux_by_cons_original_and_expert_flag": {
+  "cons_original=False|expert_flag=False": 13,
+  "cons_original=True|expert_flag=False": 2,
+  "cons_original=True|expert_flag=True": 7
+ },
+ "expert_ok_contested_judge_verdicts": {
+  "cons_original=False|judge=both": 3,
+  "cons_original=False|judge=key": 2,
+  "cons_original=False|judge=other": 5,
+  "cons_original=False|judge=split": 3,
+  "cons_original=True|judge=other": 1,
+  "cons_original=True|judge=split": 1
+ },
+ "silent_share_ci": {
+  "redux_matched": {
+   "silent_share": 0.3,
+   "ci95": [
+    0.1388888888888889,
+    0.4782608695652174
+   ]
+  },
+  "expert_verified": {
+   "silent_share": 0.2,
+   "ci95": [
+    0.045454545454545456,
+    0.4
+   ]
+  }
+ },
+ "e1_expert_clean_keys": [
+  "all items",
+  "Redux-matched",
+  "Redux expert-verified ok"
+ ]
+}

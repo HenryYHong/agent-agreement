@@ -1,0 +1,843 @@
+[
+ {
+  "id": "id9091",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "2.13 pi rad/sec",
+    2.13
+   ],
+   [
+    "free",
+    "2.32 pi rad/sec",
+    2.32
+   ]
+  ]
+ },
+ {
+  "id": "id8211",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "17",
+    17.0
+   ],
+   [
+    "free",
+    "5",
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "id11947",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "25.8 cycles/sec",
+    25.8
+   ],
+   [
+    "mc",
+    "22.5 cycles/sec",
+    22.5
+   ],
+   [
+    "free",
+    "23 cycles/sec",
+    23.0
+   ]
+  ]
+ },
+ {
+  "id": "id7265",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "$75M",
+    75.0
+   ],
+   [
+    "free",
+    "$7.5e+07",
+    75000000.0
+   ]
+  ]
+ },
+ {
+  "id": "id11958",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    ".000037",
+    3.7e-05
+   ],
+   [
+    "free",
+    "3.694e-06",
+    3.694e-06
+   ]
+  ]
+ },
+ {
+  "id": "id4659",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "1.905 J mol^-1K^-1",
+    1.905
+   ],
+   [
+    "mc",
+    "1.88 \u00d7 10^-5 m^3atm mol^-1K^-1",
+    1.88e-05
+   ]
+  ]
+ },
+ {
+  "id": "id7217",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "$2,250",
+    2250.0
+   ],
+   [
+    "mc+free",
+    "$750",
+    750.0
+   ]
+  ]
+ },
+ {
+  "id": "id8936",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "-4.0",
+    -4.0
+   ],
+   [
+    "mc",
+    "-8.0",
+    -8.0
+   ],
+   [
+    "free",
+    "-7.274",
+    -7.2744
+   ]
+  ]
+ },
+ {
+  "id": "id10050",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "49\u00b0",
+    49.0
+   ],
+   [
+    "free",
+    "47 \u00b0",
+    47.0
+   ]
+  ]
+ },
+ {
+  "id": "id8310",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "1.9221",
+    1.9221
+   ],
+   [
+    "free",
+    "1.166",
+    1.1658
+   ]
+  ]
+ },
+ {
+  "id": "id2241",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "11.6",
+    11.6
+   ],
+   [
+    "free",
+    "14.5",
+    14.5
+   ]
+  ]
+ },
+ {
+  "id": "id12030",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "5353 Btu/hr",
+    5353.0
+   ],
+   [
+    "free",
+    "6050 Btu/hr",
+    6050.0
+   ]
+  ]
+ },
+ {
+  "id": "id86",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "53.0",
+    53.0
+   ],
+   [
+    "free",
+    "0.53",
+    0.53
+   ]
+  ]
+ },
+ {
+  "id": "id4116",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "7.89 \u00d7 10^3",
+    7890.0
+   ],
+   [
+    "free",
+    "1.59e+04",
+    15900.0
+   ]
+  ]
+ },
+ {
+  "id": "id9396",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "0.00773 cm",
+    0.00773
+   ],
+   [
+    "free",
+    "0.003863 cm",
+    0.003863
+   ]
+  ]
+ },
+ {
+  "id": "id9276",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "0.5 \u00d7 10^-12",
+    5e-13
+   ],
+   [
+    "free",
+    "4e-13",
+    4e-13
+   ]
+  ]
+ },
+ {
+  "id": "id2190",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "4.69",
+    4.69
+   ],
+   [
+    "free",
+    "5.244",
+    5.244
+   ]
+  ]
+ },
+ {
+  "id": "id9089",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "1.72 \u00d7 10^4 Joules",
+    17200.0
+   ],
+   [
+    "free",
+    "1.728e+05 Joules",
+    172800.0
+   ]
+  ]
+ },
+ {
+  "id": "id4150",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "84.4 liters",
+    84.4
+   ],
+   [
+    "mc",
+    "92.1 liters",
+    92.1
+   ],
+   [
+    "free",
+    "89.5 liters",
+    89.5
+   ]
+  ]
+ },
+ {
+  "id": "id6412",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "33%",
+    33.0
+   ],
+   [
+    "free",
+    "25 %",
+    25.0
+   ]
+  ]
+ },
+ {
+  "id": "id3847",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "18 % Zn",
+    18.0
+   ],
+   [
+    "free",
+    "18.5 % Zn",
+    18.5
+   ]
+  ]
+ },
+ {
+  "id": "id7758",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "-0.3926",
+    -0.3926
+   ],
+   [
+    "free",
+    "-1.571",
+    -1.5708
+   ]
+  ]
+ },
+ {
+  "id": "id161",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "$170,148.75",
+    170148.75
+   ],
+   [
+    "free",
+    "$1.67e+05",
+    166991.0
+   ]
+  ]
+ },
+ {
+  "id": "id7978",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "1.4",
+    1.4
+   ],
+   [
+    "mc",
+    "1.8",
+    1.8
+   ],
+   [
+    "free",
+    "1.919",
+    1.9189
+   ]
+  ]
+ },
+ {
+  "id": "id10029",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    "9.27",
+    9.27
+   ],
+   [
+    "free",
+    "7.23",
+    7.23
+   ]
+  ]
+ },
+ {
+  "id": "id3656",
+  "kind": "disputed",
+  "cands": [
+   [
+    "key",
+    " 0.72",
+    0.72
+   ],
+   [
+    "mc",
+    "0.25",
+    0.25
+   ],
+   [
+    "free",
+    "0.28",
+    0.28
+   ]
+  ]
+ },
+ {
+  "id": "id3842",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "6.5 \u00d7 10^-13 M",
+    6.500000000000001e-13
+   ],
+   [
+    "free-minority",
+    "0 M",
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "id11817",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "-34.087 kJ/kg",
+    -34.087
+   ],
+   [
+    "free-minority",
+    "-30.4 kJ/kg",
+    -30.4
+   ]
+  ]
+ },
+ {
+  "id": "id7755",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.67",
+    1.67
+   ],
+   [
+    "free-minority",
+    "1.25",
+    1.25
+   ]
+  ]
+ },
+ {
+  "id": "id4335",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "2.0 \u00d7 10^-3",
+    0.002
+   ],
+   [
+    "free-minority",
+    "2",
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "id7749",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "2,160",
+    2160.0
+   ],
+   [
+    "free-minority",
+    "720",
+    720.0
+   ]
+  ]
+ },
+ {
+  "id": "id9132",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1020",
+    1020.0
+   ],
+   [
+    "free-minority",
+    "1001 N",
+    1001.0
+   ]
+  ]
+ },
+ {
+  "id": "id11424",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "34.26 Btu/hr-ft^2 -\u00b0F",
+    34.26
+   ],
+   [
+    "free-minority",
+    "38.48",
+    38.48
+   ]
+  ]
+ },
+ {
+  "id": "id9890",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "2 x 10^5nt",
+    200000.0
+   ],
+   [
+    "free-minority",
+    "2 nt",
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "id9643",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.81",
+    1.81
+   ],
+   [
+    "free-minority",
+    "1.76",
+    1.76
+   ]
+  ]
+ },
+ {
+  "id": "id8409",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "0.29744254",
+    0.29744254
+   ],
+   [
+    "free-minority",
+    "2",
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "id4479",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.433 \u00d7 10^3 kg",
+    1433.0
+   ],
+   [
+    "free-minority",
+    "1.44 kg",
+    1.44
+   ]
+  ]
+ },
+ {
+  "id": "id9029",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.0472",
+    1.0472
+   ],
+   [
+    "free-minority",
+    "3",
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "id10101",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "23.5 degrees",
+    23.5
+   ],
+   [
+    "free-minority",
+    "66.5 degrees",
+    66.5
+   ]
+  ]
+ },
+ {
+  "id": "id12042",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "10888.25 Btu/hr-ft^2",
+    10888.25
+   ],
+   [
+    "free-minority",
+    "4.2e+04",
+    42000.0
+   ]
+  ]
+ },
+ {
+  "id": "id5882",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "66%",
+    66.0
+   ],
+   [
+    "free-minority",
+    "49 %",
+    49.0
+   ]
+  ]
+ },
+ {
+  "id": "id12188",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "212\u00b0F",
+    212.0
+   ],
+   [
+    "free-minority",
+    "208 \u00b0F",
+    208.0
+   ]
+  ]
+ },
+ {
+  "id": "id8742",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "0.28125",
+    0.28125
+   ],
+   [
+    "free-minority",
+    "9",
+    9.0
+   ]
+  ]
+ },
+ {
+  "id": "id5682",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "75%",
+    75.0
+   ],
+   [
+    "free-minority",
+    "85 %",
+    85.0
+   ]
+  ]
+ },
+ {
+  "id": "id10314",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.54 N",
+    1.54
+   ],
+   [
+    "free-minority",
+    "1.5 N",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "id9070",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "6.7 \u00d7 10^-11 Nm^2/kg^2",
+    6.7e-11
+   ],
+   [
+    "free-minority",
+    "1e-10",
+    1e-10
+   ]
+  ]
+ },
+ {
+  "id": "id10319",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.33 \u00d7 10^-6dyne",
+    1.33e-06
+   ],
+   [
+    "free-minority",
+    "1.33 dyne",
+    1.33
+   ]
+  ]
+ },
+ {
+  "id": "id5447",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "79%",
+    79.0
+   ],
+   [
+    "free-minority",
+    "84 %",
+    84.0
+   ]
+  ]
+ },
+ {
+  "id": "id11851",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "10.71 Btu/hr-ft^2",
+    10.71
+   ],
+   [
+    "free-minority",
+    "0.107",
+    0.107
+   ]
+  ]
+ },
+ {
+  "id": "id12197",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "0.3588 Btu/lbm",
+    0.3588
+   ],
+   [
+    "free-minority",
+    "0.2784 Btu/lbm",
+    0.2784
+   ]
+  ]
+ },
+ {
+  "id": "id11801",
+  "kind": "control",
+  "cands": [
+   [
+    "key",
+    "1.75 \u00d7 10^-9kgmol/ m^2-sec",
+    1.7500000000000002e-09
+   ],
+   [
+    "free-minority",
+    "1.2e-09",
+    1.2e-09
+   ]
+  ]
+ }
+]

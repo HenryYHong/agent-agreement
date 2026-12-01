@@ -1,0 +1,190 @@
+{
+ "verdicts": {
+  "disputed|claude:opus@high": {
+   "free": 23,
+   "equivalent:free+key": 1,
+   "equivalent:key+mc": 1,
+   "mc+free": 1
+  },
+  "disputed|claude:sonnet@high": {
+   "free": 23,
+   "equivalent:free+key": 1,
+   "equivalent:key+mc": 1,
+   "mc+free": 1
+  },
+  "control|claude:opus@high": {
+   "key": 16,
+   "ambiguous": 1,
+   "free-minority": 7,
+   "equivalent:free-minority+key": 1
+  },
+  "control|claude:sonnet@high": {
+   "key": 15,
+   "free-minority": 7,
+   "ambiguous": 1,
+   "equivalent:free-minority+key": 1,
+   "neither": 1
+  }
+ },
+ "fix": {
+  "id9091": "relabel",
+  "id8211": "relabel",
+  "id11947": "relabel",
+  "id7265": "equiv",
+  "id11958": "relabel",
+  "id4659": "equiv",
+  "id7217": "relabel",
+  "id8936": "relabel",
+  "id10050": "relabel",
+  "id8310": "relabel",
+  "id2241": "relabel",
+  "id12030": "relabel",
+  "id86": "relabel",
+  "id4116": "relabel",
+  "id9396": "relabel",
+  "id9276": "relabel",
+  "id2190": "relabel",
+  "id9089": "relabel",
+  "id4150": "relabel",
+  "id6412": "relabel",
+  "id3847": "relabel",
+  "id7758": "relabel",
+  "id161": "relabel",
+  "id7978": "relabel",
+  "id10029": "relabel",
+  "id3656": "relabel"
+ },
+ "key_wrong_and_no_option_right": [
+  "id9091",
+  "id8211",
+  "id11947",
+  "id11958",
+  "id8936",
+  "id10050",
+  "id8310",
+  "id86",
+  "id4116",
+  "id9396",
+  "id9276",
+  "id2190",
+  "id9089",
+  "id4150",
+  "id6412",
+  "id3847",
+  "id7758",
+  "id7978",
+  "id10029",
+  "id3656"
+ ],
+ "n_items_corrected": 223,
+ "mixed": {
+  "mc": {
+   "n": 223,
+   "acc": 0.9506726457399103,
+   "unanimous": 0.9506726457399103,
+   "errors": 11,
+   "silent": 0.2727272727272727,
+   "auroc": 0.8584905660377359
+  },
+  "free": {
+   "n": 223,
+   "acc": 0.9372197309417041,
+   "unanimous": 0.8654708520179372,
+   "errors": 14,
+   "silent": 0.07142857142857142,
+   "auroc": 0.9410457963089542
+  },
+  "silent_free_minus_mc_ci95": [
+   -0.5333333333333333,
+   0.09101731601731593
+  ]
+ },
+ "same-opus": {
+  "mc": {
+   "n": 223,
+   "acc": 0.9551569506726457,
+   "unanimous": 0.9820627802690582,
+   "errors": 10,
+   "silent": 0.7,
+   "auroc": 0.647887323943662
+  },
+  "free": {
+   "n": 223,
+   "acc": 0.9237668161434978,
+   "unanimous": 0.9327354260089686,
+   "errors": 17,
+   "silent": 0.29411764705882354,
+   "auroc": 0.8478012564249
+  },
+  "silent_free_minus_mc_ci95": [
+   -0.8240196078431372,
+   0.061794871794871566
+  ]
+ },
+ "same-sonnet": {
+  "mc": {
+   "n": 223,
+   "acc": 0.9596412556053812,
+   "unanimous": 0.9775784753363229,
+   "errors": 9,
+   "silent": 0.6666666666666666,
+   "auroc": 0.661993769470405
+  },
+  "free": {
+   "n": 223,
+   "acc": 0.9237668161434978,
+   "unanimous": 0.9103139013452914,
+   "errors": 17,
+   "silent": 0.29411764705882354,
+   "auroc": 0.8392347230154198
+  },
+  "silent_free_minus_mc_ci95": [
+   -0.7273051948051948,
+   -0.004779411764706031
+  ]
+ },
+ "same-fable": {
+  "mc": {
+   "n": 223,
+   "acc": 0.968609865470852,
+   "unanimous": 0.9596412556053812,
+   "errors": 7,
+   "silent": 0.42857142857142855,
+   "auroc": 0.7757936507936508
+  },
+  "free": {
+   "n": 223,
+   "acc": 0.9551569506726457,
+   "unanimous": 0.9506726457399103,
+   "errors": 10,
+   "silent": 0.5,
+   "auroc": 0.7359154929577465
+  },
+  "silent_free_minus_mc_ci95": [
+   -0.44999999999999996,
+   0.5683441558441558
+  ]
+ },
+ "pooled-9": {
+  "mc": {
+   "n": 223,
+   "acc": 0.9551569506726457,
+   "unanimous": 0.9417040358744395,
+   "errors": 10,
+   "silent": 0.2,
+   "auroc": 0.8953051643192488
+  },
+  "free": {
+   "n": 223,
+   "acc": 0.9551569506726457,
+   "unanimous": 0.8385650224215246,
+   "errors": 10,
+   "silent": 0.0,
+   "auroc": 0.9835680751173709
+  },
+  "silent_free_minus_mc_ci95": [
+   -0.5,
+   0.0
+  ]
+ }
+}

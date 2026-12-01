@@ -1,0 +1,31 @@
+{
+ "mv2_flagged_questions": 1210,
+ "helm_items": 1000,
+ "helm_items_mapped": 1000,
+ "unmapped": [],
+ "distinct_question_ids": 1023,
+ "contested_flagged": 43,
+ "contested_not_flagged": 14,
+ "other_flagged": 49,
+ "other_not_flagged": 894,
+ "contested_flag_rate": 0.7543859649122807,
+ "other_flag_rate": 0.051961823966065745,
+ "odds_ratio": 56.03790087463557,
+ "fisher_p_one_sided": 1.9076330769768177e-37,
+ "contested_not_flagged_ids": [
+  "id10255",
+  "id1204",
+  "id1278",
+  "id1548",
+  "id1851",
+  "id1965",
+  "id3341",
+  "id3425",
+  "id4150",
+  "id5420",
+  "id7374",
+  "id7978",
+  "id8680",
+  "id9752"
+ ]
+}

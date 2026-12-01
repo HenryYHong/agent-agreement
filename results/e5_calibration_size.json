@@ -1,0 +1,44 @@
+{
+ "25": {
+  "coverage": 0.0,
+  "coverage_p10": 0.0,
+  "risk": 0.0,
+  "violations": 0.0,
+  "no_threshold": 1.0
+ },
+ "50": {
+  "coverage": 0.0,
+  "coverage_p10": 0.0,
+  "risk": 0.0,
+  "violations": 0.0,
+  "no_threshold": 1.0
+ },
+ "100": {
+  "coverage": 0.8303681506849315,
+  "coverage_p10": 0.7214611872146118,
+  "risk": 0.013462425453168019,
+  "violations": 0.005,
+  "no_threshold": 0.07
+ },
+ "200": {
+  "coverage": 0.930444587628866,
+  "coverage_p10": 0.904639175257732,
+  "risk": 0.021872650134781128,
+  "violations": 0.0675,
+  "no_threshold": 0.0
+ },
+ "300": {
+  "coverage": 0.9389866863905325,
+  "coverage_p10": 0.9053254437869822,
+  "risk": 0.025675452046101076,
+  "violations": 0.085,
+  "no_threshold": 0.0
+ },
+ "500": {
+  "coverage": 0.9548476890756302,
+  "coverage_p10": 0.9199579831932773,
+  "risk": 0.033867349008709434,
+  "violations": 0.1475,
+  "no_threshold": 0.0
+ }
+}

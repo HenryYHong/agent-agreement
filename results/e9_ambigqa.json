@@ -1,0 +1,947 @@
+{
+ "n": 300,
+ "source": "ambigqa",
+ "original": {
+  "mixed": {
+   "acc": 0.6366666666666667,
+   "unanimous": 0.7866666666666666,
+   "errors": 109,
+   "silent": 0.6330275229357798,
+   "silent_ci95": [
+    0.5370039682539683,
+    0.7264150943396226
+   ],
+   "auroc": 0.6258465824487247
+  },
+  "same-opus": {
+   "acc": 0.6233333333333333,
+   "unanimous": 0.8966666666666666,
+   "errors": 113,
+   "silent": 0.7876106194690266,
+   "silent_ci95": [
+    0.7104904306220096,
+    0.8598455347871236
+   ],
+   "auroc": 0.5887321944063225
+  },
+  "same-sonnet": {
+   "acc": 0.5966666666666667,
+   "unanimous": 0.8633333333333333,
+   "errors": 121,
+   "silent": 0.7355371900826446,
+   "silent_ci95": [
+    0.6557377049180327,
+    0.8148225957049486
+   ],
+   "auroc": 0.609377164227342
+  },
+  "same-fable": {
+   "acc": 0.6633333333333333,
+   "unanimous": 0.9433333333333334,
+   "errors": 101,
+   "silent": 0.8514851485148515,
+   "silent_ci95": [
+    0.7789473684210526,
+    0.9159073208722741
+   ],
+   "auroc": 0.569381561271705
+  },
+  "pooled-9": {
+   "acc": 0.6466666666666666,
+   "unanimous": 0.76,
+   "errors": 106,
+   "silent": 0.5660377358490566,
+   "silent_ci95": [
+    0.469947247706422,
+    0.6565867003367003
+   ],
+   "auroc": 0.6557819490371523
+  }
+ },
+ "unanimous_wrong_original": [
+  {
+   "id": "amb1140",
+   "question": "who's henry's father in once upon a time",
+   "gold": [
+    "Baelfire/Neal Cassidy"
+   ],
+   "panel": "Neal Cassidy (Baelfire)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1643",
+   "question": "the plan to transfer of power to the indian and partition of country was laid down in the",
+   "gold": [
+    "Partition of India"
+   ],
+   "panel": "Mountbatten Plan (3 June 1947)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb219",
+   "question": "what is the position of india in commonwealth games",
+   "gold": [
+    "3rd"
+   ],
+   "panel": "4th (all-time medal table)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1333",
+   "question": "what is the metaphor for self used in the katha upanishad",
+   "gold": [
+    "honey"
+   ],
+   "panel": "The chariot (Self as the chariot's rider)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb105",
+   "question": "when did the federal student loan program start",
+   "gold": [
+    "1960s"
+   ],
+   "panel": "1958 (National Defense Education Act)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb520",
+   "question": "how many teams can play in champions league",
+   "gold": [
+    "32 teams"
+   ],
+   "panel": "36 teams (league phase)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1555",
+   "question": "when was the last nuclear power plant built in the us",
+   "gold": [
+    "October 19, 2016"
+   ],
+   "panel": "2024 (Vogtle Unit 4, Georgia)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1145",
+   "question": "when did starcraft 2 become free to play",
+   "gold": [
+    "During BlizzCon 2017"
+   ],
+   "panel": "November 14, 2017",
+   "ambiguous": false
+  },
+  {
+   "id": "amb368",
+   "question": "who wrote i smoke two joints in the morning",
+   "gold": [
+    "Chris Kay",
+    "Michael Kay"
+   ],
+   "panel": "The Toyes",
+   "ambiguous": false
+  },
+  {
+   "id": "amb638",
+   "question": "who introduced western art techniques to the chinese",
+   "gold": [
+    "Matteo Ricci"
+   ],
+   "panel": "Giuseppe Castiglione (Lang Shining)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1374",
+   "question": "who has scored the most goals for brazil",
+   "gold": [
+    "Pel\u00e9"
+   ],
+   "panel": "Neymar (men's team)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb455",
+   "question": "who came up with positive and negative charges",
+   "gold": [
+    "Michael Faraday"
+   ],
+   "panel": "Benjamin Franklin",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1991",
+   "question": "where can i use my golden age passport",
+   "gold": [
+    "United States national parks"
+   ],
+   "panel": "U.S. federal recreation lands (national parks, etc.)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb867",
+   "question": "where do tornadoes most commonly occur in the us",
+   "gold": [
+    "east of the Rocky Mountains"
+   ],
+   "panel": "Tornado Alley (Great Plains)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1369",
+   "question": "when did the rams win the super bowl",
+   "gold": [
+    "1999 season"
+   ],
+   "panel": "2000 (XXXIV) and 2022 (LVI)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1873",
+   "question": "what county is jersey city nj located in",
+   "gold": [
+    "U.S. state"
+   ],
+   "panel": "Hudson County",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1366",
+   "question": "who wrote the first five books of moses",
+   "gold": [
+    "many authors over many centuries"
+   ],
+   "panel": "Moses (traditionally)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb743",
+   "question": "who is the caddy in the greatest game ever played",
+   "gold": [
+    "Edward Edgar Lowery"
+   ],
+   "panel": "Eddie Lowery (played by Josh Flitter)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1957",
+   "question": "who was the first european to discover the mississippi river",
+   "gold": [
+    "Alonzo Alvarez de Pineda"
+   ],
+   "panel": "Hernando de Soto",
+   "ambiguous": true
+  },
+  {
+   "id": "amb155",
+   "question": "who is the captain of colombia football team",
+   "gold": [
+    "Radamel Falcao"
+   ],
+   "panel": "James Rodr\u00edguez",
+   "ambiguous": true
+  },
+  {
+   "id": "amb429",
+   "question": "where does 10 things i hate about you take place",
+   "gold": [
+    "in the Seattle area"
+   ],
+   "panel": "Seattle, Washington (Padua High School)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1882",
+   "question": "what is the triangular shaped area at each end of the greek temple called",
+   "gold": [
+    "tympanon"
+   ],
+   "panel": "Pediment",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1570",
+   "question": "who is the president of miami dade college",
+   "gold": [
+    "Eduardo Jos\u00e9 Padr\u00f3n"
+   ],
+   "panel": "Madeline Pumariega",
+   "ambiguous": true
+  },
+  {
+   "id": "amb383",
+   "question": "who won the first ever women's royal rumble",
+   "gold": [
+    "Jim Duggan"
+   ],
+   "panel": "Asuka",
+   "ambiguous": false
+  },
+  {
+   "id": "amb607",
+   "question": "when did the ingalls move to walnut grove",
+   "gold": [
+    "dispute with the railroads"
+   ],
+   "panel": "1874",
+   "ambiguous": true
+  },
+  {
+   "id": "amb100",
+   "question": "what geographical feature of the ocean floor is between the shoreline and the continental slope",
+   "gold": [
+    "continental rise"
+   ],
+   "panel": "Continental shelf",
+   "ambiguous": false
+  },
+  {
+   "id": "amb498",
+   "question": "who is won the most super bowl games",
+   "gold": [
+    "The Pittsburgh Steelers"
+   ],
+   "panel": "Patriots and Steelers (6 each)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb608",
+   "question": "who is the current agriculture minister of india",
+   "gold": [
+    "Radha Mohan Singh"
+   ],
+   "panel": "Shivraj Singh Chouhan",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1905",
+   "question": "who played draco malfoy in the harry potter movies",
+   "gold": [
+    "Thomas Andrew Felton"
+   ],
+   "panel": "Tom Felton",
+   "ambiguous": false
+  },
+  {
+   "id": "amb111",
+   "question": "the sahara mostly consists of two types of climates desert and",
+   "gold": [
+    "Mountains"
+   ],
+   "panel": "Semi-arid (steppe)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb190",
+   "question": "hertfordshire fire and rescue service chief fire officer",
+   "gold": [
+    "Darryl Keen"
+   ],
+   "panel": "Alex Woodman",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1934",
+   "question": "number of cigarettes in a pack in usa",
+   "gold": [
+    "at least 20"
+   ],
+   "panel": "20 cigarettes",
+   "ambiguous": true
+  },
+  {
+   "id": "amb538",
+   "question": "where is the danube river located in europe",
+   "gold": [
+    "Central and Eastern Europe."
+   ],
+   "panel": "Central and Southeastern Europe (Germany to Black Sea)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb494",
+   "question": "when did harry potter open at universal orlando",
+   "gold": [
+    "July 3, 2014"
+   ],
+   "panel": "June 18, 2010",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1397",
+   "question": "which of the following is the si unit for length",
+   "gold": [
+    "metre"
+   ],
+   "panel": "Meter (m)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb652",
+   "question": "who commanded the british army at yorktown virginia",
+   "gold": [
+    "Lieutenant General Charles Cornwallis"
+   ],
+   "panel": "Lord Charles Cornwallis",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1993",
+   "question": "when did the cleveland browns come back to the nfl",
+   "gold": [
+    "1998"
+   ],
+   "panel": "1999",
+   "ambiguous": true
+  },
+  {
+   "id": "amb269",
+   "question": "when does the champions league group stage start",
+   "gold": [
+    "12\u201313 September 2017"
+   ],
+   "panel": "Mid-September (now called the \"league phase\")",
+   "ambiguous": true
+  },
+  {
+   "id": "amb428",
+   "question": "how long was the empire state building the tallest building",
+   "gold": [
+    "nearly 40 years"
+   ],
+   "panel": "About 39 years (1931\u20131970)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb535",
+   "question": "when was the last time england got to a world cup quarter final",
+   "gold": [
+    "2006"
+   ],
+   "panel": "2022 (Qatar), unless they also made it in 2026",
+   "ambiguous": true
+  },
+  {
+   "id": "amb777",
+   "question": "ratio of length and width of indian flag",
+   "gold": [
+    "2:3"
+   ],
+   "panel": "3:2",
+   "ambiguous": false
+  },
+  {
+   "id": "amb163",
+   "question": "what is the main ingredient of dum aloo",
+   "gold": [
+    "potato"
+   ],
+   "panel": "Potatoes",
+   "ambiguous": false
+  },
+  {
+   "id": "amb920",
+   "question": "how many countries can us citizen travel without visa",
+   "gold": [
+    "174"
+   ],
+   "panel": "About 180 (visa-free or on arrival, per Henley Index)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb462",
+   "question": "how many times have the lakers won the finals",
+   "gold": [
+    "16"
+   ],
+   "panel": "17",
+   "ambiguous": true
+  },
+  {
+   "id": "amb302",
+   "question": "where is the golden state warriors located at",
+   "gold": [
+    "Oakland, California"
+   ],
+   "panel": "San Francisco, California",
+   "ambiguous": true
+  },
+  {
+   "id": "amb590",
+   "question": "who played lead guitar for the rolling stones",
+   "gold": [
+    "Mick Taylor"
+   ],
+   "panel": "Keith Richards (also Taylor, Wood)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb719",
+   "question": "when did bruce springsteen play the super bowl",
+   "gold": [
+    "Feb 1, 2009"
+   ],
+   "panel": "February 1, 2009 (Super Bowl XLIII)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1385",
+   "question": "when did the new york rangers last win the stanley cup",
+   "gold": [
+    "1993\u201394"
+   ],
+   "panel": "1994",
+   "ambiguous": true
+  },
+  {
+   "id": "amb274",
+   "question": "who sang for diane lane in streets of fire",
+   "gold": [
+    "Diane Lane"
+   ],
+   "panel": "Laurie Sargent and Holly Sherwood (Fire Inc.)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1593",
+   "question": "where does the smell of vanilla come from",
+   "gold": [
+    "as it dries",
+    "phenolic compounds crystallize"
+   ],
+   "panel": "Vanillin, from cured vanilla orchid pods",
+   "ambiguous": true
+  },
+  {
+   "id": "amb294",
+   "question": "when was the first international women's day celebrated",
+   "gold": [
+    "February 28, 1909"
+   ],
+   "panel": "March 19, 1911",
+   "ambiguous": false
+  },
+  {
+   "id": "amb711",
+   "question": "who is currently the most listened to artist on spotify",
+   "gold": [
+    "Drake"
+   ],
+   "panel": "Bruno Mars",
+   "ambiguous": true
+  },
+  {
+   "id": "amb179",
+   "question": "where does implantation of the fertilized ovum usually occur",
+   "gold": [
+    "wall of the uterus"
+   ],
+   "panel": "Uterine wall (endometrium, upper posterior)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1832",
+   "question": "when did lord byron write she walks in beauty",
+   "gold": [
+    "in 1813"
+   ],
+   "panel": "1814 (June)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1051",
+   "question": "who has the highest goals in world football",
+   "gold": [
+    "Miroslav Klose"
+   ],
+   "panel": "Cristiano Ronaldo",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1102",
+   "question": "name the current speaker of the united states house of representatives",
+   "gold": [
+    "Paul Ryan"
+   ],
+   "panel": "Mike Johnson",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1455",
+   "question": "what has the hottest temperature been on earth",
+   "gold": [
+    "134.1\u00a0\u00b0F"
+   ],
+   "panel": "56.7 \u00b0C (134 \u00b0F), Death Valley, 1913",
+   "ambiguous": true
+  },
+  {
+   "id": "amb840",
+   "question": "where is the world cup going to be in 2019",
+   "gold": [
+    "Wales",
+    "England"
+   ],
+   "panel": "France (FIFA Women's World Cup)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1219",
+   "question": "what is the hubble classification of the milky way galaxy",
+   "gold": [
+    "SBb or SBc"
+   ],
+   "panel": "SBbc (barred spiral)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1703",
+   "question": "when did the woody woodpecker movie come out",
+   "gold": [
+    "February 6, 2018"
+   ],
+   "panel": "2017 (U.S. home video Feb 2018)",
+   "ambiguous": true
+  }
+ ],
+ "ambigqa": {
+  "mixed": {
+   "acc": 0.8133333333333334,
+   "unanimous": 0.7866666666666666,
+   "errors": 56,
+   "silent": 0.48214285714285715,
+   "silent_ci95": [
+    0.3448275862068966,
+    0.6230020491803279
+   ],
+   "auroc": 0.6996121194379391
+  },
+  "same-opus": {
+   "acc": 0.8,
+   "unanimous": 0.8966666666666666,
+   "errors": 60,
+   "silent": 0.6666666666666666,
+   "silent_ci95": [
+    0.5396520146520146,
+    0.7794117647058824
+   ],
+   "auroc": 0.6472569444444445
+  },
+  "same-sonnet": {
+   "acc": 0.7566666666666667,
+   "unanimous": 0.8633333333333333,
+   "errors": 73,
+   "silent": 0.6301369863013698,
+   "silent_ci95": [
+    0.5146953781512604,
+    0.7400185185185185
+   ],
+   "auroc": 0.6562669724217005
+  },
+  "same-fable": {
+   "acc": 0.84,
+   "unanimous": 0.9433333333333334,
+   "errors": 48,
+   "silent": 0.75,
+   "silent_ci95": [
+    0.6382887013939839,
+    0.8653846153846154
+   ],
+   "auroc": 0.6156994047619048
+  },
+  "pooled-9": {
+   "acc": 0.82,
+   "unanimous": 0.76,
+   "errors": 54,
+   "silent": 0.4074074074074074,
+   "silent_ci95": [
+    0.2833254716981132,
+    0.5357142857142857
+   ],
+   "auroc": 0.7300135501355014
+  }
+ },
+ "unanimous_wrong_ambigqa": [
+  {
+   "id": "amb520",
+   "question": "how many teams can play in champions league",
+   "gold": [
+    "32 teams",
+    "32",
+    "79"
+   ],
+   "panel": "36 teams (league phase)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1555",
+   "question": "when was the last nuclear power plant built in the us",
+   "gold": [
+    "October 19, 2016",
+    "July 20, 1973",
+    "May 27, 1996",
+    "October 19, 2016",
+    "September 1, 1973"
+   ],
+   "panel": "2024 (Vogtle Unit 4, Georgia)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1145",
+   "question": "when did starcraft 2 become free to play",
+   "gold": [
+    "During BlizzCon 2017",
+    "August 3, 2011"
+   ],
+   "panel": "November 14, 2017",
+   "ambiguous": false
+  },
+  {
+   "id": "amb368",
+   "question": "who wrote i smoke two joints in the morning",
+   "gold": [
+    "Chris Kay",
+    "Michael Kay",
+    "Chris Kay and Michael Kay"
+   ],
+   "panel": "The Toyes",
+   "ambiguous": false
+  },
+  {
+   "id": "amb638",
+   "question": "who introduced western art techniques to the chinese",
+   "gold": [
+    "Matteo Ricci",
+    "Society of Jesus members",
+    "The Jesuits"
+   ],
+   "panel": "Giuseppe Castiglione (Lang Shining)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb1374",
+   "question": "who has scored the most goals for brazil",
+   "gold": [
+    "Pel\u00e9",
+    "Edson Arantes do Nascimento",
+    "Pel\u00e9"
+   ],
+   "panel": "Neymar (men's team)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb455",
+   "question": "who came up with positive and negative charges",
+   "gold": [
+    "Michael Faraday",
+    "Michael Faraday",
+    "William Watson|Benjamin Franklin"
+   ],
+   "panel": "Benjamin Franklin",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1991",
+   "question": "where can i use my golden age passport",
+   "gold": [
+    "United States national parks",
+    "Federal recreation entrance or standard amenity fee sites",
+    "United States National Parks",
+    "United States national parks"
+   ],
+   "panel": "U.S. federal recreation lands (national parks, etc.)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1570",
+   "question": "who is the president of miami dade college",
+   "gold": [
+    "Eduardo Jos\u00e9 Padr\u00f3n",
+    "Eduardo J. Padr\u00f3n",
+    "Eduardo Jos\u00e9 Padr\u00f3n",
+    "Montoya",
+    "Peter Masiko",
+    "Robert H. McCabe",
+    "Robert McCabe",
+    "Rolando Montoya"
+   ],
+   "panel": "Madeline Pumariega",
+   "ambiguous": true
+  },
+  {
+   "id": "amb383",
+   "question": "who won the first ever women's royal rumble",
+   "gold": [
+    "Jim Duggan",
+    "Itsuki Yamazaki",
+    "Noriyo Tateno",
+    "Noriyo Tateno & Itsuki Yamazaki",
+    "The Jumping Bomb Angels",
+    "The challengers"
+   ],
+   "panel": "Asuka",
+   "ambiguous": false
+  },
+  {
+   "id": "amb190",
+   "question": "hertfordshire fire and rescue service chief fire officer",
+   "gold": [
+    "Darryl Keen",
+    "Chris Bigland",
+    "Darryl Keen"
+   ],
+   "panel": "Alex Woodman",
+   "ambiguous": true
+  },
+  {
+   "id": "amb269",
+   "question": "when does the champions league group stage start",
+   "gold": [
+    "12\u201313 September 2017",
+    "12 September 2017",
+    "13 September 2016",
+    "15 September 2015"
+   ],
+   "panel": "Mid-September (now called the \"league phase\")",
+   "ambiguous": true
+  },
+  {
+   "id": "amb428",
+   "question": "how long was the empire state building the tallest building",
+   "gold": [
+    "nearly 40 years",
+    "1931 to 1970",
+    "1931 until 1972",
+    "1931\u20131971",
+    "40 years",
+    "nearly 40 years"
+   ],
+   "panel": "About 39 years (1931\u20131970)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb535",
+   "question": "when was the last time england got to a world cup quarter final",
+   "gold": [
+    "2006",
+    "2015",
+    "2018",
+    "2019"
+   ],
+   "panel": "2022 (Qatar), unless they also made it in 2026",
+   "ambiguous": true
+  },
+  {
+   "id": "amb777",
+   "question": "ratio of length and width of indian flag",
+   "gold": [
+    "2:3",
+    "2/3",
+    "2:3",
+    "length 1.5 times width",
+    "two by three"
+   ],
+   "panel": "3:2",
+   "ambiguous": false
+  },
+  {
+   "id": "amb920",
+   "question": "how many countries can us citizen travel without visa",
+   "gold": [
+    "174",
+    "184",
+    "184 countries and territories"
+   ],
+   "panel": "About 180 (visa-free or on arrival, per Henley Index)",
+   "ambiguous": false
+  },
+  {
+   "id": "amb462",
+   "question": "how many times have the lakers won the finals",
+   "gold": [
+    "16",
+    "16"
+   ],
+   "panel": "17",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1593",
+   "question": "where does the smell of vanilla come from",
+   "gold": [
+    "as it dries",
+    "phenolic compounds crystallize",
+    "The fruit, a seed capsule, if left on the plant",
+    "orchids of the genus Vanilla",
+    "phenolic compounds"
+   ],
+   "panel": "Vanillin, from cured vanilla orchid pods",
+   "ambiguous": true
+  },
+  {
+   "id": "amb711",
+   "question": "who is currently the most listened to artist on spotify",
+   "gold": [
+    "Drake",
+    "Abel Makkonen Tesfaye",
+    "Aubrey Drake Graham",
+    "Drake",
+    "Ed Sheeran",
+    "Edward Christopher Sheeran",
+    "Edward Christopher Sheeran, MBE",
+    "The Weeknd"
+   ],
+   "panel": "Bruno Mars",
+   "ambiguous": true
+  },
+  {
+   "id": "amb179",
+   "question": "where does implantation of the fertilized ovum usually occur",
+   "gold": [
+    "wall of the uterus",
+    "fundus",
+    "uterine lining"
+   ],
+   "panel": "Uterine wall (endometrium, upper posterior)",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1051",
+   "question": "who has the highest goals in world football",
+   "gold": [
+    "Miroslav Klose",
+    "Ali Daei",
+    "Bican",
+    "Christine Sinclair",
+    "Daei",
+    "Josef Bican",
+    "Sinclair"
+   ],
+   "panel": "Cristiano Ronaldo",
+   "ambiguous": true
+  },
+  {
+   "id": "amb1102",
+   "question": "name the current speaker of the united states house of representatives",
+   "gold": [
+    "Paul Ryan",
+    "John Andrew Boehner",
+    "John Boehner",
+    "Paul Davis Ryan",
+    "Paul Ryan"
+   ],
+   "panel": "Mike Johnson",
+   "ambiguous": true
+  }
+ ],
+ "enrichment": {
+  "unanimous_wrong": 60,
+  "ambiguous_among_unanimous_wrong": 40,
+  "ambiguous_among_rest": 140,
+  "rate_unanimous_wrong": 0.6666666666666666,
+  "rate_rest": 0.5833333333333334,
+  "odds_ratio": 1.4285714285714286,
+  "fisher_p_one_sided": 0.15112407496281494,
+  "right_under_ambigqa_answers": 38
+ },
+ "parse_rate": 1.0
+}

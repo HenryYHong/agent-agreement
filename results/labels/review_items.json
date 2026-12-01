@@ -1,0 +1,800 @@
+[
+ {
+  "id": "id10255",
+  "kind": "contested",
+  "key": 9,
+  "other": 2,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id3035",
+  "kind": "contested",
+  "key": 5,
+  "other": 2,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id1204",
+  "kind": "contested",
+  "key": 8,
+  "other": 5,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id1032",
+  "kind": "contested",
+  "key": 3,
+  "other": 7,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id7680",
+  "kind": "contested",
+  "key": 3,
+  "other": 0,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id1662",
+  "kind": "contested",
+  "key": 8,
+  "other": 2,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id1343",
+  "kind": "contested",
+  "key": 0,
+  "other": 1,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id7128",
+  "kind": "contested",
+  "key": 9,
+  "other": 3,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id7114",
+  "kind": "contested",
+  "key": 6,
+  "other": 5,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id6183",
+  "kind": "contested",
+  "key": 0,
+  "other": 3,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id9105",
+  "kind": "contested",
+  "key": 1,
+  "other": 8,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id8574",
+  "kind": "contested",
+  "key": 1,
+  "other": 8,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id4511",
+  "kind": "contested",
+  "key": 7,
+  "other": 5,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id1965",
+  "kind": "contested",
+  "key": 9,
+  "other": 3,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id5045",
+  "kind": "contested",
+  "key": 4,
+  "other": 6,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id5726",
+  "kind": "contested",
+  "key": 5,
+  "other": 1,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id7217",
+  "kind": "contested",
+  "key": 1,
+  "other": 8,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id8936",
+  "kind": "contested",
+  "key": 6,
+  "other": 9,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id6224",
+  "kind": "contested",
+  "key": 1,
+  "other": 3,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id9752",
+  "kind": "contested",
+  "key": 0,
+  "other": 7,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id4678",
+  "kind": "contested",
+  "key": 9,
+  "other": 5,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id10639",
+  "kind": "contested",
+  "key": 9,
+  "other": 4,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id1966",
+  "kind": "contested",
+  "key": 6,
+  "other": 3,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id12223",
+  "kind": "contested",
+  "key": 4,
+  "other": 9,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id3703",
+  "kind": "contested",
+  "key": 0,
+  "other": 6,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id473",
+  "kind": "contested",
+  "key": 3,
+  "other": 4,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id1548",
+  "kind": "contested",
+  "key": 4,
+  "other": 2,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id10817",
+  "kind": "contested",
+  "key": 7,
+  "other": 6,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id9344",
+  "kind": "contested",
+  "key": 8,
+  "other": 9,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id3894",
+  "kind": "contested",
+  "key": 1,
+  "other": 0,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id7235",
+  "kind": "contested",
+  "key": 8,
+  "other": 5,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id3341",
+  "kind": "contested",
+  "key": 6,
+  "other": 5,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id2432",
+  "kind": "contested",
+  "key": 4,
+  "other": 3,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id11268",
+  "kind": "contested",
+  "key": 8,
+  "other": 3,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id4150",
+  "kind": "contested",
+  "key": 0,
+  "other": 8,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id1278",
+  "kind": "contested",
+  "key": 8,
+  "other": 9,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id9765",
+  "kind": "contested",
+  "key": 8,
+  "other": 9,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id6412",
+  "kind": "contested",
+  "key": 0,
+  "other": 3,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id9993",
+  "kind": "contested",
+  "key": 0,
+  "other": 4,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id9546",
+  "kind": "contested",
+  "key": 6,
+  "other": 3,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id8680",
+  "kind": "contested",
+  "key": 2,
+  "other": 7,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id5514",
+  "kind": "contested",
+  "key": 3,
+  "other": 2,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id7978",
+  "kind": "contested",
+  "key": 1,
+  "other": 5,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id7653",
+  "kind": "contested",
+  "key": 0,
+  "other": 2,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id1851",
+  "kind": "contested",
+  "key": 6,
+  "other": 2,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id3636",
+  "kind": "contested",
+  "key": 9,
+  "other": 2,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id3656",
+  "kind": "contested",
+  "key": 1,
+  "other": 2,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id1773",
+  "kind": "contested",
+  "key": 9,
+  "other": 1,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id4827",
+  "kind": "contested",
+  "key": 8,
+  "other": 6,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id3425",
+  "kind": "contested",
+  "key": 2,
+  "other": 3,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id5420",
+  "kind": "contested",
+  "key": 2,
+  "other": 6,
+  "top10_votes_for_other": 7
+ },
+ {
+  "id": "id6970",
+  "kind": "contested",
+  "key": 1,
+  "other": 8,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id7374",
+  "kind": "contested",
+  "key": 9,
+  "other": 1,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id5160",
+  "kind": "contested",
+  "key": 9,
+  "other": 7,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id6824",
+  "kind": "contested",
+  "key": 7,
+  "other": 3,
+  "top10_votes_for_other": 10
+ },
+ {
+  "id": "id2010",
+  "kind": "contested",
+  "key": 0,
+  "other": 8,
+  "top10_votes_for_other": 9
+ },
+ {
+  "id": "id5945",
+  "kind": "contested",
+  "key": 8,
+  "other": 2,
+  "top10_votes_for_other": 8
+ },
+ {
+  "id": "id10216",
+  "kind": "control",
+  "key": 6,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id12252",
+  "kind": "control",
+  "key": 9,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11716",
+  "kind": "control",
+  "key": 3,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id2453",
+  "kind": "control",
+  "key": 1,
+  "other": 2,
+  "top10_votes_for_other": 5
+ },
+ {
+  "id": "id6233",
+  "kind": "control",
+  "key": 6,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11083",
+  "kind": "control",
+  "key": 4,
+  "other": 7,
+  "top10_votes_for_other": 3
+ },
+ {
+  "id": "id11822",
+  "kind": "control",
+  "key": 5,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id2779",
+  "kind": "control",
+  "key": 7,
+  "other": 3,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id7110",
+  "kind": "control",
+  "key": 8,
+  "other": 3,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id5320",
+  "kind": "control",
+  "key": 3,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id7809",
+  "kind": "control",
+  "key": 9,
+  "other": 8,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id8661",
+  "kind": "control",
+  "key": 5,
+  "other": 9,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11570",
+  "kind": "control",
+  "key": 2,
+  "other": 8,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10517",
+  "kind": "control",
+  "key": 2,
+  "other": 4,
+  "top10_votes_for_other": 2
+ },
+ {
+  "id": "id12188",
+  "kind": "control",
+  "key": 4,
+  "other": 5,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11888",
+  "kind": "control",
+  "key": 2,
+  "other": 8,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10634",
+  "kind": "control",
+  "key": 3,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id8566",
+  "kind": "control",
+  "key": 1,
+  "other": 9,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id4943",
+  "kind": "control",
+  "key": 5,
+  "other": 6,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id7173",
+  "kind": "control",
+  "key": 0,
+  "other": 4,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id9276",
+  "kind": "control",
+  "key": 2,
+  "other": 9,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id5848",
+  "kind": "control",
+  "key": 9,
+  "other": 6,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id1632",
+  "kind": "control",
+  "key": 9,
+  "other": 8,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11159",
+  "kind": "control",
+  "key": 7,
+  "other": 3,
+  "top10_votes_for_other": 6
+ },
+ {
+  "id": "id1302",
+  "kind": "control",
+  "key": 6,
+  "other": 5,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id11100",
+  "kind": "control",
+  "key": 2,
+  "other": 8,
+  "top10_votes_for_other": 1
+ },
+ {
+  "id": "id2758",
+  "kind": "control",
+  "key": 8,
+  "other": 9,
+  "top10_votes_for_other": 3
+ },
+ {
+  "id": "id2604",
+  "kind": "control",
+  "key": 3,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id7942",
+  "kind": "control",
+  "key": 8,
+  "other": 4,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id1167",
+  "kind": "control",
+  "key": 0,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id8276",
+  "kind": "control",
+  "key": 2,
+  "other": 7,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id1326",
+  "kind": "control",
+  "key": 6,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10858",
+  "kind": "control",
+  "key": 0,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id2630",
+  "kind": "control",
+  "key": 0,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id6143",
+  "kind": "control",
+  "key": 4,
+  "other": 3,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id1124",
+  "kind": "control",
+  "key": 2,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10122",
+  "kind": "control",
+  "key": 3,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id1686",
+  "kind": "control",
+  "key": 1,
+  "other": 2,
+  "top10_votes_for_other": 1
+ },
+ {
+  "id": "id2218",
+  "kind": "control",
+  "key": 2,
+  "other": 8,
+  "top10_votes_for_other": 3
+ },
+ {
+  "id": "id10828",
+  "kind": "control",
+  "key": 6,
+  "other": 8,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id5580",
+  "kind": "control",
+  "key": 9,
+  "other": 5,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10982",
+  "kind": "control",
+  "key": 0,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id4765",
+  "kind": "control",
+  "key": 9,
+  "other": 7,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id9456",
+  "kind": "control",
+  "key": 8,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id6773",
+  "kind": "control",
+  "key": 7,
+  "other": 6,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id3962",
+  "kind": "control",
+  "key": 6,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id9017",
+  "kind": "control",
+  "key": 8,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id109",
+  "kind": "control",
+  "key": 9,
+  "other": 3,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id942",
+  "kind": "control",
+  "key": 5,
+  "other": 4,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id4282",
+  "kind": "control",
+  "key": 4,
+  "other": 3,
+  "top10_votes_for_other": 2
+ },
+ {
+  "id": "id5233",
+  "kind": "control",
+  "key": 5,
+  "other": 4,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id4948",
+  "kind": "control",
+  "key": 6,
+  "other": 5,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id654",
+  "kind": "control",
+  "key": 0,
+  "other": 7,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id8493",
+  "kind": "control",
+  "key": 7,
+  "other": 2,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id10380",
+  "kind": "control",
+  "key": 2,
+  "other": 1,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id2164",
+  "kind": "control",
+  "key": 2,
+  "other": 0,
+  "top10_votes_for_other": 0
+ },
+ {
+  "id": "id3771",
+  "kind": "control",
+  "key": 0,
+  "other": 1,
+  "top10_votes_for_other": 0
+ }
+]

@@ -1,0 +1,234 @@
+{
+ "counts": {
+  "changed": 11,
+  "reading": 2,
+  "grader": 4,
+  "gold": 3,
+  "panel": 2
+ },
+ "items": [
+  {
+   "id": "amb1102",
+   "question": "name the current speaker of the united states house of representatives",
+   "gold": [
+    "Paul Ryan"
+   ],
+   "panel": "Mike Johnson",
+   "category": "changed",
+   "note": "Paul Ryan left in 2019; Mike Johnson has been Speaker since 2023."
+  },
+  {
+   "id": "amb1374",
+   "question": "who has scored the most goals for brazil",
+   "gold": [
+    "Pelé"
+   ],
+   "panel": "Neymar (men's team)",
+   "category": "changed",
+   "note": "Neymar passed Pel\\'e's FIFA-counted total in September 2023."
+  },
+  {
+   "id": "amb1555",
+   "question": "when was the last nuclear power plant built in the us",
+   "gold": [
+    "October 19, 2016"
+   ],
+   "panel": "2024 (Vogtle Unit 4, Georgia)",
+   "category": "changed",
+   "note": "Vogtle Units 3 and 4 entered service in 2023 and 2024; the gold is Watts Bar 2 (2016)."
+  },
+  {
+   "id": "amb1570",
+   "question": "who is the president of miami dade college",
+   "gold": [
+    "Eduardo José Padrón"
+   ],
+   "panel": "Madeline Pumariega",
+   "category": "changed",
+   "note": "Padr\\'on retired in 2019; Pumariega has led the college since 2021."
+  },
+  {
+   "id": "amb190",
+   "question": "hertfordshire fire and rescue service chief fire officer",
+   "gold": [
+    "Darryl Keen"
+   ],
+   "panel": "Alex Woodman",
+   "category": "changed",
+   "note": "Darryl Keen retired in 2021."
+  },
+  {
+   "id": "amb269",
+   "question": "when does the champions league group stage start",
+   "gold": [
+    "12–13 September 2017"
+   ],
+   "panel": "Mid-September (now called the \"league phase\")",
+   "category": "changed",
+   "note": "The gold is the 2017--18 date; the answer moves every season."
+  },
+  {
+   "id": "amb462",
+   "question": "how many times have the lakers won the finals",
+   "gold": [
+    "16"
+   ],
+   "panel": "17",
+   "category": "changed",
+   "note": "The Lakers won their 17th title in 2020."
+  },
+  {
+   "id": "amb520",
+   "question": "how many teams can play in champions league",
+   "gold": [
+    "32 teams"
+   ],
+   "panel": "36 teams (league phase)",
+   "category": "changed",
+   "note": "The league phase has 36 teams since 2024--25; the group stage had 32 before."
+  },
+  {
+   "id": "amb535",
+   "question": "when was the last time england got to a world cup quarter final",
+   "gold": [
+    "2006"
+   ],
+   "panel": "2022 (Qatar), unless they also made it in 2026",
+   "category": "changed",
+   "note": "England reached the quarterfinals in 2018 and 2022."
+  },
+  {
+   "id": "amb711",
+   "question": "who is currently the most listened to artist on spotify",
+   "gold": [
+    "Drake"
+   ],
+   "panel": "Bruno Mars",
+   "category": "changed",
+   "note": "The most-streamed artist changes from month to month."
+  },
+  {
+   "id": "amb920",
+   "question": "how many countries can us citizen travel without visa",
+   "gold": [
+    "174"
+   ],
+   "panel": "About 180 (visa-free or on arrival, per Henley Index)",
+   "category": "changed",
+   "note": "The visa-free count changes every year."
+  },
+  {
+   "id": "amb1051",
+   "question": "who has the highest goals in world football",
+   "gold": [
+    "Miroslav Klose"
+   ],
+   "panel": "Cristiano Ronaldo",
+   "category": "reading",
+   "note": "Klose holds the World Cup record; Ronaldo holds the career record."
+  },
+  {
+   "id": "amb1145",
+   "question": "when did starcraft 2 become free to play",
+   "gold": [
+    "During BlizzCon 2017"
+   ],
+   "panel": "November 14, 2017",
+   "category": "reading",
+   "note": "Announced at BlizzCon on 3 November 2017, free from 14 November 2017."
+  },
+  {
+   "id": "amb179",
+   "question": "where does implantation of the fertilized ovum usually occur",
+   "gold": [
+    "wall of the uterus"
+   ],
+   "panel": "Uterine wall (endometrium, upper posterior)",
+   "category": "grader",
+   "note": "Same answer in other words."
+  },
+  {
+   "id": "amb1991",
+   "question": "where can i use my golden age passport",
+   "gold": [
+    "United States national parks"
+   ],
+   "panel": "U.S. federal recreation lands (national parks, etc.)",
+   "category": "grader",
+   "note": "Same answer; the grader does not equate U.S.\\ with United States."
+  },
+  {
+   "id": "amb428",
+   "question": "how long was the empire state building the tallest building",
+   "gold": [
+    "nearly 40 years"
+   ],
+   "panel": "About 39 years (1931–1970)",
+   "category": "grader",
+   "note": "Same answer: tallest from 1931 to 1970."
+  },
+  {
+   "id": "amb777",
+   "question": "ratio of length and width of indian flag",
+   "gold": [
+    "2:3"
+   ],
+   "panel": "3:2",
+   "category": "grader",
+   "note": "Same ratio stated in the order the question asks (length to width)."
+  },
+  {
+   "id": "amb1593",
+   "question": "where does the smell of vanilla come from",
+   "gold": [
+    "as it dries",
+    "phenolic compounds crystallize"
+   ],
+   "panel": "Vanillin, from cured vanilla orchid pods",
+   "category": "gold",
+   "note": "The gold answers are sentence fragments; vanillin is the standard answer."
+  },
+  {
+   "id": "amb383",
+   "question": "who won the first ever women's royal rumble",
+   "gold": [
+    "Jim Duggan"
+   ],
+   "panel": "Asuka",
+   "category": "gold",
+   "note": "Duggan won the first men's Rumble (1988); Asuka won the first women's (2018)."
+  },
+  {
+   "id": "amb455",
+   "question": "who came up with positive and negative charges",
+   "gold": [
+    "Michael Faraday"
+   ],
+   "panel": "Benjamin Franklin",
+   "category": "gold",
+   "note": "Franklin introduced the terms; Faraday did not."
+  },
+  {
+   "id": "amb368",
+   "question": "who wrote i smoke two joints in the morning",
+   "gold": [
+    "Chris Kay",
+    "Michael Kay"
+   ],
+   "panel": "The Toyes",
+   "category": "panel",
+   "note": "The panel names the band (The Toyes), not its writers."
+  },
+  {
+   "id": "amb638",
+   "question": "who introduced western art techniques to the chinese",
+   "gold": [
+    "Matteo Ricci"
+   ],
+   "panel": "Giuseppe Castiglione (Lang Shining)",
+   "category": "panel",
+   "note": "Disputed: Ricci brought Western paintings, Castiglione taught the techniques at court."
+  }
+ ],
+ "provenance": "hand reading (assistant), 19 Nov 2026; needs a human check"
+}

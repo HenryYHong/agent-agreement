@@ -1,0 +1,178 @@
+[
+ {
+  "id": "id971",
+  "problem": "Let $A=H_{1}, B=H_{6}+1$. A real number $x$ is chosen randomly and uniformly in the interval $[A, B]$. Find the probability that $x^{2}>x^{3}>x$.",
+  "reference": "\\frac{1}{4}",
+  "consensus": "0",
+  "top10_votes": 10,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id3391",
+  "problem": "Which of the following is equal to $9^{4}$?",
+  "reference": "3^{8}",
+  "consensus": "6561",
+  "top10_votes": 8,
+  "top10_acc": 0.2
+ },
+ {
+  "id": "id3814",
+  "problem": "A magician has one hundred cards numbered 1 to 100. He puts them into three boxes, a red one, a white one and a blue one, so that each box contains at least one card. A member of the audience draws two cards from two different boxes and announces the sum of numbers on those cards. Given this information, the magician locates the box from which no card has been drawn. \n\nHow many ways are there to put the cards in the three boxes so that the trick works?",
+  "reference": "12",
+  "consensus": "6",
+  "top10_votes": 7,
+  "top10_acc": 0.1
+ },
+ {
+  "id": "id1491",
+  "problem": "Sam spends his days walking around the following $2 \\times 2$ grid of squares. Say that two squares are adjacent if they share a side. He starts at the square labeled 1 and every second walks to an adjacent square. How many paths can Sam take so that the sum of the numbers on every square he visits in his path is equal to 20 (not counting the square he started on)?",
+  "reference": "167",
+  "consensus": "190",
+  "top10_votes": 8,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id4088",
+  "problem": "Let x; y; z be real numbers, satisfying the relations\n$x \\ge 20$\n$y \u0015\\ge 40$\n$z \u0015\\ge 1675$\nx + y + z = 2015\nFind the greatest value of the product P = $x\u0001y z$",
+  "reference": "\\frac{721480000}{27}",
+  "consensus": "48407500",
+  "top10_votes": 8,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2171",
+  "problem": "In-Young generates a string of $B$ zeroes and ones using the following method:\n- First, she flips a fair coin. If it lands heads, her first digit will be a 0, and if it lands tails, her first digit will be a 1.\n- For each subsequent bit, she flips an unfair coin, which lands heads with probability $A$. If the coin lands heads, she writes down the number (zero or one) different from previous digit, while if the coin lands tails, she writes down the previous digit again.\n\nWhat is the expected value of the number of zeroes in her string?",
+  "reference": "2",
+  "consensus": "(b)/(2)",
+  "top10_votes": 9,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id383",
+  "problem": "If $\\frac{1}{9}$ of 60 is 5, what is $\\frac{1}{20}$ of 80?",
+  "reference": "6",
+  "consensus": "4",
+  "top10_votes": 7,
+  "top10_acc": 0.1
+ },
+ {
+  "id": "id148",
+  "problem": "Three distinct vertices are chosen at random from the vertices of a given regular polygon of $(2n+1)$ sides. If all such choices are equally likely, what is the probability that the center of the given polygon lies in the interior of the triangle determined by the three chosen random points?",
+  "reference": "\\[\n\\boxed{\\frac{n+1}{4n-2}}\n\\]",
+  "consensus": "(n+1)/(2(2n-1))",
+  "top10_votes": 8,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id3853",
+  "problem": "Lucy starts by writing $s$ integer-valued $2022$-tuples on a blackboard. After doing that, she can take any two (not necessarily distinct) tuples $\\mathbf{v}=(v_1,\\ldots,v_{2022})$ and $\\mathbf{w}=(w_1,\\ldots,w_{2022})$ that she has already written, and apply one of the following operations to obtain a new tuple:\n\\begin{align*}\n\\mathbf{v}+\\mathbf{w}&=(v_1+w_1,\\ldots,v_{2022}+w_{2022}) \\\\\n\\mathbf{v} \\lor \\mathbf{w}&=(\\max(v_1,w_1),\\ldots,\\max(v_{2022},w_{2022}))\n\\end{align*}\nand then write this tuple on the blackboard.\n\nIt turns out that, in this way, Lucy can write any integer-valued $2022$-tuple on the blackboard after finitely many steps. What is the smallest possible number $s$ of tuples that she initially wrote?",
+  "reference": "3",
+  "consensus": "2023",
+  "top10_votes": 7,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id1009",
+  "problem": "How many different graphs with 9 vertices exist where each vertex is connected to 2 others?",
+  "reference": "4",
+  "consensus": "30016",
+  "top10_votes": 8,
+  "top10_acc": 0.2
+ },
+ {
+  "id": "id408",
+  "problem": "The cafeteria in a certain laboratory is open from noon until 2 in the afternoon every Monday for lunch. Two professors eat 15 minute lunches sometime between noon and 2. What is the probability that they are in the cafeteria simultaneously on any given Monday?",
+  "reference": "15",
+  "consensus": "(13)/(49)",
+  "top10_votes": 9,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2756",
+  "problem": "In a cafeteria line, the number of people ahead of Kaukab is equal to two times the number of people behind her. There are $n$ people in the line. What is a possible value of $n$?",
+  "reference": "25",
+  "consensus": "4",
+  "top10_votes": 9,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2942",
+  "problem": "Ewan writes out a sequence where he counts by 11s starting at 3. The resulting sequence is $3, 14, 25, 36, \\ldots$. What is a number that will appear in Ewan's sequence?",
+  "reference": "113",
+  "consensus": "47",
+  "top10_votes": 7,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id298",
+  "problem": "Find all pairs of positive integers $(x,y)$ such that \\[x^y = y^{x - y}.\\]",
+  "reference": "The pairs of positive integers \\((x, y)\\) that satisfy the equation \\(x^y = y^{x - y}\\) are:\n\n\\[\n(x, y) = (9, 3) \\quad \\text{and} \\quad (x, y) = (8, 2)\n\\]",
+  "consensus": "(1,1),(8,2),(9,3)",
+  "top10_votes": 7,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2972",
+  "problem": "What is the probability that the arrow stops on a shaded region if a circular spinner is divided into six regions, four regions each have a central angle of $x^{\\circ}$, and the remaining regions have central angles of $20^{\\circ}$ and $140^{\\circ}$?",
+  "reference": "\\frac{2}{3}",
+  "consensus": "(5)/(9)",
+  "top10_votes": 9,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id663",
+  "problem": "Find the number of subsets $S$ of $\\{1,2, \\ldots 63\\}$ the sum of whose elements is 2008.",
+  "reference": "66",
+  "consensus": "6",
+  "top10_votes": 10,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id1726",
+  "problem": "Triangle $A B C$ obeys $A B=2 A C$ and $\\angle B A C=120^{\\circ}$. Points $P$ and $Q$ lie on segment $B C$ such that $$\\begin{aligned} A B^{2}+B C \\cdot C P & =B C^{2} \\\\ 3 A C^{2}+2 B C \\cdot C Q & =B C^{2} \\end{aligned}$$ Find $\\angle P A Q$ in degrees.",
+  "reference": "40^{\\circ}",
+  "consensus": "30",
+  "top10_votes": 10,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id538",
+  "problem": "Square $A B C D$ has side length 1. A dilation is performed about point $A$, creating square $A B^{\\prime} C^{\\prime} D^{\\prime}$. If $B C^{\\prime}=29$, determine the area of triangle $B D C^{\\prime}$.",
+  "reference": "420",
+  "consensus": "(41)/(2)",
+  "top10_votes": 9,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id3571",
+  "problem": "For distinct positive integers $a, b<2012$, define $f(a, b)$ to be the number of integers $k$ with $1\\le k<2012$ such that the remainder when $ak$ divided by $2012$ is greater than that of $bk$ divided by $2012$. Let $S$ be the minimum value of $f(a, b)$, where $a$ and $b$ range over all pairs of distinct positive integers less than $2012$. Determine $S$.",
+  "reference": "502",
+  "consensus": "503",
+  "top10_votes": 7,
+  "top10_acc": 0.2
+ },
+ {
+  "id": "id2877",
+  "problem": "What is the value of \\( \\sqrt{16 \\times \\sqrt{16}} \\)?",
+  "reference": "2^3",
+  "consensus": "8",
+  "top10_votes": 10,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2645",
+  "problem": "A string of digits is defined to be similar to another string of digits if it can be obtained by reversing some contiguous substring of the original string. For example, the strings 101 and 110 are similar, but the strings 3443 and 4334 are not. (Note that a string is always similar to itself.) Consider the string of digits $$S=01234567890123456789012345678901234567890123456789$$ consisting of the digits from 0 to 9 repeated five times. How many distinct strings are similar to $S$ ?",
+  "reference": "1126",
+  "consensus": "1226",
+  "top10_votes": 8,
+  "top10_acc": 0.0
+ },
+ {
+  "id": "id2949",
+  "problem": "If $x$ and $y$ are integers with $2x^{2}+8y=26$, what is a possible value of $x-y$?",
+  "reference": "26",
+  "consensus": "2",
+  "top10_votes": 8,
+  "top10_acc": 0.0
+ }
+]

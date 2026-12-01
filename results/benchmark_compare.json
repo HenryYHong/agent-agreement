@@ -1,0 +1,23 @@
+{
+ "mmlu_pro": {
+  "unanimous": 0.707,
+  "acc": 0.904,
+  "err_when_unanimous": 0.028288543140028287,
+  "auroc": 0.8055978060471977,
+  "has_labels": true
+ },
+ "gpqa": {
+  "unanimous": 0.45739910313901344,
+  "acc": 0.9103139013452914,
+  "err_when_unanimous": 0.0,
+  "auroc": 0.9987684729064039,
+  "has_labels": false
+ },
+ "omni_math": {
+  "unanimous": 0.399,
+  "acc": 0.822,
+  "err_when_unanimous": 0.0,
+  "auroc": 0.995742092457421,
+  "has_labels": false
+ }
+}

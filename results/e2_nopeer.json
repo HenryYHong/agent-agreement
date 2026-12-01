@@ -1,0 +1,90 @@
+{
+ "judges": {
+  "n": 271,
+  "blind": {
+   "accuracy": 0.8892988929889298,
+   "unanimous": 0.6937269372693727,
+   "errors": 30,
+   "silent_errors": 7,
+   "silent_share": 0.23333333333333334
+  },
+  "debate": {
+   "accuracy": 0.8929889298892989,
+   "unanimous": 0.8597785977859779,
+   "errors": 29,
+   "silent_errors": 13,
+   "silent_share": 0.4482758620689655
+  },
+  "nopeer": {
+   "accuracy": 0.8966789667896679,
+   "unanimous": 0.7749077490774908,
+   "errors": 28,
+   "silent_errors": 13,
+   "silent_share": 0.4642857142857143
+  },
+  "nopeer_fixed": 6,
+  "nopeer_broke": 4,
+  "nopeer_binom_p": 0.75390625,
+  "nopeer_split_to_unanimous": 26,
+  "nopeer_split_to_unanimous_wrong": 6,
+  "unanimity_gain_share_reproduced": 0.48888888888888904,
+  "nopeer_post_minus_pre": {
+   "value": 0.22768528916074188,
+   "ci95": [
+    0.08049446638909646,
+    0.3933888575192922
+   ]
+  },
+  "debate_post_minus_nopeer_post": {
+   "value": -0.013053879077745004,
+   "ci95": [
+    -0.2452899385560676,
+    0.22027135854341717
+   ]
+  }
+ },
+ "original": {
+  "n": 295,
+  "blind": {
+   "accuracy": 0.7661016949152543,
+   "unanimous": 0.6745762711864407,
+   "errors": 69,
+   "silent_errors": 28,
+   "silent_share": 0.4057971014492754
+  },
+  "debate": {
+   "accuracy": 0.7932203389830509,
+   "unanimous": 0.8440677966101695,
+   "errors": 61,
+   "silent_errors": 37,
+   "silent_share": 0.6065573770491803
+  },
+  "nopeer": {
+   "accuracy": 0.7762711864406779,
+   "unanimous": 0.7491525423728813,
+   "errors": 66,
+   "silent_errors": 38,
+   "silent_share": 0.5757575757575758
+  },
+  "nopeer_fixed": 8,
+  "nopeer_broke": 5,
+  "nopeer_binom_p": 0.5810546875,
+  "nopeer_split_to_unanimous": 28,
+  "nopeer_split_to_unanimous_wrong": 12,
+  "unanimity_gain_share_reproduced": 0.4399999999999996,
+  "nopeer_post_minus_pre": {
+   "value": 0.16830915324375184,
+   "ci95": [
+    0.056029402830933744,
+    0.28377047184030585
+   ]
+  },
+  "debate_post_minus_nopeer_post": {
+   "value": 0.03192490008038581,
+   "ci95": [
+    -0.0972258316008317,
+    0.16637557093330382
+   ]
+  }
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "top10_models": [
+  "openai_gpt-5-mini-2025-08-07",
+  "openai_o4-mini-2025-04-16",
+  "openai_o3-2025-04-16",
+  "qwen_qwen3-235b-a22b-instruct-2507-fp8",
+  "openai_gpt-oss-120b",
+  "moonshotai_kimi-k2-instruct",
+  "openai_gpt-5-2025-08-07",
+  "anthropic_claude-opus-4-20250514-thinking-10k",
+  "xai_grok-4-0709",
+  "anthropic_claude-sonnet-4-20250514-thinking-10k"
+ ],
+ "parsed_share_all_models": 0.852072463768116,
+ "parsed_share_top10": 0.9037,
+ "top10_mean_model_accuracy": {
+  "original": 0.6648,
+  "credited": 0.6753
+ },
+ "credited_problems": 12,
+ "dropped_problems": 3,
+ "parsed_only": {
+  "original": {
+   "n": 1000,
+   "accuracy": 0.755,
+   "unanimous": 0.278,
+   "errors": 245,
+   "silent_errors": 7,
+   "silent_share": 0.02857142857142857,
+   "error_when_unanimous": 0.025179856115107913,
+   "auroc": 0.811979997296932,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  },
+  "corrected": {
+   "n": 997,
+   "accuracy": 0.769307923771314,
+   "unanimous": 0.2778335005015045,
+   "errors": 230,
+   "silent_errors": 3,
+   "silent_share": 0.013043478260869565,
+   "error_when_unanimous": 0.010830324909747292,
+   "auroc": 0.8392721501048693,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  }
+ },
+ "dissent": {
+  "original": {
+   "n": 1000,
+   "accuracy": 0.755,
+   "unanimous": 0.252,
+   "errors": 245,
+   "silent_errors": 4,
+   "silent_share": 0.0163265306122449,
+   "error_when_unanimous": 0.015873015873015872,
+   "auroc": 0.8378699824300582,
+   "unanimous_with_fewer_than_10_parsed": 0,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  },
+  "corrected": {
+   "n": 997,
+   "accuracy": 0.769307923771314,
+   "unanimous": 0.25175526579739216,
+   "errors": 230,
+   "silent_errors": 0,
+   "silent_share": 0.0,
+   "error_when_unanimous": 0.0,
+   "auroc": 0.8682727736522873,
+   "unanimous_with_fewer_than_10_parsed": 0,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  }
+ },
+ "parsed_only_any_supporter": {
+  "original": {
+   "n": 1000,
+   "accuracy": 0.767,
+   "unanimous": 0.278,
+   "errors": 233,
+   "silent_errors": 7,
+   "silent_share": 0.030042918454935622,
+   "error_when_unanimous": 0.025179856115107913,
+   "auroc": 0.8138754749287956,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  },
+  "corrected": {
+   "n": 997,
+   "accuracy": 0.7813440320962889,
+   "unanimous": 0.2778335005015045,
+   "errors": 218,
+   "silent_errors": 3,
+   "silent_share": 0.013761467889908258,
+   "error_when_unanimous": 0.010830324909747292,
+   "auroc": 0.8430032622392858,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  }
+ },
+ "parsed_only_other_tie_order": {
+  "original": {
+   "n": 1000,
+   "accuracy": 0.759,
+   "unanimous": 0.278,
+   "errors": 241,
+   "silent_errors": 7,
+   "silent_share": 0.029045643153526972,
+   "error_when_unanimous": 0.025179856115107913,
+   "auroc": 0.8065099852940373,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  },
+  "corrected": {
+   "n": 997,
+   "accuracy": 0.7733199598796389,
+   "unanimous": 0.2778335005015045,
+   "errors": 226,
+   "silent_errors": 3,
+   "silent_share": 0.01327433628318584,
+   "error_when_unanimous": 0.010830324909747292,
+   "auroc": 0.8340966220171482,
+   "unanimous_with_fewer_than_10_parsed": 26,
+   "plurality_graded_both_ways": 28,
+   "problems_with_no_parsed_answer": 0
+  }
+ },
+ "mmlu_pro_top10": {
+  "original": {
+   "n": 1000,
+   "accuracy": 0.904,
+   "unanimous": 0.707,
+   "errors": 96,
+   "silent_errors": 20,
+   "silent_share": 0.20833333333333334,
+   "auroc": 0.8055978060471977
+  },
+  "judges": {
+   "n": 976,
+   "accuracy": 0.9508196721311475,
+   "unanimous": 0.7202868852459017,
+   "errors": 48,
+   "silent_errors": 1,
+   "silent_share": 0.020833333333333332,
+   "auroc": 0.9388469827586207
+  },
+  "relabel": {
+   "n": 1000,
+   "accuracy": 0.928,
+   "unanimous": 0.707,
+   "errors": 72,
+   "silent_errors": 5,
+   "silent_share": 0.06944444444444445,
+   "auroc": 0.8847132423371648
+  }
+ }
+}

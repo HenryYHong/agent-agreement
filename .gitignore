@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+data/external/*.parquet
+data/external/redux/
+data/external/nq_open/
+data/external/ambigqa/
+*.log

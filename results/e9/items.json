@@ -1,0 +1,4231 @@
+[
+ {
+  "id": "amb1140",
+  "question": "who's henry's father in once upon a time",
+  "answers": [
+   "Baelfire/Neal Cassidy"
+  ],
+  "amb_answers": [
+   "Baelfire",
+   "Colin O'Donoghue",
+   "Hook",
+   "Killian Jones",
+   "Michae Raymond-James",
+   "Neal Cassidy"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1608",
+  "question": "when do you buy a rosca de reyes",
+  "answers": [
+   "January 6"
+  ],
+  "amb_answers": [
+   "D\u00eda de Reyes",
+   "Epiphany",
+   "January 6",
+   "Kings' Day",
+   "to celebrate Epiphany"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1925",
+  "question": "what is steel in guns germs and steel",
+  "answers": [
+   "durable means of transport"
+  ],
+  "amb_answers": [
+   "durable means of transport"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1643",
+  "question": "the plan to transfer of power to the indian and partition of country was laid down in the",
+  "answers": [
+   "Partition of India"
+  ],
+  "amb_answers": [
+   "3 June Plan",
+   "Mountbatten Plan"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1322",
+  "question": "who sings came in like a wrecking ball",
+  "answers": [
+   "Miley Cyrus"
+  ],
+  "amb_answers": [
+   "Cyrus",
+   "Destiny Hope Cyrus",
+   "Miley Cyrus",
+   "Miley Ray Cyrus"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1654",
+  "question": "who sings when i kissed the teacher in mamma mia",
+  "answers": [
+   "Lily James",
+   "Jessica Keenan Wynn",
+   "Celia Imrie",
+   "Alexa Davies"
+  ],
+  "amb_answers": [
+   "ABBA",
+   "Agnetha F\u00e4ltskog",
+   "Alexa Davies",
+   "Celia Imrie",
+   "F\u00e4ltskog",
+   "Jessica Keenan Wynn",
+   "Lily James",
+   "Lily James, Jessica Keenan Wynn, Alexa Davies and Celia Imrie",
+   "Young Donna and the Dynamos, Vice-Chancellor",
+   "Young Donna, Young Tanya, Young Rosie, and the Vice-Chancellor"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb381",
+  "question": "who does lennie choose in the sky is everywhere",
+  "answers": [
+   "Joe"
+  ],
+  "amb_answers": [
+   "Joe",
+   "Joe Fontaine"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb604",
+  "question": "who sang still crazy after all these years",
+  "answers": [
+   "Paul Simon"
+  ],
+  "amb_answers": [
+   "Karen Carpenter",
+   "Paul Simon",
+   "Ray Charles",
+   "Willie Nelson"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb152",
+  "question": "when did india conduct the nuclear test at pokhran",
+  "answers": [
+   "May 1998",
+   "May 1974"
+  ],
+  "amb_answers": [
+   "11 and 13 May 1998",
+   "11 may 1998",
+   "13 may 1998",
+   "18 May 1974"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb117",
+  "question": "what two types of crust make up the surface of the earth",
+  "answers": [
+   "continental",
+   "oceanic"
+  ],
+  "amb_answers": [
+   "continental",
+   "continental crust, oceanic crust.",
+   "oceanic"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb407",
+  "question": "when did the first episode of the 100 air",
+  "answers": [
+   "March 19, 2014"
+  ],
+  "amb_answers": [
+   "March 19, 2014"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb392",
+  "question": "most points by nhl player in one game",
+  "answers": [
+   "Darryl Sittler"
+  ],
+  "amb_answers": [
+   "\"Sid the Kid\"",
+   "10",
+   "7",
+   "8",
+   "Crosby",
+   "Darryl Glen Sittler",
+   "Darryl Sittler",
+   "Joe Malone",
+   "Malone",
+   "Maurice Joseph \"Phantom Joe\" Malone",
+   "Sidney Crosby",
+   "Sidney Patrick Crosby",
+   "Sittler"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1097",
+  "question": "who voices rocket raccoon in guardians of the galaxy",
+  "answers": [
+   "Bradley Cooper"
+  ],
+  "amb_answers": [
+   "Bradley Cooper",
+   "Nolan North",
+   "Trevor Devall"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb219",
+  "question": "what is the position of india in commonwealth games",
+  "answers": [
+   "3rd"
+  ],
+  "amb_answers": [
+   "2",
+   "2nd",
+   "4",
+   "4th",
+   "5"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1269",
+  "question": "who is the voice of raccoon in guardians of the galaxy",
+  "answers": [
+   "Bradley Cooper"
+  ],
+  "amb_answers": [
+   "Billy West",
+   "Bradley Cooper",
+   "Cooper",
+   "Trevor Devall",
+   "West"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1867",
+  "question": "when was the reserve bank of australia established",
+  "answers": [
+   "14 January 1960"
+  ],
+  "amb_answers": [
+   "14 January 1960"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1529",
+  "question": "who produced sign of the times by harry styles",
+  "answers": [
+   "Tyler Johnson",
+   "Jeff Bhasker",
+   "Alex Salibian"
+  ],
+  "amb_answers": [
+   "Alex Salibian",
+   "Bhasker, Salibian, and Johnson",
+   "Jeff Bhasker",
+   "Tyler Johnson"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1306",
+  "question": "who does the jack represent in a deck of cards",
+  "answers": [
+   "a male servant of royalty"
+  ],
+  "amb_answers": [
+   "Hector",
+   "Holger Danske",
+   "Judah Maccabee.",
+   "Judas Maccabeus",
+   "La Hire",
+   "Lancelot",
+   "Lancelot du Lac",
+   "Lancelot or Judas Maccabeus",
+   "Launcelot",
+   "Ogier de Danemarche",
+   "Ogier le Danois",
+   "Ogier the Dane",
+   "a man in the traditional or historic aristocratic or courtier dress",
+   "no one in particular",
+   "\u00c9tienne de Vignolles"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1122",
+  "question": "who sings with meatloaf in anything for love",
+  "answers": [
+   "Lorraine Crosby"
+  ],
+  "amb_answers": [
+   "Dana Patrick",
+   "Lorraine Crosby",
+   "Mrs. Loud",
+   "Patti Russo"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb114",
+  "question": "who dies in how to train your dragon 2",
+  "answers": [
+   "Stoick"
+  ],
+  "amb_answers": [
+   "Gerard Butler",
+   "Stoick",
+   "Stoick the Vast"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb797",
+  "question": "who does the voice of darth vader in star wars",
+  "answers": [
+   "James Earl Jones"
+  ],
+  "amb_answers": [
+   "Ben Burtt",
+   "Brock Peters",
+   "James Earl Jones"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1920",
+  "question": "who wrote the song don't give up on me",
+  "answers": [
+   "Solomon Burke"
+  ],
+  "amb_answers": [
+   "Andy Grammer",
+   "Dan Penn and Carson Whitsett with Hoy Lindsey",
+   "Dan Penn, Carson Whitsett, Hoy Lindsey",
+   "Grammer, Bram Inscore, Torrey, and Sam Farrar"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1594",
+  "question": "song at the end of who dat boy",
+  "answers": [
+   "911 / Mr. Lonely"
+  ],
+  "amb_answers": [
+   "911/ Mr. Lonely",
+   "911/Mr. Lonely",
+   "Tyler, the Creator"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb869",
+  "question": "who wrote the song manic monday for the bangles",
+  "answers": [
+   "Prince"
+  ],
+  "amb_answers": [
+   "Prince",
+   "Prince Rogers Nelson",
+   "Prince using the pseudonym \"Christopher\""
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb595",
+  "question": "who played drums on peg by steely dan",
+  "answers": [
+   "Rick Marotta"
+  ],
+  "amb_answers": [
+   "Richard Thomas Marotta",
+   "Rick Marotta"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb680",
+  "question": "when does bendy and the ink machine come out on nintendo switch",
+  "answers": [
+   "sometime in October 2018"
+  ],
+  "amb_answers": [
+   "November 20, 2018"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1142",
+  "question": "who is the author of delta of venus",
+  "answers": [
+   "Ana\u00efs Nin"
+  ],
+  "amb_answers": [
+   "Ana\u00efs Nin",
+   "Audie England",
+   "Elena Martin",
+   "Elisa M. Rothstein",
+   "Patricia Louisianna Knop"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1170",
+  "question": "who sang when a man loves a woman first",
+  "answers": [
+   "Percy Sledge"
+  ],
+  "amb_answers": [
+   "Percy Sledge",
+   "Percy Tyrone Sledge",
+   "Sledge"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb732",
+  "question": "in the dream of the rood what is the rood eventually drenched in",
+  "answers": [
+   "blood"
+  ],
+  "amb_answers": [
+   "blood",
+   "gems",
+   "gold and silver"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb216",
+  "question": "how many 40 point games does michael jordan have in the playoffs",
+  "answers": [
+   "38"
+  ],
+  "amb_answers": [
+   "38"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1058",
+  "question": "who moved my cheese what does the maze represent",
+  "answers": [
+   "one's environment"
+  ],
+  "amb_answers": [
+   "one's environment"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1161",
+  "question": "who sang youll never walk alone in carousel",
+  "answers": [
+   "Nettie Fowler"
+  ],
+  "amb_answers": [
+   "Christine Johnson",
+   "Claramae Turner",
+   "Jan Clayton",
+   "Julie Jordan",
+   "Julie and those attending the graduation",
+   "Nettie Fowler",
+   "Shirley Jones"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb896",
+  "question": "when was france occupied by germany in ww2",
+  "answers": [
+   "1940\u20131944"
+  ],
+  "amb_answers": [
+   "1940",
+   "1940\u20131944",
+   "1944",
+   "22 June 1940",
+   "25 June 1940",
+   "December 1944",
+   "May 1940",
+   "after midnight on 25 June",
+   "summer 1944"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb844",
+  "question": "who plays tate on days of our lives",
+  "answers": [
+   "Colin and Kyle Schroeder"
+  ],
+  "amb_answers": [
+   "Colin and Kyle Schroeder",
+   "Jacob Walker",
+   "Jacob and Wyatt Walker",
+   "Matthew Goss",
+   "Matthew and Nathan Goss",
+   "Nathan Goss",
+   "Peter Machala",
+   "Peter and Thomas",
+   "Thomas Machala",
+   "Wyatt Walker"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb540",
+  "question": "what episode of dark angel is jensen ackles in",
+  "answers": [
+   "Pollo Loco"
+  ],
+  "amb_answers": [
+   "\"Pollo Loco\"",
+   "18",
+   "Pollo Loco"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb281",
+  "question": "what type of memory does reid have on criminal minds",
+  "answers": [
+   "eidetic memory"
+  ],
+  "amb_answers": [
+   "eidetic",
+   "eidetic memory"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1333",
+  "question": "what is the metaphor for self used in the katha upanishad",
+  "answers": [
+   "honey"
+  ],
+  "amb_answers": [
+   "Ratha Kalpana",
+   "chariot",
+   "parable of chariot"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb671",
+  "question": "who play the beast in the beauty and the beast",
+  "answers": [
+   "Dan Stevens"
+  ],
+  "amb_answers": [
+   "Dan Stevens",
+   "George C. Scott",
+   "Jean Marais",
+   "John Savage",
+   "Klaus Kinski",
+   "Robby Benson",
+   "Terrence Mann",
+   "Victor Parascos",
+   "Vincent Cassel"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1877",
+  "question": "who plays emma in blue lagoon the awakening",
+  "answers": [
+   "Indiana Evans"
+  ],
+  "amb_answers": [
+   "Indiana Evans"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb307",
+  "question": "who does the voice of angela on family guy",
+  "answers": [
+   "Carrie Fisher"
+  ],
+  "amb_answers": [
+   "Carrie Fisher"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb897",
+  "question": "who was british pm and viceroy during quit india movement",
+  "answers": [
+   "Winston Churchill"
+  ],
+  "amb_answers": [
+   "Linlithgow",
+   "Lord Linlithgow",
+   "Sir Winston Leonard Spencer-Churchill",
+   "Victor Alexander John Hope",
+   "Victor Alexander John Hope, 2nd Marquess of Linlithgow",
+   "Victor Hope, 2nd Marquess of Linlithgow",
+   "Winston Churchill"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb126",
+  "question": "who is considered the home team for super bowl 52",
+  "answers": [
+   "The Patriots"
+  ],
+  "amb_answers": [
+   "New England Patriots",
+   "Patriots",
+   "The Patriots"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb105",
+  "question": "when did the federal student loan program start",
+  "answers": [
+   "1960s"
+  ],
+  "amb_answers": [
+   "1958",
+   "1992",
+   "November 8, 1965"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb875",
+  "question": "when did mccrory's go out of business",
+  "answers": [
+   "February 2002"
+  ],
+  "amb_answers": [
+   "1992",
+   "February 2002",
+   "January, 1933"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb463",
+  "question": "who is the 28th president of the united states",
+  "answers": [
+   "Woodrow Wilson"
+  ],
+  "amb_answers": [
+   "Thomas Woodrow Wilson",
+   "Wilson",
+   "Woodrow Wilson"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1137",
+  "question": "who wrote the song land of make believe",
+  "answers": [
+   "Pete Sinfield",
+   "Andy Hill"
+  ],
+  "amb_answers": [
+   "Andy Hill & Pete Sinfield",
+   "Burt Bacharach & Hal David",
+   "Harry Vanda and George Young"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb520",
+  "question": "how many teams can play in champions league",
+  "answers": [
+   "32 teams"
+  ],
+  "amb_answers": [
+   "32",
+   "79"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1735",
+  "question": "who played in the 2017 nfc championship game",
+  "answers": [
+   "Philadelphia Eagles",
+   "Minnesota Vikings"
+  ],
+  "amb_answers": [
+   "Minnesota Vikings",
+   "Philadelphia Eagles",
+   "Philadelphia Eagles and Minnesota Vikings",
+   "Philadelphia Eagles, Minensota Vikins"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1216",
+  "question": "what came out first arkham city or arkham asylum",
+  "answers": [
+   "Arkham Asylum"
+  ],
+  "amb_answers": [
+   "Arkham Asylum"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb991",
+  "question": "who played ashley banks on fresh prince of bel-air",
+  "answers": [
+   "Tatyana Marisol Ali"
+  ],
+  "amb_answers": [
+   "Tatyana M. Ali",
+   "Tatyana Marisol Ali"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1555",
+  "question": "when was the last nuclear power plant built in the us",
+  "answers": [
+   "October 19, 2016"
+  ],
+  "amb_answers": [
+   "July 20, 1973",
+   "May 27, 1996",
+   "October 19, 2016",
+   "September 1, 1973"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb477",
+  "question": "when did the maverick at cedar point open",
+  "answers": [
+   "May 26, 2007"
+  ],
+  "amb_answers": [
+   "May 26, 2007"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1672",
+  "question": "who sings the song i'm just a love machine",
+  "answers": [
+   "The Miracles"
+  ],
+  "amb_answers": [
+   "Billy Griffin",
+   "Bobby Rogers, Ronnie White and Pete Moore",
+   "Girls Aloud",
+   "Ronnie White",
+   "The Miracles"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb108",
+  "question": "what city in texas has the highest elevation",
+  "answers": [
+   "Fort Davis"
+  ],
+  "amb_answers": [
+   "Fort Davis",
+   "Fort Davis, Texas",
+   "Marfa",
+   "Marfa, Texas"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb115",
+  "question": "who sang i don't want to live without your love",
+  "answers": [
+   "Chicago"
+  ],
+  "amb_answers": [
+   "Bill Champlin",
+   "Chicago"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1145",
+  "question": "when did starcraft 2 become free to play",
+  "answers": [
+   "During BlizzCon 2017"
+  ],
+  "amb_answers": [
+   "August 3, 2011"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1335",
+  "question": "who sang the original it's all coming back to me now",
+  "answers": [
+   "Pandora's Box"
+  ],
+  "amb_answers": [
+   "Pandora's Box"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb297",
+  "question": "what year was germany split into east and west",
+  "answers": [
+   "1949"
+  ],
+  "amb_answers": [
+   "1945"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb665",
+  "question": "who was crucified on an x shaped cross",
+  "answers": [
+   "Andrew"
+  ],
+  "amb_answers": [
+   "Andrew the Apostle",
+   "Aulaire",
+   "Aulazia",
+   "Eul\u00e0ria",
+   "Olalla",
+   "Saint Andrew",
+   "Saint Eulalia"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb249",
+  "question": "who owns the trump tower in new york",
+  "answers": [
+   "Donald Trump",
+   "The Trump Organization"
+  ],
+  "amb_answers": [
+   "Donald John Trump",
+   "Donald Trump",
+   "The Trump Organization"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1853",
+  "question": "when was the last episode of i love lucy",
+  "answers": [
+   "May 6, 1957"
+  ],
+  "amb_answers": [
+   "April 1, 1960",
+   "May 6 , 1957",
+   "May 6, 1957"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1938",
+  "question": "who developed a useful staining method to identify bacteria",
+  "answers": [
+   "Hans Christian Gram"
+  ],
+  "amb_answers": [
+   "Danish bacteriologist",
+   "Hans Christian Gram",
+   "Hans Christian Joachim Gram",
+   "Paul Ehrlich"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb916",
+  "question": "who played kris kringle in miracle on 34th street",
+  "answers": [
+   "Edmund Gwenn"
+  ],
+  "amb_answers": [
+   "Charles Sebastian Thomas Cabot",
+   "Ed Wynn",
+   "Edmund Gwenn",
+   "Edmund John Kellaway",
+   "Richard Attenborough",
+   "Richard Samuel Attenborough",
+   "Sebastian Cabot",
+   "Thomas John Mitchell",
+   "Thomas Mitchell"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1843",
+  "question": "when did unemployment benefit start in the uk",
+  "answers": [
+   "1911"
+  ],
+  "amb_answers": [
+   "16 December 1911",
+   "1601",
+   "1911"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb137",
+  "question": "who were the original members of the monkees",
+  "answers": [
+   "Micky Dolenz",
+   "Peter Tork",
+   "Michael Nesmith"
+  ],
+  "amb_answers": [
+   "Micky Dolenz, Michael Nesmith, Peter Tork, Davy Jone",
+   "Peter Tork, Micky Dolenz, Michael Nesmith, Davy Jones"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb2001",
+  "question": "who played ben parish in the 5th wave",
+  "answers": [
+   "Nick Robinson"
+  ],
+  "amb_answers": [
+   "Nick Robinson"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb76",
+  "question": "where did the idea of representative government first develop",
+  "answers": [
+   "ancient Athens"
+  ],
+  "amb_answers": [
+   "Roman Republic",
+   "\u00deingvellir in Iceland"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb368",
+  "question": "who wrote i smoke two joints in the morning",
+  "answers": [
+   "Chris Kay",
+   "Michael Kay"
+  ],
+  "amb_answers": [
+   "Chris Kay and Michael Kay"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1274",
+  "question": "who plays the punisher on the netflix show",
+  "answers": [
+   "Jon Bernthal"
+  ],
+  "amb_answers": [
+   "Jon Bernthal",
+   "Jonathan Edward Bernthal"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb967",
+  "question": "who wrote the music for bridge on the river kwai",
+  "answers": [
+   "Malcolm Arnold"
+  ],
+  "amb_answers": [
+   "Alford",
+   "Arnold",
+   "Frederick Joseph Ricketts",
+   "Kenneth J. Alford",
+   "Malcolm Arnold",
+   "Ricketts",
+   "Sir Malcolm Henry Arnold"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1151",
+  "question": "when did the last season of jersey shore air",
+  "answers": [
+   "December 20, 2012"
+  ],
+  "amb_answers": [
+   "August 4, 2011",
+   "December 20, 2012",
+   "January 5, 2012",
+   "March 15, 2012",
+   "October 20, 2011",
+   "October 4, 2012"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb638",
+  "question": "who introduced western art techniques to the chinese",
+  "answers": [
+   "Matteo Ricci"
+  ],
+  "amb_answers": [
+   "Society of Jesus members",
+   "The Jesuits"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1362",
+  "question": "where was baz luhrmann's romeo and juliet filmed",
+  "answers": [
+   "Miami",
+   "Mexico City",
+   "Boca del Rio, Veracruz"
+  ],
+  "amb_answers": [
+   "Boca del Rio, Veracruz",
+   "Chapultepec Castle",
+   "Immaculate Heart of Mary in the Del Valle neighborhood",
+   "Mexico City",
+   "Mexico City and Boca del Rio, Veracruz",
+   "Miami",
+   "Stage One of Churubusco Studios"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1688",
+  "question": "who was the only president buried in washington dc",
+  "answers": [
+   "Woodrow Wilson"
+  ],
+  "amb_answers": [
+   "Thomas Woodrow Wilson",
+   "Woodrow Wilson"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1374",
+  "question": "who has scored the most goals for brazil",
+  "answers": [
+   "Pel\u00e9"
+  ],
+  "amb_answers": [
+   "Edson Arantes do Nascimento",
+   "Pel\u00e9"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb992",
+  "question": "girl from the shut up and dance video",
+  "answers": [
+   "Lauren Taft"
+  ],
+  "amb_answers": [
+   "Lauren Taft",
+   "Maya Gerber",
+   "Victoria Duffield"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb641",
+  "question": "who plays dr damprey on jane the virgin",
+  "answers": [
+   "Megan Park"
+  ],
+  "amb_answers": [
+   "Megan Park"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1504",
+  "question": "nominated in the best foreign film category at the oscars mother india lost to",
+  "answers": [
+   "Nights of Cabiria"
+  ],
+  "amb_answers": [
+   "Federico Fellini",
+   "Nights of Cabiria"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb895",
+  "question": "who was the programmer of ms-dos operating system",
+  "answers": [
+   "Tim Paterson"
+  ],
+  "amb_answers": [
+   "Microsoft",
+   "Tim Paterson"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb993",
+  "question": "who played larry in the spy next door",
+  "answers": [
+   "Lucas Till"
+  ],
+  "amb_answers": [
+   "Lucas Daniel Till",
+   "Lucas Till"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb277",
+  "question": "when did the haves and have nots start",
+  "answers": [
+   "May\u00a028,\u00a02013"
+  ],
+  "amb_answers": [
+   "2011",
+   "August 29, 2017",
+   "May 28, 2013",
+   "September 12, 2017",
+   "September 5, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb833",
+  "question": "vicar who used to be in the communards",
+  "answers": [
+   "Reverend Richard Coles"
+  ],
+  "amb_answers": [
+   "Coles",
+   "Richard Coles",
+   "Richard Keith Robert Coles"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb485",
+  "question": "who wrote if you've got the money",
+  "answers": [
+   "Jim Beck",
+   "Lefty Frizzell"
+  ],
+  "amb_answers": [
+   "James Albert Beck",
+   "Jamie Alexander Treays",
+   "Jamie T",
+   "Jim Beck",
+   "Lefty Frizzell",
+   "William Orville \"Lefty\" Frizzell"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb150",
+  "question": "how many islands are included in the federated states of micronesia",
+  "answers": [
+   "607 islands and islets"
+  ],
+  "amb_answers": [
+   "607",
+   "around 607"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb983",
+  "question": "who plays jimmy's mother in boardwalk empire",
+  "answers": [
+   "Gretchen Mol"
+  ],
+  "amb_answers": [
+   "Gretchen Mol",
+   "Mol"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1318",
+  "question": "who set the fire in one tree hill",
+  "answers": [
+   "Deb"
+  ],
+  "amb_answers": [
+   "Barbara Alyn Woods",
+   "Deb",
+   "Deb Scott",
+   "Deb lee",
+   "Keith"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb978",
+  "question": "who got eliminated in india's next superstar on 1st april 2018",
+  "answers": [
+   "Ansh Bagri"
+  ],
+  "amb_answers": [
+   "Ansh Bagri",
+   "Lekha Prajapati"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1998",
+  "question": "where did the free settlers settle in australia",
+  "answers": [
+   "Liberty Plains"
+  ],
+  "amb_answers": [
+   "Liberty Plains",
+   "Sydney Cove",
+   "the suburbs of Strathfield and Homebush"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb455",
+  "question": "who came up with positive and negative charges",
+  "answers": [
+   "Michael Faraday"
+  ],
+  "amb_answers": [
+   "Michael Faraday",
+   "William Watson|Benjamin Franklin"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1719",
+  "question": "when was the last pow released from vietnam",
+  "answers": [
+   "1973"
+  ],
+  "amb_answers": [
+   "1973",
+   "April 1973",
+   "June 4, 1975",
+   "March 22, 1979"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb654",
+  "question": "who wrote a romance called le morte d'arthur about the death of king arthur",
+  "answers": [
+   "Sir Thomas Malory"
+  ],
+  "amb_answers": [
+   "\"Knyght presoner Thomas Malleorre\"",
+   "\"Sir Thomas Maleore\"",
+   "Knyght presoner Thomas Malleorre",
+   "Sir Thomas Maleore",
+   "Sir Thomas Malory",
+   "Thomas Maleore",
+   "Thomas Malleorre",
+   "Thomas Malory"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1991",
+  "question": "where can i use my golden age passport",
+  "answers": [
+   "United States national parks"
+  ],
+  "amb_answers": [
+   "Federal recreation entrance or standard amenity fee sites",
+   "United States National Parks",
+   "United States national parks"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb867",
+  "question": "where do tornadoes most commonly occur in the us",
+  "answers": [
+   "east of the Rocky Mountains"
+  ],
+  "amb_answers": [
+   "Central United States, between the Rocky Mountains and Appalachian Mountains",
+   "Great Plains tornado belt",
+   "Minnesota, Wisconsin, Illinois, Indiana, and Ohio are sometimes included",
+   "Texas",
+   "Tornado Alley",
+   "areas of Texas, Oklahoma, Kansas, South Dakota, Illinois, Iowa, Missouri, Nebraska, Colorado, North Dakota, and Minnesota",
+   "northern Texas, through Oklahoma, Kansas, Colorado, Nebraska, Missouri, Iowa, South Dakota, and North Dakota"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1457",
+  "question": "where did the name kellogg's come from",
+  "answers": [
+   "Will Keith Kellogg"
+  ],
+  "amb_answers": [
+   "Founder's last name",
+   "W. K. Kellogg",
+   "W.K. Kellogg",
+   "Will Keith Kellogg"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb250",
+  "question": "where did they film the movie in the heat of the night",
+  "answers": [
+   "Sparta, Illinois"
+  ],
+  "amb_answers": [
+   "Chest",
+   "Chester, Illinois",
+   "Dyersburg",
+   "Dyersburg and Union City, Tennessee",
+   "Freeburg",
+   "Freeburg, Illinoi",
+   "Sparta, Illinois",
+   "Union City"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1369",
+  "question": "when did the rams win the super bowl",
+  "answers": [
+   "1999 season"
+  ],
+  "amb_answers": [
+   "1999",
+   "January 30, 2000",
+   "Super Bowl XXXIV",
+   "Superbowl 34"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1873",
+  "question": "what county is jersey city nj located in",
+  "answers": [
+   "U.S. state"
+  ],
+  "amb_answers": [
+   "Hudson County"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1928",
+  "question": "what is the lowest # on the fm dial",
+  "answers": [
+   "87.5"
+  ],
+  "amb_answers": [
+   "65.8",
+   "76",
+   "87.5",
+   "87.5 MHZ",
+   "87.9",
+   "88"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1366",
+  "question": "who wrote the first five books of moses",
+  "answers": [
+   "many authors over many centuries"
+  ],
+  "amb_answers": [
+   "Ezra",
+   "JEDP",
+   "Moses",
+   "unnamed author"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb443",
+  "question": "when did the british first use gas in ww1",
+  "answers": [
+   "25 September 1915"
+  ],
+  "amb_answers": [
+   "25 September 1915"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb838",
+  "question": "where is the moon located during a solar eclipse",
+  "answers": [
+   "between the Sun and Earth"
+  ],
+  "amb_answers": [
+   "between Earth and the sun",
+   "new moon phase"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb743",
+  "question": "who is the caddy in the greatest game ever played",
+  "answers": [
+   "Edward Edgar Lowery"
+  ],
+  "amb_answers": [
+   "Eddie Lowery",
+   "Flitter",
+   "Francis Ouimet",
+   "Josh Flitter",
+   "LaBeouf",
+   "Lowery",
+   "Ouimet",
+   "Shia LaBeouf"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1957",
+  "question": "who was the first european to discover the mississippi river",
+  "answers": [
+   "Alonzo Alvarez de Pineda"
+  ],
+  "amb_answers": [
+   "Alonzo Alvarez de Pineda",
+   "Hernando de Soto"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb169",
+  "question": "when did the metropolitan police force become a service",
+  "answers": [
+   "29 September 1829"
+  ],
+  "amb_answers": [
+   "1989"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb119",
+  "question": "who are the top 5 leading scorers in nba history",
+  "answers": [
+   "Kobe Bryant",
+   "Michael Jordan",
+   "Wilt Chamberlain",
+   "Kareem Abdul-Jabbar",
+   "Karl Malone"
+  ],
+  "amb_answers": [
+   "Kareem Abdul-Jabbar",
+   "Karl Malone",
+   "Kobe Bryant",
+   "LeBron James",
+   "Michael Jordan",
+   "Wilt Chamberlain"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1726",
+  "question": "who was the statue of liberty designed after",
+  "answers": [
+   "Libertas, a Roman goddess"
+  ],
+  "amb_answers": [
+   "Libertas",
+   "The Roman goddess Libertas"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb876",
+  "question": "who was the chief minister of up during babri masjid demolition",
+  "answers": [
+   "Kalyan Singh"
+  ],
+  "amb_answers": [
+   "Kalyan Singh"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb628",
+  "question": "when did louisiana become a part of the united states",
+  "answers": [
+   "20 December 1803"
+  ],
+  "amb_answers": [
+   "April 30, 1812",
+   "July 4 1803",
+   "July 4, 1803"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb977",
+  "question": "who wrote the book of the new testament",
+  "answers": [
+   "various writers"
+  ],
+  "amb_answers": [
+   "James, a servant of God",
+   "Jewish Christians",
+   "Jewish disciples of Christ",
+   "Luke",
+   "Matthew, Mark, Luke, John",
+   "Paul of Tarsus",
+   "Peter, an apostle of Jesus Christ"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1011",
+  "question": "how many base pairs in diploid human genome",
+  "answers": [
+   "6,469.66"
+  ],
+  "amb_answers": [
+   "about 6 billion"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb47",
+  "question": "who wrote the music for once more with feeling",
+  "answers": [
+   "Joss Whedon"
+  ],
+  "amb_answers": [
+   " Samuel Lloyd Duckworth",
+   "Franz Liszt, Ludwig van Beethoven, and Richard Wagner",
+   "Get Cape. Wear Cape. Fly",
+   "Joseph Hill Whedon",
+   "Joss Whedon",
+   "Kris Kristofferson and Shel Silverstein",
+   "Nick Cave and the Bad Seeds",
+   "Paul Hsu",
+   "Sam Duckworth",
+   "Samuel Lloyd \"Sam\" Duckworth",
+   "Shirley Nelson"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1144",
+  "question": "who plays as beast in beauty and the beast",
+  "answers": [
+   "Dan Stevens"
+  ],
+  "amb_answers": [
+   "Dan Stevens",
+   "Jay Ryan",
+   "Jean Marais",
+   "Robby Benson",
+   "Ron Perlman",
+   "Terrence Mann",
+   "Vincent Cassel"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1750",
+  "question": "who ensures that the states abide by constitutional and federal law",
+  "answers": [
+   "Supreme Court"
+  ],
+  "amb_answers": [
+   "Supreme Court",
+   "The United States Supreme Court",
+   "The supreme court",
+   "the supreme law"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb155",
+  "question": "who is the captain of colombia football team",
+  "answers": [
+   "Radamel Falcao"
+  ],
+  "amb_answers": [
+   "James",
+   "James David Rodr\u00edguez Rubio",
+   "James Rodr\u00edguez",
+   "Mario Alberto Yepes D\u00edaz",
+   "Mario Yepes",
+   "Radamel Falcao",
+   "Radamel Falcao Garc\u00eda Z\u00e1rate"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb429",
+  "question": "where does 10 things i hate about you take place",
+  "answers": [
+   "in the Seattle area"
+  ],
+  "amb_answers": [
+   "Padua High School",
+   "Seattle area",
+   "Stadium High School",
+   "Tacoma, Washington"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1882",
+  "question": "what is the triangular shaped area at each end of the greek temple called",
+  "answers": [
+   "tympanon"
+  ],
+  "amb_answers": [
+   "Pediment",
+   "Tympanum",
+   "tympanon"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1914",
+  "question": "when did the knicks win their last championship",
+  "answers": [
+   "1973"
+  ],
+  "amb_answers": [
+   "1972-73",
+   "May 10, 1973"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb333",
+  "question": "when was on the revolutions of the heavenly spheres published",
+  "answers": [
+   "1543"
+  ],
+  "amb_answers": [
+   "1543",
+   "1566",
+   "1617",
+   "1854",
+   "1873"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb949",
+  "question": "who played in the super bowl in 2013",
+  "answers": [
+   "San Francisco 49ers",
+   "Baltimore Ravens"
+  ],
+  "amb_answers": [
+   "Baltimore Ravens",
+   "Beyonc\u00e9",
+   "Beyonc\u00e9 Giselle Knowles-Carter",
+   "San Francisco 49ers"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1104",
+  "question": "who is buried in santa croce in florence",
+  "answers": [
+   "Machiavelli",
+   "Galileo",
+   "composer Rossini",
+   "Michelangelo",
+   "poet Foscolo",
+   "philosopher Gentile"
+  ],
+  "amb_answers": [
+   "Foscolo",
+   "Galileo",
+   "Gentile",
+   "Machiavelli",
+   "Michelangelo",
+   "Rossini"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb832",
+  "question": "who led the great sioux uprising in 1862",
+  "answers": [
+   "Little Crow",
+   "Big Eagle",
+   "Shakopee",
+   "Wabasha"
+  ],
+  "amb_answers": [
+   "Big Eagle",
+   "Captain Hiram P. Grant",
+   "Captain John S. Marsh",
+   "Eatoka",
+   "General John Pope",
+   "Grant",
+   "Little Crow",
+   "Little Crow V",
+   "Shakopee",
+   "Shakopee III",
+   "Shakpedan",
+   "Wabasha",
+   "Zhaagobens"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb412",
+  "question": "who does sansa marry on game of thrones",
+  "answers": [
+   "Tyrion Lannister"
+  ],
+  "amb_answers": [
+   "Iwan Rheon",
+   "Peter Dinklage",
+   "Peter Hayden Dinklage",
+   "Ramsay Bolton",
+   "Tyrion Lannister"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1767",
+  "question": "who got rid of the romans in britain",
+  "answers": [
+   "Magnus Maximus"
+  ],
+  "amb_answers": [
+   "Magnus Maximus",
+   "Romano-Britains"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb685",
+  "question": "who plays the skin changer in the hobbit",
+  "answers": [
+   "Mikael Persbrandt"
+  ],
+  "amb_answers": [
+   "Michael Gough",
+   "Mikael Persbrandt"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1917",
+  "question": "who played michael jordan daughter in space jam",
+  "answers": [
+   "Penny Bae Bridges"
+  ],
+  "amb_answers": [
+   "Penny Bae Bridges"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1570",
+  "question": "who is the president of miami dade college",
+  "answers": [
+   "Eduardo Jos\u00e9 Padr\u00f3n"
+  ],
+  "amb_answers": [
+   "Eduardo J. Padr\u00f3n",
+   "Eduardo Jos\u00e9 Padr\u00f3n",
+   "Montoya",
+   "Peter Masiko",
+   "Robert H. McCabe",
+   "Robert McCabe",
+   "Rolando Montoya"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1582",
+  "question": "who plays the female doctor in doctor strange",
+  "answers": [
+   "Rachel McAdams"
+  ],
+  "amb_answers": [
+   "McAdams",
+   "Rachel McAdams"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb383",
+  "question": "who won the first ever women's royal rumble",
+  "answers": [
+   "Jim Duggan"
+  ],
+  "amb_answers": [
+   "Itsuki Yamazaki",
+   "Noriyo Tateno",
+   "Noriyo Tateno & Itsuki Yamazaki",
+   "The Jumping Bomb Angels",
+   "The challengers"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb779",
+  "question": "who determines the size of the supreme court",
+  "answers": [
+   "Congress"
+  ],
+  "amb_answers": [
+   "Congress",
+   "Knesset",
+   "section 23(6) of the Constitutional Reform Act"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1768",
+  "question": "1. what city was built as the new capital for the abbasids",
+  "answers": [
+   "Baghdad",
+   "Raqqa",
+   "Samarra"
+  ],
+  "amb_answers": [
+   "Abbasid Samarra",
+   "Baghdad",
+   "Mad\u012bnat as-Sal\u0101m",
+   "Round City of Baghdad",
+   "Samarra",
+   "Surra Man Ra'\u0101",
+   "The City of Peace",
+   "\u0633\u0627\u0645\u0631\u0627",
+   "\u0633\u0627\u0645\u0631\u0627\u0621",
+   "\u0633\u0627\u0645\u064e\u0631\u0651\u0627\u0621",
+   "\u0633\u0631 \u0645\u0646 \u0631\u0623\u0649",
+   "\u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0633\u0644\u0627\u0645"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb607",
+  "question": "when did the ingalls move to walnut grove",
+  "answers": [
+   "dispute with the railroads"
+  ],
+  "amb_answers": [
+   "1874",
+   "1877",
+   "1937",
+   "On the Banks of Plum Creek"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb409",
+  "question": "who won the us open golf in 2017",
+  "answers": [
+   "Brooks Koepka"
+  ],
+  "amb_answers": [
+   "Brooks Koepka",
+   "Park Sung-hyun",
+   "South Korea",
+   "United States"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb355",
+  "question": "who played the title character he-man in the 1987 live action movie masters of the universe",
+  "answers": [
+   "Dolph Lundgren"
+  ],
+  "amb_answers": [
+   "Dolph Lundgren",
+   "Hans Lundgren"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1587",
+  "question": "what is the old name of axis bank",
+  "answers": [
+   "UTI Bank"
+  ],
+  "amb_answers": [
+   "UTI Bank"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1733",
+  "question": "who played adam on little house on the prairie",
+  "answers": [
+   "Linwood Boomer"
+  ],
+  "amb_answers": [
+   "Linwood Boomer"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb410",
+  "question": "who plays mrs rogers in and then there were none",
+  "answers": [
+   "Anna Maxwell Martin"
+  ],
+  "amb_answers": [
+   "Anna Maxwell Martin",
+   "Georgia Harvey",
+   "Hilda Bruce Potter",
+   "Hilda Bruce-Potter",
+   "Irina Tereshchenko",
+   "Queenie Leonard"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb100",
+  "question": "what geographical feature of the ocean floor is between the shoreline and the continental slope",
+  "answers": [
+   "continental rise"
+  ],
+  "amb_answers": [
+   "Continental Shelf",
+   "continental shelf"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1115",
+  "question": "what is it called when you dont like to hear someone chew",
+  "answers": [
+   "misophonia"
+  ],
+  "amb_answers": [
+   "Misophonia",
+   "Select sound sensitivity syndrome",
+   "Selective Sound Sensitivity syndrome",
+   "sound-rage"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb498",
+  "question": "who is won the most super bowl games",
+  "answers": [
+   "The Pittsburgh Steelers"
+  ],
+  "amb_answers": [
+   "Bill Belichick",
+   "New England Patriots and Pittsburgh Steelers",
+   "Tom Brady"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb608",
+  "question": "who is the current agriculture minister of india",
+  "answers": [
+   "Radha Mohan Singh"
+  ],
+  "amb_answers": [
+   "Narendra Singh Tomar",
+   "Radha Mohan Singh",
+   "Sharad Pawar",
+   "Singh"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb576",
+  "question": "when did toyota start selling cars in the us",
+  "answers": [
+   "early 1980s"
+  ],
+  "amb_answers": [
+   "1957"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb778",
+  "question": "when did rocky horror picture show come out",
+  "answers": [
+   "1975"
+  ],
+  "amb_answers": [
+   "14 August 1975",
+   "19 April 1974",
+   "19 June 1973",
+   "1975",
+   "24 March 1974",
+   "26 September",
+   "31 October 2015",
+   "April Fools' Day of 1976",
+   "October 20, 2016"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb878",
+  "question": "who wrote give me a home among the gum trees",
+  "answers": [
+   "Wally Johnson"
+  ],
+  "amb_answers": [
+   "Bob Brown",
+   "Captain Rock",
+   "Wally Johnson",
+   "Wally Johnson and Bob Brown (aka Captain Rock)"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1231",
+  "question": "who sang does he love you with reba mcintire",
+  "answers": [
+   "Linda Davis"
+  ],
+  "amb_answers": [
+   "Linda Davis",
+   "Linda Kaye Davis"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1905",
+  "question": "who played draco malfoy in the harry potter movies",
+  "answers": [
+   "Thomas Andrew Felton"
+  ],
+  "amb_answers": [
+   "Thomas Andrew Felton",
+   "Tom Felton"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb259",
+  "question": "what was spike's son's name in tom and jerry",
+  "answers": [
+   "Tyke"
+  ],
+  "amb_answers": [
+   "Tyke"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb70",
+  "question": "who wrote the music for how to train your dragon",
+  "answers": [
+   "John Powell"
+  ],
+  "amb_answers": [
+   "John Powell",
+   "J\u00f3n \u00de\u00f3r \"J\u00f3nsi\" Birgisson"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1512",
+  "question": "who wrote love and war by tamar braxton",
+  "answers": [
+   "Makeba Riddick",
+   "Darhyl Camper, Jr.",
+   "Tamar Braxton",
+   "LaShawn Daniels"
+  ],
+  "amb_answers": [
+   "Tamar Braxton",
+   "Tamar Braxton, LaShawn Daniels, Makeba Riddick, Darhyl Camper, Jr.",
+   "Tamar Estine Braxton"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb340",
+  "question": "who played the invisible man in hotel transylvania",
+  "answers": [
+   "David Spade"
+  ],
+  "amb_answers": [
+   "David Spade",
+   "David Wayne Spade",
+   "Spade"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb148",
+  "question": "where is the liver located in the human anatomy",
+  "answers": [
+   "abdomen"
+  ],
+  "amb_answers": [
+   "right upper quadrant of the abdomen, below the diaphragm",
+   "upper right abdomen"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb738",
+  "question": "where did the first in n out open",
+  "answers": [
+   "Baldwin Park, California"
+  ],
+  "amb_answers": [
+   "Baldwin Park",
+   "Baldwin Park, California",
+   "Baldwin Park, California, U.S."
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb435",
+  "question": "what country on chinas border is mostly desert",
+  "answers": [
+   "Mongolia"
+  ],
+  "amb_answers": [
+   "Mongolia"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb217",
+  "question": "around what year did the discipline of clinical psychology come in to existence",
+  "answers": [
+   "1896"
+  ],
+  "amb_answers": [
+   "1896"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb940",
+  "question": "when did joshua tree became a national park",
+  "answers": [
+   "October 31, 1994"
+  ],
+  "amb_answers": [
+   "October 31, 1994"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1388",
+  "question": "when does the second season of greenhouse academy",
+  "answers": [
+   "March 2018"
+  ],
+  "amb_answers": [
+   "February 14, 2018",
+   "January 18, 2018",
+   "summer 2016"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1820",
+  "question": "when was the greatest showman released in theaters",
+  "answers": [
+   "December 20, 2017"
+  ],
+  "amb_answers": [
+   "December 20, 2017",
+   "December 8, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb251",
+  "question": "who was the voice of erica in hotel transylvania 3",
+  "answers": [
+   "Kathryn Hahn"
+  ],
+  "amb_answers": [
+   "Kathryn Hahn"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb228",
+  "question": "who presided over the first conference of the india national congress",
+  "answers": [
+   "Womesh Chunder Bonnerjee"
+  ],
+  "amb_answers": [
+   "Bonnerjee",
+   "Umesh Chandra Banerjee",
+   "Womesh Chunder Bonnerjee"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb196",
+  "question": "who played mark on the tv show roseanne",
+  "answers": [
+   "Glenn Martin Christopher Francis Quinn"
+  ],
+  "amb_answers": [
+   "Ames McNamara",
+   "Glenn Quinn"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb784",
+  "question": "who was the governor of new york during 9/11",
+  "answers": [
+   "George Elmer Pataki"
+  ],
+  "amb_answers": [
+   "George Pataki"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb24",
+  "question": "what is the tallest ride at six flags over texas",
+  "answers": [
+   "Titan"
+  ],
+  "amb_answers": [
+   "Superman: Tower of Power",
+   "Texas SkyScreamer",
+   "The New Texas Giant",
+   "The Texas Giant",
+   "The Titan"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb359",
+  "question": "in which state is rana pratap sagar atomic power plant located",
+  "answers": [
+   "Rajasthan"
+  ],
+  "amb_answers": [
+   "Rajasthan",
+   "Rajasthan, India"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb483",
+  "question": "who played the admiral on star trek discovery",
+  "answers": [
+   "Jayne Brook"
+  ],
+  "amb_answers": [
+   "Jayne Brook",
+   "Terry Serpico"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1416",
+  "question": "who does the voice of bob's burgers",
+  "answers": [
+   "H. Jon Benjamin"
+  ],
+  "amb_answers": [
+   "Andy Kindler",
+   "Aziz Ansari",
+   "Aziz Ismail Ansari",
+   "Benjamin",
+   "Bill Hader",
+   "Bobby Tisdale",
+   "Brian Huskey",
+   "Dan Mintz",
+   "Daniel Alexander Mintz",
+   "Eugene Boris Mirman",
+   "Eugene Mirman",
+   "H. Jon Benjamin",
+   "H. Jon Benjamin and Bill Hader",
+   "Harry Jon Benjamin",
+   "Jay Johnston",
+   "Jenny Sarah Slate",
+   "Jenny Slate",
+   "John Roberts",
+   "Kevin Delaney Kline",
+   "Kevin Kline",
+   "Kristen Joy Schaal",
+   "Kristen Schaal",
+   "Larry Murphy",
+   "Laura Jane Silverman",
+   "Laura Silverman",
+   "Lawrence \"Larry\" Murphy Jr.",
+   "Megan Mullally",
+   "Ron Lynch",
+   "Sam Seder",
+   "Samuel Lincoln Seder",
+   "Sarah Kate Silverman",
+   "Sarah Silverman",
+   "Tim Meadows",
+   "Timothy Meadows",
+   "Zach Galifianakis",
+   "Zachary Knight Galifianakis"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb950",
+  "question": "who sang the song i'm coming out",
+  "answers": [
+   "American singer Diana Ross"
+  ],
+  "amb_answers": [
+   "Amerie",
+   "Diana Ross"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1546",
+  "question": "when was the first bottle of champagne made",
+  "answers": [
+   "1531"
+  ],
+  "amb_answers": [
+   "1662",
+   "1663"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1625",
+  "question": "from which body part shurpnakha drive her name",
+  "answers": [
+   "fingernails"
+  ],
+  "amb_answers": [
+   "fingernails"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1898",
+  "question": "lucknow congress session 1916 was presided over by\u2014",
+  "answers": [
+   "Muhammad Ali Jinnah"
+  ],
+  "amb_answers": [
+   "Mahajan"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1559",
+  "question": "when is the new x-files coming on tv",
+  "answers": [
+   "March\u00a014,\u00a02018"
+  ],
+  "amb_answers": [
+   "February 15, 2016",
+   "February 22, 2016",
+   "February 8, 2016",
+   "January 24, 2016",
+   "January 24, 2016 - February 22, 2016",
+   "January 3, 2018",
+   "January 3, 2018 - March 21, 2018",
+   "March 4, 2001"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb188",
+  "question": "when does pokemon ultra sun and moon come out",
+  "answers": [
+   "17 November 2017"
+  ],
+  "amb_answers": [
+   "17 November 2017",
+   "December 14, 2017",
+   "December 21, 2017",
+   "December 28, 2017",
+   "March 23, 2019",
+   "October 21, 2018"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb558",
+  "question": "who did raven marry in that's so raven",
+  "answers": [
+   "Devon"
+  ],
+  "amb_answers": [
+   "Devon",
+   "Devon Carter",
+   "Jonathan Richard McDaniel",
+   "Lil' J",
+   "her first love",
+   "her first love Devon"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb204",
+  "question": "who plays ruths mum in home and away",
+  "answers": [
+   "Alison Mulvaney"
+  ],
+  "amb_answers": [
+   "Alison Mulvaney",
+   "Belinda Giblin",
+   "Giblin"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1583",
+  "question": "who has responsibility for preparing corporate annual reports",
+  "answers": [
+   "The Directors"
+  ],
+  "amb_answers": [
+   "Directors",
+   "The Directors"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb85",
+  "question": "in ramayana who is the father of ravana",
+  "answers": [
+   "Vishrava"
+  ],
+  "amb_answers": [
+   "Vishrava"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1099",
+  "question": "powder actuated tools are similar in operation to which other device",
+  "answers": [
+   "firearm"
+  ],
+  "amb_answers": [
+   "firearm",
+   "gun"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb111",
+  "question": "the sahara mostly consists of two types of climates desert and",
+  "answers": [
+   "Mountains"
+  ],
+  "amb_answers": [
+   "Mediterranean",
+   "semi-arid tropcial savanna",
+   "semi-arid tropical"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1152",
+  "question": "where is the umbilical cord attached to the mom",
+  "answers": [
+   "placenta"
+  ],
+  "amb_answers": [
+   "placenta"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb190",
+  "question": "hertfordshire fire and rescue service chief fire officer",
+  "answers": [
+   "Darryl Keen"
+  ],
+  "amb_answers": [
+   "Chris Bigland",
+   "Darryl Keen"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb457",
+  "question": "the ratio of the wave height to its wave length is called",
+  "answers": [
+   "wave steepness"
+  ],
+  "amb_answers": [
+   "Airy wave theory",
+   "wave steepnes",
+   "wave steepness"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb301",
+  "question": "when does the next season of a league of their own start",
+  "answers": [
+   "30 August 2018"
+  ],
+  "amb_answers": [
+   "10 May 2016",
+   "14 September 2017",
+   "22 September 2016",
+   "5 June 2017",
+   "7 January 2016"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1506",
+  "question": "who wrote the song i'm not going to miss you",
+  "answers": [
+   "Glen Campbell",
+   "Julian Raymond"
+  ],
+  "amb_answers": [
+   "Glen Campbell",
+   "Julian Raymond"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1865",
+  "question": "when does the new episode of arrow come out",
+  "answers": [
+   "October 15, 2018"
+  ],
+  "amb_answers": [
+   "January 28, 2020"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb384",
+  "question": "who sings the song it's getting hot in here",
+  "answers": [
+   "Nelly"
+  ],
+  "amb_answers": [
+   "Beelzebubs",
+   "Cornell Iral Haynes Jr.",
+   "Dani Stevenson",
+   "Jake Shears",
+   "Jason F. Sellards",
+   "Nelly",
+   "Shears",
+   "Stevenson",
+   "Ten",
+   "Wang Chung",
+   "Widespread Panic"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb146",
+  "question": "in which year did milkha singh win the first national title in the 400-m race",
+  "answers": [
+   "1960"
+  ],
+  "amb_answers": [
+   "1958"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1934",
+  "question": "number of cigarettes in a pack in usa",
+  "answers": [
+   "at least 20"
+  ],
+  "amb_answers": [
+   "20",
+   "25"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb538",
+  "question": "where is the danube river located in europe",
+  "answers": [
+   "Central and Eastern Europe."
+  ],
+  "amb_answers": [
+   "Apatin",
+   "Austria",
+   "Belgrade",
+   "Bratislava",
+   "Budapest",
+   "Bulgaria",
+   "Central and Eastern",
+   "Central and Eastern Europe",
+   "Croatia",
+   "Drobeta-Turnu Severin",
+   "Duna\u00fajv\u00e1ros",
+   "Gala\u021bi",
+   "Germany",
+   "Gy\u0151r",
+   "Hungary",
+   "Ingolstadt",
+   "Izmail",
+   "Linz",
+   "Moldova",
+   "Novi Sad",
+   "Pan\u010devo",
+   "Regensburg",
+   "Romania",
+   "Ruse",
+   "Serbia",
+   "Slovakia",
+   "Smederevo",
+   "Ukraine",
+   "Ulm",
+   "Vidin",
+   "Vienna",
+   "Vukovar",
+   "Zemun"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb415",
+  "question": "what engine is in the audi r8 v10",
+  "answers": [
+   "V10 FSI"
+  ],
+  "amb_answers": [
+   "4.2 L FSI DOHC V8 5.2 L odd firing FSI DOHC V10",
+   "5.2 L FSI V10"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb400",
+  "question": "when has argentina won the fifa world cup",
+  "answers": [
+   "1978"
+  ],
+  "amb_answers": [
+   "13th FIFA World Cup",
+   "1978",
+   "1978 FIFA World Cup",
+   "1978 FIFA World Cup Final",
+   "1986",
+   "1986 FIFA World Cup",
+   "1986 FIFA World Cup Final",
+   "25 June 1978",
+   "29 June 1986",
+   "Argentina 78",
+   "Copa Mundial de F\u00fatbol Argentina '78",
+   "Copa Mundial de F\u00fatbol M\u00e9xico '86",
+   "Mexico '86"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1600",
+  "question": "who plays charlotte in the strain season 4",
+  "answers": [
+   "Rhona Mitra"
+  ],
+  "amb_answers": [
+   "Rhona Mitra",
+   "Rhona Natasha Mitra"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb960",
+  "question": "when does season 2 of the gates come out",
+  "answers": [
+   "cancelled after its first season"
+  ],
+  "amb_answers": [
+   "Never",
+   "the show was cancelled after its first season"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb923",
+  "question": "the national institutes of health is a federal agency that is responsible for",
+  "answers": [
+   "biomedical and public health research"
+  ],
+  "amb_answers": [
+   "biomedical and public health research",
+   "providing"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1927",
+  "question": "who said i have but one life to give",
+  "answers": [
+   "Nathan Hale"
+  ],
+  "amb_answers": [
+   "Nathan Hale"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1574",
+  "question": "who won the oscar for best picture in 1939",
+  "answers": [
+   "Gone with the Wind"
+  ],
+  "amb_answers": [
+   "David O. Selznick"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb702",
+  "question": "how much did it cost rio to host the olympics",
+  "answers": [
+   "$4,600,000,000"
+  ],
+  "amb_answers": [
+   "US$11.6 billion",
+   "US$13,100,000,000"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1636",
+  "question": "who wrote the school for good and evil",
+  "answers": [
+   "Soman Chainani"
+  ],
+  "amb_answers": [
+   "Chainani",
+   "Soman Chainani"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb494",
+  "question": "when did harry potter open at universal orlando",
+  "answers": [
+   "July 3, 2014"
+  ],
+  "amb_answers": [
+   "July 3, 2014",
+   "July 8, 2014",
+   "June 18, 2010",
+   "May 28, 2010"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb542",
+  "question": "the clause that allows the federal government to expand its powers is the",
+  "answers": [
+   "Necessary and Proper Clause"
+  ],
+  "amb_answers": [
+   "Elastic clause",
+   "Necessary and Proper Clause",
+   "elastic clause",
+   "necessary and proper clause"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1628",
+  "question": "when does spring break start in the us",
+  "answers": [
+   "from March to April"
+  ],
+  "amb_answers": [
+   "April",
+   "March",
+   "before or after Easter",
+   "from March to April",
+   "usually around Easter",
+   "week of the third Monday in April"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1177",
+  "question": "where did kevin durant go in the nba draft",
+  "answers": [
+   "Seattle SuperSonics"
+  ],
+  "amb_answers": [
+   "Seattle",
+   "Seattle SuperSonics",
+   "Supersonics",
+   "University of Texas",
+   "second",
+   "second overall"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1218",
+  "question": "who provides fixed line telephone services with numbers starting with 5",
+  "answers": [
+   "MTS India"
+  ],
+  "amb_answers": [
+   "MTS / HFCL",
+   "Mobile TeleSystems India",
+   "SMS / Multimedia value-added services, Mobile phone number, and  'Class 2 Service' such as voice over IP"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1397",
+  "question": "which of the following is the si unit for length",
+  "answers": [
+   "metre"
+  ],
+  "amb_answers": [
+   "m",
+   "meter",
+   "metre"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb436",
+  "question": "when does the diary of a wimpy kid the getaway come out",
+  "answers": [
+   "November 7, 2017"
+  ],
+  "amb_answers": [
+   "November 7, 2017"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1904",
+  "question": "when did star spangled banner become our national anthem",
+  "answers": [
+   "March 3, 1931"
+  ],
+  "amb_answers": [
+   "March 3, 1931"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1543",
+  "question": "who plays james corden's sister in gavin and stacey",
+  "answers": [
+   "Sheridan Smith"
+  ],
+  "amb_answers": [
+   "Sheridan Smith",
+   "Sheridan Smith, OBE"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb921",
+  "question": "who killed the man in thelma and louise",
+  "answers": [
+   "Louise"
+  ],
+  "amb_answers": [
+   "Louise",
+   "Louise Elizabeth Sawyer",
+   "Susan Abigail Sarandon",
+   "Susan Sarandon"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb798",
+  "question": "how much scoville units is a ghost pepper",
+  "answers": [
+   "855,000 \u2013 2,480,000"
+  ],
+  "amb_answers": [
+   "1,041,427",
+   "1,041,427 SHU",
+   "more than 1 million"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb652",
+  "question": "who commanded the british army at yorktown virginia",
+  "answers": [
+   "Lieutenant General Charles Cornwallis"
+  ],
+  "amb_answers": [
+   "Lieutenant General Charles Cornwallis",
+   "Lord Cornwallis"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb569",
+  "question": "who plays light's dad in death note",
+  "answers": [
+   "Shea Whigham"
+  ],
+  "amb_answers": [
+   "Britton",
+   "Chris Britton",
+   "Christopher Britton",
+   "Franklin Shea Whigham Jr.",
+   "Matsushige",
+   "Naoya Uchida",
+   "Shea Whigham",
+   "Takeshi Kaga",
+   "Uchida",
+   "Wigham",
+   "Yutaka Matsushige"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1993",
+  "question": "when did the cleveland browns come back to the nfl",
+  "answers": [
+   "1998"
+  ],
+  "amb_answers": [
+   "1998",
+   "1999"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1973",
+  "question": "movie with the song sunshine on my shoulders",
+  "answers": [
+   "Sunshine"
+  ],
+  "amb_answers": [
+   "Sunshine",
+   "Take Me Home: The John Denver Story"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb317",
+  "question": "who said democracy is the rule of fools",
+  "answers": [
+   "Plato"
+  ],
+  "amb_answers": [
+   "Plato"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb269",
+  "question": "when does the champions league group stage start",
+  "answers": [
+   "12\u201313 September 2017"
+  ],
+  "amb_answers": [
+   "12 September 2017",
+   "13 September 2016",
+   "15 September 2015"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb886",
+  "question": "what is the name of bangalore city railway station",
+  "answers": [
+   "Krantivira Sangolli Rayanna"
+  ],
+  "amb_answers": [
+   "Bengaluru City railway station",
+   "Krantivira Sangolli Rayanna Bengaluru Railway Station",
+   "South Bangalore City railway station"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1921",
+  "question": "what is the botanical name of lady finger",
+  "answers": [
+   "Abelmoschus esculentus"
+  ],
+  "amb_answers": [
+   "Abelmoschus esculentus",
+   "Echinocereus pentalophus",
+   "Mammillaria elongata",
+   "Musa acuminata"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb428",
+  "question": "how long was the empire state building the tallest building",
+  "answers": [
+   "nearly 40 years"
+  ],
+  "amb_answers": [
+   "1931 to 1970",
+   "1931 until 1972",
+   "1931\u20131971",
+   "40 years",
+   "nearly 40 years"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb479",
+  "question": "how many seats does the audi r8 have",
+  "answers": [
+   "2"
+  ],
+  "amb_answers": [
+   "2",
+   "2-seater"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1531",
+  "question": "what year does the tv show vikings take place",
+  "answers": [
+   "793"
+  ],
+  "amb_answers": [
+   "2012",
+   "2013-2020",
+   "793"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1246",
+  "question": "when did the show last man standing start",
+  "answers": [
+   "October 11, 2011"
+  ],
+  "amb_answers": [
+   "26 June 2007",
+   "6 June 2005",
+   "Early 2006",
+   "January 2, 2020",
+   "June 2007",
+   "October 11, 2011"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1210",
+  "question": "who won the battle of philippi civil war",
+  "answers": [
+   "Union"
+  ],
+  "amb_answers": [
+   "14th Ohio Infantry",
+   "1st West Virginia Infantry",
+   "1st West Virginia Infantry, 2nd West Virginia Infantry (reserve), 6th Indiana Infantry, 7th Indiana Infantry, 9th Indiana Infantry, 14th Ohio Infantry",
+   "2nd West Virginia Infantry (reserve)",
+   "6th Indiana Infantry",
+   "7th Indiana Infantry",
+   "9th Indiana Infantry",
+   "Duval",
+   "George B. McClellan",
+   "George Brinton McClellan",
+   "Isaac Duval",
+   "McClellan",
+   "Morris",
+   "Thomas A. Morris",
+   "Thomas A. Morris and Isaac Duval",
+   "Union",
+   "the Union"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb305",
+  "question": "what are the lines parallel to the equator called",
+  "answers": [
+   "Lines of constant latitude"
+  ],
+  "amb_answers": [
+   "Antarctic Circle",
+   "Arctic Circle",
+   "Arctic Circle, Tropic of Cancer, Tropic of Capricorn, and Antarctic Circle",
+   "Latitude",
+   "Tropic of Cancer",
+   "Tropic of Capricorn",
+   "parallels"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1340",
+  "question": "who beat villanova last year in the ncaa tournament",
+  "answers": [
+   "Wisconsin"
+  ],
+  "amb_answers": [
+   "Connecticut",
+   "NC State",
+   "NC State Wolfpack",
+   "North Carolina State",
+   "North Carolina State University",
+   "UConn",
+   "UConn Huskies",
+   "University of Connecticut",
+   "University of Wisconsin\u2013Madison",
+   "Wisconsin",
+   "Wisconsin Badgers",
+   "the Badgers",
+   "the Huskies",
+   "the Wolfpack"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb535",
+  "question": "when was the last time england got to a world cup quarter final",
+  "answers": [
+   "2006"
+  ],
+  "amb_answers": [
+   "2015",
+   "2018",
+   "2019"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb777",
+  "question": "ratio of length and width of indian flag",
+  "answers": [
+   "2:3"
+  ],
+  "amb_answers": [
+   "2/3",
+   "2:3",
+   "length 1.5 times width",
+   "two by three"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1959",
+  "question": "who has received the player of the century award",
+  "answers": [
+   "Diego Maradona",
+   "Pel\u00e9"
+  ],
+  "amb_answers": [
+   "Diego Armando Maradona and Edson Arantes do Nascimento",
+   "Diego Maradona",
+   "Diego Maradona and Pele",
+   "Diego Maradona and Pel\u00e9",
+   "Maradona and Pel\u00e9",
+   "Michelle Akers",
+   "Michelle Akers and Sun Wen",
+   "Michelle Akers and S\u016bn W\u00e9n",
+   "Michelle Akers and \u5b59\u96ef",
+   "Michelle Akers and \u5b6b\u96ef",
+   "Michelle Anne Akers and Sun Wen",
+   "Pele",
+   "Pele and Diego Maradona",
+   "Pel\u00e9",
+   "Sun Wen"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb658",
+  "question": "who plays barbara on girlfriends guide to divorce",
+  "answers": [
+   "Retta"
+  ],
+  "amb_answers": [
+   "Marietta Sangai Sirleaf",
+   "Retta"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb461",
+  "question": "who acted as harley quinn in suicide squad",
+  "answers": [
+   "Margot Robbie"
+  ],
+  "amb_answers": [
+   "Margot Robbie",
+   "Tara Strong"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1994",
+  "question": "who is 30 seconds to mars touring with",
+  "answers": [
+   "Joywave",
+   "Misterwives",
+   "Welshly Arms",
+   "K. Flay",
+   "Walk the Moon"
+  ],
+  "amb_answers": [
+   "Walk the Moon, K.Flay, MisterWives, Joywave, and Welshly Arms"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb224",
+  "question": "who plays timothy mcgee's wife on ncis",
+  "answers": [
+   "Margo Cathleen Harshman"
+  ],
+  "amb_answers": [
+   "Margo Harshman"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb678",
+  "question": "when does house of cards start in canada",
+  "answers": [
+   "September 13, 2017"
+  ],
+  "amb_answers": [
+   "September 13, 2017"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb550",
+  "question": "most steals in nba game by one player",
+  "answers": [
+   "11"
+  ],
+  "amb_answers": [
+   "Draymond Green",
+   "John Houston Stockton",
+   "John Stockton",
+   "Kendall Gill",
+   "Larry Joe Kenon",
+   "Larry Kenon",
+   "Stephen Curry",
+   "Victor Oladipo"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb163",
+  "question": "what is the main ingredient of dum aloo",
+  "answers": [
+   "potato"
+  ],
+  "amb_answers": [
+   "potato",
+   "potatoes"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1227",
+  "question": "who plays rocket's voice in guardians of the galaxy",
+  "answers": [
+   "Bradley Cooper"
+  ],
+  "amb_answers": [
+   "Bradley Cooper",
+   "Nolan North",
+   "Trevor Devall"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb597",
+  "question": "where did the hemlock wooly adelgid come from",
+  "answers": [
+   "Japan"
+  ],
+  "amb_answers": [
+   "East Asia",
+   "Japan"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb547",
+  "question": "how many state parks are there in virginia",
+  "answers": [
+   "38"
+  ],
+  "amb_answers": [
+   "38",
+   "6",
+   "six"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb920",
+  "question": "how many countries can us citizen travel without visa",
+  "answers": [
+   "174"
+  ],
+  "amb_answers": [
+   "184",
+   "184 countries and territories"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb511",
+  "question": "who did the artwork for pink floyd's wall",
+  "answers": [
+   "Gerald Anthony Scarfe"
+  ],
+  "amb_answers": [
+   "Gerald Scarfe",
+   "Peter Biziou"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1053",
+  "question": "who won the nba finals in the last four years",
+  "answers": [
+   "Golden State Warriors"
+  ],
+  "amb_answers": [
+   "Cavs",
+   "Cleveland Cavaliers",
+   "Golden State Warriors"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb514",
+  "question": "which of the animal is a carrier of h1n1",
+  "answers": [
+   "pigs"
+  ],
+  "amb_answers": [
+   "bird",
+   "birds",
+   "pigs",
+   "swine"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb792",
+  "question": "where is the soccer world cup taking place this year",
+  "answers": [
+   "Russia"
+  ],
+  "amb_answers": [
+   "Berlin",
+   "Berlin, Germany",
+   "FNB Stadium",
+   "First National Bank Stadium",
+   "Johannesburg",
+   "Johannesburg, South Africa",
+   "Maracan\u00e3 Stadium",
+   "Maracan\u00e3 Stadium, Rio de Janeiro",
+   "Olympiapark Berlin",
+   "Olympiastadion",
+   "Olympiastadion, Berlin",
+   "Rio",
+   "Rio de Janeiro",
+   "Rio de Janeiro, Brazil",
+   "Soccer City",
+   "Soccer City, Johannesburg",
+   "The Calabash"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb679",
+  "question": "who was drafted first in the 2017 nfl draft",
+  "answers": [
+   "Myles Garrett"
+  ],
+  "amb_answers": [
+   "Cleveland Browns",
+   "Myles Garrett",
+   "Myles Lorenz Garrett",
+   "SEC",
+   "Southeastern Conference",
+   "Texas A&M"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb462",
+  "question": "how many times have the lakers won the finals",
+  "answers": [
+   "16"
+  ],
+  "amb_answers": [
+   "16"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1887",
+  "question": "the most common type of rock in earth's crust is",
+  "answers": [
+   "igneous"
+  ],
+  "amb_answers": [
+   "Mafic rocks",
+   "basalt, diabase, and gabbro",
+   "felsic",
+   "felsic rocks",
+   "granite",
+   "igneous"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb302",
+  "question": "where is the golden state warriors located at",
+  "answers": [
+   "Oakland, California"
+  ],
+  "amb_answers": [
+   "Chase Center",
+   "San Francisco"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1334",
+  "question": "when does the new season of got air",
+  "answers": [
+   "July 16, 2017"
+  ],
+  "amb_answers": [
+   "April 12 \u2013 June 14, 2015",
+   "April 12, 2015",
+   "April 12, 2015-June 14, 2015",
+   "April 24 \u2013 June 26, 2016",
+   "April 24, 2016",
+   "April 24, 2016-June 26, 2016",
+   "July 16 \u2013 August 27, 2017",
+   "July 16, 2017",
+   "July 16, 2017-August 27, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb590",
+  "question": "who played lead guitar for the rolling stones",
+  "answers": [
+   "Mick Taylor"
+  ],
+  "amb_answers": [
+   "Brian Jones",
+   "Jones",
+   "Keith Richards",
+   "Mick Taylor",
+   "Richards",
+   "Ronnie Wood",
+   "Taylor",
+   "Wood"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1242",
+  "question": "which artist is representative of the detroit blues style",
+  "answers": [
+   "John Lee Hooker"
+  ],
+  "amb_answers": [
+   "John Lee Hooker"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1780",
+  "question": "what season does meredith and derek get married in grey's anatomy",
+  "answers": [
+   "season seven"
+  ],
+  "amb_answers": [
+   "Season 5",
+   "Season 7",
+   "season 5",
+   "season 7",
+   "season five",
+   "season seven"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb280",
+  "question": "who sings dont you wish your girlfriend was hot like me",
+  "answers": [
+   "The Pussycat Dolls"
+  ],
+  "amb_answers": [
+   "Alamaze",
+   "Busta Rhymes",
+   "The Pussycat Dolls",
+   "Tori Alamaze"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1032",
+  "question": "who plays victor on fear the walking dead",
+  "answers": [
+   ", Domingo"
+  ],
+  "amb_answers": [
+   "Colman Domingo",
+   "Domingo"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1713",
+  "question": "how much does it cost to raise the costa concordia",
+  "answers": [
+   "$2 billion"
+  ],
+  "amb_answers": [
+   "$1.2 Billion USD",
+   "$2 Billion USD",
+   "$300 Million USD"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb719",
+  "question": "when did bruce springsteen play the super bowl",
+  "answers": [
+   "Feb 1, 2009"
+  ],
+  "amb_answers": [
+   "2008 season",
+   "February 1, 2009",
+   "Super Bowl XLIII",
+   "XLIII"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1997",
+  "question": "how long is a rainbow six siege game",
+  "answers": [
+   "a few minutes"
+  ],
+  "amb_answers": [
+   "four minutes",
+   "three minutes"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1385",
+  "question": "when did the new york rangers last win the stanley cup",
+  "answers": [
+   "1993\u201394"
+  ],
+  "amb_answers": [
+   "1927\u201328 NHL season.",
+   "1939\u201340 NHL season.",
+   "1993\u201394",
+   "1993\u201394 NHL season.",
+   "1994 Stanley Cup Finals",
+   "June 14 1994"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb244",
+  "question": "who sang silver bells with blake shelton on the voice",
+  "answers": [
+   "Xenia"
+  ],
+  "amb_answers": [
+   "Xenia",
+   "Xenia Edith Martinez"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1050",
+  "question": "who plays lola in kinky boots the movie",
+  "answers": [
+   "Courtney Philip",
+   "Chiwetel Ejiofor"
+  ],
+  "amb_answers": [
+   "Chiwetel Ejiofor",
+   "Chiwetel Umeadi Ejiofor",
+   "Courtney Philip"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1722",
+  "question": "when did the us start using zip codes",
+  "answers": [
+   "1963"
+  ],
+  "amb_answers": [
+   "1963",
+   "1983",
+   "July 1, 1963"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1316",
+  "question": "what group came to power because of the russian revolution of 1917",
+  "answers": [
+   "Bolsheviks"
+  ],
+  "amb_answers": [
+   "The Bolsheviks",
+   "bolsheviks",
+   "the bolsheviks"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb274",
+  "question": "who sang for diane lane in streets of fire",
+  "answers": [
+   "Diane Lane"
+  ],
+  "amb_answers": [
+   "Holly Sherwood",
+   "Laurie Sargent",
+   "Laurie Sargent and Holly Sherwood"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1223",
+  "question": "what was the owls name in mr rogers",
+  "answers": [
+   "X the Owl"
+  ],
+  "amb_answers": [
+   "Cousin Mary Owl",
+   "Cousin Stephen Owl",
+   "X the Owl"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1349",
+  "question": "the festival of holi marks the end of winter and the beginning of",
+  "answers": [
+   "spring"
+  ],
+  "amb_answers": [
+   "love",
+   "spring",
+   "spring harvest season"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1593",
+  "question": "where does the smell of vanilla come from",
+  "answers": [
+   "as it dries",
+   "phenolic compounds crystallize"
+  ],
+  "amb_answers": [
+   "The fruit, a seed capsule, if left on the plant",
+   "orchids of the genus Vanilla",
+   "phenolic compounds"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb294",
+  "question": "when was the first international women's day celebrated",
+  "answers": [
+   "February 28, 1909"
+  ],
+  "amb_answers": [
+   "March 19, 1911"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb899",
+  "question": "what year did the christmas story come out",
+  "answers": [
+   "1983"
+  ],
+  "amb_answers": [
+   "1983",
+   "2012"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1357",
+  "question": "who plays kyle wren in star wars 7",
+  "answers": [
+   "Adam Driver"
+  ],
+  "amb_answers": [
+   "Adam Driver"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1766",
+  "question": "who does ben from baby daddy end up with",
+  "answers": [
+   "Elle"
+  ],
+  "amb_answers": [
+   "Elle"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1970",
+  "question": "where does the blue lagoon water come from",
+  "answers": [
+   "nearby geothermal power plant Svartsengi"
+  ],
+  "amb_answers": [
+   "Geothermal power plant",
+   "Svartsengi",
+   "Svartsengi geothermal power station",
+   "Umgeni River",
+   "geothermal power station",
+   "nearby geothermal power plant Svartsengi"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1360",
+  "question": "when was netball first in the commonwealth games",
+  "answers": [
+   "1998"
+  ],
+  "amb_answers": [
+   "14 September 1998",
+   "14 \u2013 21 September 1998",
+   "1998 Commonwealth Game",
+   "September 1998",
+   "XVI",
+   "XVI Commonwealth Games"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1569",
+  "question": "number of branches of oriental bank of commerce in india",
+  "answers": [
+   "1092"
+  ],
+  "amb_answers": [
+   "1092",
+   "11,437",
+   "2390"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb711",
+  "question": "who is currently the most listened to artist on spotify",
+  "answers": [
+   "Drake"
+  ],
+  "amb_answers": [
+   "Abel Makkonen Tesfaye",
+   "Aubrey Drake Graham",
+   "Drake",
+   "Ed Sheeran",
+   "Edward Christopher Sheeran",
+   "Edward Christopher Sheeran, MBE",
+   "The Weeknd"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1635",
+  "question": "when did the original willy wonka come out",
+  "answers": [
+   "1971"
+  ],
+  "amb_answers": [
+   "17 January 1964",
+   "23 November 1964",
+   "July 10, 2005",
+   "July 15, 2005",
+   "July 29, 2005",
+   "June 25,2013",
+   "June 30, 1971",
+   "March 23, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb10",
+  "question": "who took control of the italian government in 1922",
+  "answers": [
+   "Fascist Party"
+  ],
+  "amb_answers": [
+   "Benito Amilcare Andrea Mussolini",
+   "Benito Mussolini",
+   "Italian fascists",
+   "National Fascist Party",
+   "PNF",
+   "Partito Nazionale Fascista"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb179",
+  "question": "where does implantation of the fertilized ovum usually occur",
+  "answers": [
+   "wall of the uterus"
+  ],
+  "amb_answers": [
+   "fundus",
+   "uterine lining"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1105",
+  "question": "when does the new ep of riverdale come out",
+  "answers": [
+   "January\u00a017,\u00a02018"
+  ],
+  "amb_answers": [
+   "December 13, 2017",
+   "December 6, 2017",
+   "November 29, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1511",
+  "question": "when is dbz super episode 119 coming out",
+  "answers": [
+   "December 10, 2017"
+  ],
+  "amb_answers": [
+   "December 10, 2017",
+   "July 13, 2019"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb49",
+  "question": "where was the movie molly's game filmed",
+  "answers": [
+   "Toronto"
+  ],
+  "amb_answers": [
+   "Toronto",
+   "Toronto, Ontario, Canada"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1832",
+  "question": "when did lord byron write she walks in beauty",
+  "answers": [
+   "in 1813"
+  ],
+  "amb_answers": [
+   "12 June 1814",
+   "1814",
+   "in 1814"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb32",
+  "question": "who presented gardeners world from 2008 to 2010",
+  "answers": [
+   "Toby Buckland"
+  ],
+  "amb_answers": [
+   "Toby Buckland",
+   "Toby Neale Buckland"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb799",
+  "question": "how many episodes in season 2 of wynonna earp",
+  "answers": [
+   "12"
+  ],
+  "amb_answers": [
+   "12",
+   "ten"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb961",
+  "question": "who plays myrcella in game of thrones season 5",
+  "answers": [
+   "Nell Tiger Free"
+  ],
+  "amb_answers": [
+   "Nell Pickford Free",
+   "Nell Tiger Free"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1520",
+  "question": "what does berg mean at the end of a name",
+  "answers": [
+   "mountain"
+  ],
+  "amb_answers": [
+   "\"mount\", \"mountain\" or \"cliff\"",
+   "mountain"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1051",
+  "question": "who has the highest goals in world football",
+  "answers": [
+   "Miroslav Klose"
+  ],
+  "amb_answers": [
+   "Ali Daei",
+   "Bican",
+   "Christine Sinclair",
+   "Daei",
+   "Josef Bican",
+   "Sinclair"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1467",
+  "question": "when was lost in space first on tv",
+  "answers": [
+   "September 15, 1965"
+  ],
+  "amb_answers": [
+   "April 13, 2018",
+   "May 5, 2013",
+   "September 15, 1965"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1141",
+  "question": "who is the she that gollum refers to",
+  "answers": [
+   "Shelob"
+  ],
+  "amb_answers": [
+   "Shelob"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1209",
+  "question": "when is rwby volume 5 chapter 12 coming out",
+  "answers": [
+   "January\u00a06,\u00a02018"
+  ],
+  "amb_answers": [
+   "January 6, 2018"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1262",
+  "question": "who was the mayor of detroit in 1967",
+  "answers": [
+   "Jerome Cavanagh"
+  ],
+  "amb_answers": [
+   "Jerome Cavanagh",
+   "Jerome Patrick Cavanagh"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1102",
+  "question": "name the current speaker of the united states house of representatives",
+  "answers": [
+   "Paul Ryan"
+  ],
+  "amb_answers": [
+   "John Andrew Boehner",
+   "John Boehner",
+   "Paul Davis Ryan",
+   "Paul Ryan"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1455",
+  "question": "what has the hottest temperature been on earth",
+  "answers": [
+   "134.1\u00a0\u00b0F"
+  ],
+  "amb_answers": [
+   "129.2 \u00b0F",
+   "134.1 \u00b0F",
+   "152.2 \u00b0F",
+   "201 \u00b0F",
+   "54.0 \u00b0C",
+   "54.0 \u00b0C (129.2 \u00b0F)",
+   "56.7 \u00b0C",
+   "56.7 \u00b0C (134.1 \u00b0F)",
+   "66.8 \u00b0C",
+   "66.8 \u00b0C (152.2 \u00b0F)",
+   "93.9 \u00b0C",
+   "93.9 \u00b0C (201 \u00b0F)"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1779",
+  "question": "how many california state senate members are there",
+  "answers": [
+   "40"
+  ],
+  "amb_answers": [
+   "40"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb840",
+  "question": "where is the world cup going to be in 2019",
+  "answers": [
+   "Wales",
+   "England"
+  ],
+  "amb_answers": [
+   "12 venues",
+   "3 host cities",
+   "Amsterdam, North Holland",
+   "Anaheim, California",
+   "Bangkok, Thailand",
+   "Brazil",
+   "Chengdu, China",
+   "China",
+   "England",
+   "England and Wales",
+   "France",
+   "Heraklion, Greece",
+   "Japan",
+   "Khanty-Mansiysk, Russia",
+   "Liverpool Arena in Liverpool, England",
+   "Poland",
+   "Wales",
+   "nine cities in France"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1895",
+  "question": "when is black ink crew chicago coming back",
+  "answers": [
+   "Q4 2018"
+  ],
+  "amb_answers": [
+   "July 19",
+   "July 19, 2017",
+   "October 26",
+   "October 26, 2015",
+   "October 3",
+   "October 3, 2016"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1130",
+  "question": "who played the judge in hang em high",
+  "answers": [
+   "Pat Hingle"
+  ],
+  "amb_answers": [
+   "Hingle",
+   "Martin Patterson Hingle",
+   "Pat Hingle"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1219",
+  "question": "what is the hubble classification of the milky way galaxy",
+  "answers": [
+   "SBb or SBc"
+  ],
+  "amb_answers": [
+   "SBb or SBc",
+   "SBc",
+   "Spiral, barred"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1861",
+  "question": "who did we fight against in world war 2",
+  "answers": [
+   "Japan",
+   "Italy",
+   "Germany"
+  ],
+  "amb_answers": [
+   "\"Roberto\"",
+   "\"Rome\u2013Berlin\u2013Tokyo Axis\"",
+   "Die Achsenm\u00e4chte",
+   "Germany, Italy, and Japan",
+   "Le Potenze dell'Asse",
+   "S\u016bjikukoku",
+   "The Axis Powers",
+   "\u67a2\u8ef8\u56fd"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb980",
+  "question": "what was the primary way that the no child left behind act (nclb) evaluated student performance",
+  "answers": [
+   "yearly standardized tests"
+  ],
+  "amb_answers": [
+   "a nationwide standardized test",
+   "assessments in basic skills",
+   "assessments to all students at select grade levels",
+   "nationwide standardized test",
+   "standardized test",
+   "test scores"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb1703",
+  "question": "when did the woody woodpecker movie come out",
+  "answers": [
+   "February 6, 2018"
+  ],
+  "amb_answers": [
+   "February 6, 2018",
+   "July 7, 1941",
+   "October 5, 2017"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1078",
+  "question": "what county is santa rosa beach fl in",
+  "answers": [
+   "Walton County"
+  ],
+  "amb_answers": [
+   "Walton",
+   "Walton County"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb515",
+  "question": "when were personal computers first sold to the public",
+  "answers": [
+   "1976"
+  ],
+  "amb_answers": [
+   "1968",
+   "1975",
+   "1977"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb1387",
+  "question": "who played big red in the five heartbeats",
+  "answers": [
+   "Hawthorne James"
+  ],
+  "amb_answers": [
+   "Hawthorne James"
+  ],
+  "ambiguous": false
+ },
+ {
+  "id": "amb748",
+  "question": "what is the rating of the new power rangers movie",
+  "answers": [
+   "PG-13"
+  ],
+  "amb_answers": [
+   "37%",
+   "50%",
+   "PG-13"
+  ],
+  "ambiguous": true
+ },
+ {
+  "id": "amb557",
+  "question": "which type of url is associated with non-profit organizations .gov .edu .org .com",
+  "answers": [
+   "org"
+  ],
+  "amb_answers": [
+   ".edu",
+   ".org"
+  ],
+  "ambiguous": true
+ }
+]

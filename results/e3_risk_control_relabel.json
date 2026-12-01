@@ -1,0 +1,174 @@
+{
+ "adjudication": {
+  "split": 19,
+  "other": 24,
+  "both": 5,
+  "key": 9
+ },
+ "original": {
+  "top-10": {
+   "0.02": {
+    "coverage": 0.0,
+    "risk": 0.0,
+    "risk_violations": 0.0,
+    "no_threshold": 1.0
+   },
+   "0.05": {
+    "coverage": 0.5866199999999999,
+    "risk": 0.026532242982474474,
+    "risk_violations": 0.125,
+    "no_threshold": 0.19
+   },
+   "0.1": {
+    "coverage": 0.9369299999999999,
+    "risk": 0.0731364461234354,
+    "risk_violations": 0.1,
+    "no_threshold": 0.0
+   }
+  },
+  "top-3": {
+   "0.02": {
+    "coverage": 0.0,
+    "risk": 0.0,
+    "risk_violations": 0.0,
+    "no_threshold": 1.0
+   },
+   "0.05": {
+    "coverage": 0.13118,
+    "risk": 0.007939448157478433,
+    "risk_violations": 0.09,
+    "no_threshold": 0.845
+   },
+   "0.1": {
+    "coverage": 0.9040799999999999,
+    "risk": 0.062136927800881814,
+    "risk_violations": 0.045,
+    "no_threshold": 0.0
+   }
+  },
+  "random 5 of top 20": {
+   "0.02": {
+    "coverage": 0.0,
+    "risk": 0.0,
+    "risk_violations": 0.0,
+    "no_threshold": 1.0
+   },
+   "0.05": {
+    "coverage": 0.1487,
+    "risk": 0.00944930598950847,
+    "risk_violations": 0.045,
+    "no_threshold": 0.795
+   },
+   "0.1": {
+    "coverage": 0.8339699999999999,
+    "risk": 0.06396889454021981,
+    "risk_violations": 0.02,
+    "no_threshold": 0.0
+   }
+  },
+  "random 5 of all": {
+   "0.02": {
+    "coverage": 0.0,
+    "risk": 0.0,
+    "risk_violations": 0.0,
+    "no_threshold": 1.0
+   },
+   "0.05": {
+    "coverage": 0.012920000000000001,
+    "risk": 0.0029226668528815215,
+    "risk_violations": 0.03,
+    "no_threshold": 0.945
+   },
+   "0.1": {
+    "coverage": 0.3128,
+    "risk": 0.04110523028797342,
+    "risk_violations": 0.02,
+    "no_threshold": 0.38
+   }
+  },
+  "best single model accuracy": 0.903
+ },
+ "corrected": {
+  "top-10": {
+   "0.02": {
+    "coverage": 0.54071,
+    "risk": 0.006601882987282755,
+    "risk_violations": 0.025,
+    "no_threshold": 0.24
+   },
+   "0.05": {
+    "coverage": 0.8723100000000001,
+    "risk": 0.03155605626383686,
+    "risk_violations": 0.03,
+    "no_threshold": 0.0
+   },
+   "0.1": {
+    "coverage": 0.99715,
+    "risk": 0.0696714102168689,
+    "risk_violations": 0.0,
+    "no_threshold": 0.0
+   }
+  },
+  "top-3": {
+   "0.02": {
+    "coverage": 0.01268,
+    "risk": 0.00047353344410678254,
+    "risk_violations": 0.015,
+    "no_threshold": 0.985
+   },
+   "0.05": {
+    "coverage": 0.84603,
+    "risk": 0.020094905554123493,
+    "risk_violations": 0.0,
+    "no_threshold": 0.0
+   },
+   "0.1": {
+    "coverage": 0.99322,
+    "risk": 0.07211300731836119,
+    "risk_violations": 0.0,
+    "no_threshold": 0.0
+   }
+  },
+  "random 5 of top 20": {
+   "0.02": {
+    "coverage": 0.06855,
+    "risk": 0.001913104893720326,
+    "risk_violations": 0.04,
+    "no_threshold": 0.905
+   },
+   "0.05": {
+    "coverage": 0.7499600000000001,
+    "risk": 0.024059786784407785,
+    "risk_violations": 0.03,
+    "no_threshold": 0.015
+   },
+   "0.1": {
+    "coverage": 0.90767,
+    "risk": 0.0616895817671057,
+    "risk_violations": 0.045,
+    "no_threshold": 0.0
+   }
+  },
+  "random 5 of all": {
+   "0.02": {
+    "coverage": 0.0034699999999999996,
+    "risk": 0.0001152977139819245,
+    "risk_violations": 0.0,
+    "no_threshold": 0.99
+   },
+   "0.05": {
+    "coverage": 0.16025999999999999,
+    "risk": 0.01113509905003515,
+    "risk_violations": 0.02,
+    "no_threshold": 0.59
+   },
+   "0.1": {
+    "coverage": 0.53339,
+    "risk": 0.04921292844442693,
+    "risk_violations": 0.04,
+    "no_threshold": 0.13
+   }
+  },
+  "best single model accuracy": 0.921
+ }
+}

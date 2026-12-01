@@ -1,0 +1,256 @@
+{
+ "labels": "original",
+ "n": 295,
+ "mixed|pre": {
+  "5%": {
+   "oracle": 0.08135593220338982,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.18983050847457628,
+   "ltt_mean_coverage": 0.007972972972972973,
+   "ltt_certified_share": 0.06,
+   "ltt_risk_exceeded": 0.06
+  }
+ },
+ "mixed|pre|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "mixed|post": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.20677966101694914,
+   "ltt_mean_coverage": 0.0034797297297297297,
+   "ltt_certified_share": 0.015,
+   "ltt_risk_exceeded": 0.015
+  }
+ },
+ "mixed|post|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-opus|pre": {
+  "5%": {
+   "oracle": 0.013559322033898305,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.1694915254237288,
+   "ltt_mean_coverage": 0.0036148648648648652,
+   "ltt_certified_share": 0.025,
+   "ltt_risk_exceeded": 0.025
+  }
+ },
+ "same-opus|pre|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-opus|post": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.18305084745762712,
+   "ltt_mean_coverage": 0.003141891891891892,
+   "ltt_certified_share": 0.015,
+   "ltt_risk_exceeded": 0.015
+  }
+ },
+ "same-opus|post|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-sonnet|pre": {
+  "5%": {
+   "oracle": 0.020338983050847456,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.14576271186440679,
+   "ltt_mean_coverage": 0.002060810810810811,
+   "ltt_certified_share": 0.015,
+   "ltt_risk_exceeded": 0.015
+  }
+ },
+ "same-sonnet|pre|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-sonnet|post": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.17966101694915254,
+   "ltt_mean_coverage": 0.009662162162162162,
+   "ltt_certified_share": 0.05,
+   "ltt_risk_exceeded": 0.05
+  }
+ },
+ "same-sonnet|post|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-fable|pre": {
+  "5%": {
+   "oracle": 0.0847457627118644,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.14915254237288136,
+   "ltt_mean_coverage": 0.0009797297297297297,
+   "ltt_certified_share": 0.005,
+   "ltt_risk_exceeded": 0.005
+  }
+ },
+ "same-fable|pre|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-fable|post": {
+  "5%": {
+   "oracle": 0.07457627118644068,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.2033898305084746,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "same-fable|post|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ },
+ "pool9|blind": {
+  "5%": {
+   "oracle": 0.07796610169491526,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.17966101694915254,
+   "ltt_mean_coverage": 0.007972972972972973,
+   "ltt_certified_share": 0.06,
+   "ltt_risk_exceeded": 0.06
+  }
+ },
+ "pool9|vote-only": {
+  "5%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  },
+  "10%": {
+   "oracle": 0.0,
+   "ltt_mean_coverage": 0.0,
+   "ltt_certified_share": 0.0,
+   "ltt_risk_exceeded": 0.0
+  }
+ }
+}
